@@ -58,6 +58,9 @@ const {
 
 const app = express();
 
+// Render Proxy Configuration
+app.set("trust proxy", 1);
+
 // Allowed Frontend Origins
 const allowedOrigins = [
   "http://localhost:5173",
