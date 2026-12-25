@@ -1,0 +1,3134 @@
+{
+  "meta": {
+    "data_version": "1.3.0",
+    "created": "2026-12-18",
+    "revision": 1
+  },
+  "info": {
+    "balls_per_over": 6,
+    "city": "Bangkok",
+    "dates": [
+      "2026-12-18"
+    ],
+    "event": {
+      "name": "Thailand Tri-Nation T20I Series",
+      "match_number": 2
+    },
+    "gender": "male",
+    "match_type": "T20",
+    "match_type_number": 4268,
+    "missing": [
+      "umpires"
+    ],
+    "outcome": {
+      "winner": "Thailand",
+      "by": {
+        "wickets": 5
+      }
+    },
+    "overs": 20,
+    "player_of_match": [
+      "P Thongsa"
+    ],
+    "players": {
+      "Philippines": [
+        "DC Smith",
+        "A Donovan",
+        "N Tanner",
+        "J Tuffin",
+        "JEA Doctora",
+        "ASF Sirah",
+        "Kulwinderjeet Singh",
+        "R Goodwin",
+        "CJ Stamp",
+        "G Chohan",
+        "Huzaifa Mohammed"
+      ],
+      "Thailand": [
+        "AP Yadav",
+        "P Suanchuai",
+        "Y Saranonnakkun",
+        "AV Lazarus",
+        "C Chatphaisan",
+        "S Rungrueang",
+        "P Thongsa",
+        "A Wichakam",
+        "C Pengkumta",
+        "N Senamontree",
+        "T Buri"
+      ]
+    },
+    "registry": {
+      "people": {
+        "A Donovan": "02888f23",
+        "A Wichakam": "c9835e0a",
+        "AP Yadav": "a5501504",
+        "ASF Sirah": "06bcade5",
+        "AV Lazarus": "30c917bf",
+        "C Chatphaisan": "85c56be8",
+        "C Pengkumta": "b3540b2a",
+        "CJ Stamp": "abca6c23",
+        "DC Smith": "a968d39b",
+        "G Chohan": "b978780e",
+        "Huzaifa Mohammed": "65a29a30",
+        "J Tuffin": "8069f81f",
+        "JEA Doctora": "43449b1e",
+        "Kulwinderjeet Singh": "f4d1184a",
+        "N Senamontree": "44e00a4c",
+        "N Tanner": "5f5efae1",
+        "P Suanchuai": "e6948355",
+        "P Thongsa": "62318525",
+        "R Goodwin": "f8648b9b",
+        "S Rungrueang": "35ae9e8a",
+        "T Buri": "6706fd18",
+        "Y Saranonnakkun": "9c93c0a3"
+      },
+      "venues": {
+        "Terdthai Cricket Ground, Bangkok": "e5f21392"
+      }
+    },
+    "season": "2026/27",
+    "team_type": "international",
+    "teams": [
+      "Philippines",
+      "Thailand"
+    ],
+    "toss": {
+      "decision": "bat",
+      "winner": "Philippines"
+    },
+    "venue": "Terdthai Cricket Ground, Bangkok"
+  },
+  "innings": [
+    {
+      "team": "Philippines",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "DC Smith",
+              "bowler": "C Pengkumta",
+              "non_striker": "A Donovan",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "DC Smith",
+              "bowler": "C Pengkumta",
+              "non_striker": "A Donovan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "DC Smith",
+              "bowler": "C Pengkumta",
+              "non_striker": "A Donovan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "DC Smith",
+              "bowler": "C Pengkumta",
+              "non_striker": "A Donovan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "DC Smith",
+              "bowler": "C Pengkumta",
+              "non_striker": "A Donovan",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "DC Smith",
+              "bowler": "C Pengkumta",
+              "non_striker": "A Donovan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "A Donovan",
+              "bowler": "T Buri",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "A Donovan",
+              "bowler": "T Buri",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "DC Smith",
+              "bowler": "T Buri",
+              "non_striker": "A Donovan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "A Donovan",
+              "bowler": "T Buri",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "A Donovan",
+              "bowler": "T Buri",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "A Donovan",
+              "bowler": "T Buri",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "A Donovan",
+              "bowler": "C Pengkumta",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "A Donovan",
+              "bowler": "C Pengkumta",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "A Donovan",
+              "bowler": "C Pengkumta",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "A Donovan",
+              "bowler": "C Pengkumta",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "DC Smith",
+              "bowler": "C Pengkumta",
+              "non_striker": "A Donovan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "A Donovan",
+              "bowler": "C Pengkumta",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "DC Smith",
+              "bowler": "T Buri",
+              "non_striker": "A Donovan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "A Donovan",
+              "bowler": "T Buri",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "A Donovan",
+              "bowler": "T Buri",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "A Donovan",
+              "bowler": "T Buri",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "A Donovan",
+              "bowler": "T Buri",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "DC Smith",
+              "bowler": "T Buri",
+              "non_striker": "A Donovan",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "A Donovan",
+              "bowler": "A Wichakam",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "A Donovan",
+              "bowler": "A Wichakam",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "A Donovan",
+              "bowler": "A Wichakam",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "DC Smith",
+              "bowler": "A Wichakam",
+              "non_striker": "A Donovan",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "DC Smith",
+              "bowler": "A Wichakam",
+              "non_striker": "A Donovan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "A Donovan",
+              "bowler": "A Wichakam",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "DC Smith",
+              "bowler": "AV Lazarus",
+              "non_striker": "A Donovan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "DC Smith",
+              "bowler": "AV Lazarus",
+              "non_striker": "A Donovan",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "DC Smith",
+              "bowler": "AV Lazarus",
+              "non_striker": "A Donovan",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "DC Smith",
+              "bowler": "AV Lazarus",
+              "non_striker": "A Donovan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "DC Smith",
+              "bowler": "AV Lazarus",
+              "non_striker": "A Donovan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "DC Smith",
+              "bowler": "AV Lazarus",
+              "non_striker": "A Donovan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "DC Smith",
+              "bowler": "N Senamontree",
+              "non_striker": "A Donovan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "A Donovan",
+              "bowler": "N Senamontree",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "A Donovan",
+              "bowler": "N Senamontree",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "DC Smith",
+              "bowler": "N Senamontree",
+              "non_striker": "A Donovan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "A Donovan",
+              "bowler": "N Senamontree",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "A Donovan",
+              "bowler": "N Senamontree",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "A Donovan",
+              "bowler": "P Thongsa",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "A Donovan",
+              "bowler": "P Thongsa",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "A Donovan",
+              "bowler": "P Thongsa",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "A Donovan",
+                  "fielders": [
+                    {
+                      "name": "Y Saranonnakkun"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "N Tanner",
+              "bowler": "P Thongsa",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "DC Smith",
+              "bowler": "P Thongsa",
+              "non_striker": "N Tanner",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "N Tanner",
+              "bowler": "P Thongsa",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "DC Smith",
+              "bowler": "N Senamontree",
+              "non_striker": "N Tanner",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "DC Smith",
+              "bowler": "N Senamontree",
+              "non_striker": "N Tanner",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "DC Smith",
+              "bowler": "N Senamontree",
+              "non_striker": "N Tanner",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "DC Smith",
+              "bowler": "N Senamontree",
+              "non_striker": "N Tanner",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "DC Smith",
+              "bowler": "N Senamontree",
+              "non_striker": "N Tanner",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "N Tanner",
+              "bowler": "N Senamontree",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "DC Smith",
+              "bowler": "P Thongsa",
+              "non_striker": "N Tanner",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "N Tanner",
+              "bowler": "P Thongsa",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "DC Smith",
+              "bowler": "P Thongsa",
+              "non_striker": "N Tanner",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "DC Smith",
+              "bowler": "P Thongsa",
+              "non_striker": "N Tanner",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "N Tanner",
+              "bowler": "P Thongsa",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "N Tanner",
+              "bowler": "P Thongsa",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "N Tanner",
+              "bowler": "N Senamontree",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "N Tanner",
+              "bowler": "N Senamontree",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "N Tanner",
+              "bowler": "N Senamontree",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "N Tanner",
+              "bowler": "N Senamontree",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "N Tanner",
+              "bowler": "N Senamontree",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "N Tanner",
+              "bowler": "N Senamontree",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "DC Smith",
+              "bowler": "P Thongsa",
+              "non_striker": "N Tanner",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "DC Smith",
+              "bowler": "P Thongsa",
+              "non_striker": "N Tanner",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "DC Smith",
+              "bowler": "P Thongsa",
+              "non_striker": "N Tanner",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "N Tanner",
+              "bowler": "P Thongsa",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "N Tanner",
+              "bowler": "P Thongsa",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "N Tanner",
+              "bowler": "P Thongsa",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "N Tanner",
+              "bowler": "N Senamontree",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "DC Smith",
+              "bowler": "N Senamontree",
+              "non_striker": "N Tanner",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "N Tanner",
+              "bowler": "N Senamontree",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "N Tanner",
+              "bowler": "N Senamontree",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "N Tanner",
+              "bowler": "N Senamontree",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "DC Smith",
+              "bowler": "N Senamontree",
+              "non_striker": "N Tanner",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "DC Smith",
+              "bowler": "P Thongsa",
+              "non_striker": "N Tanner",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "DC Smith",
+              "bowler": "P Thongsa",
+              "non_striker": "N Tanner",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "N Tanner",
+              "bowler": "P Thongsa",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "N Tanner",
+                  "fielders": [
+                    {
+                      "name": "C Pengkumta"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "J Tuffin",
+              "bowler": "P Thongsa",
+              "non_striker": "DC Smith",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "DC Smith",
+              "bowler": "P Thongsa",
+              "non_striker": "J Tuffin",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "DC Smith",
+              "bowler": "P Thongsa",
+              "non_striker": "J Tuffin",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "DC Smith",
+                  "fielders": [
+                    {
+                      "name": "N Senamontree"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "J Tuffin",
+              "bowler": "A Wichakam",
+              "non_striker": "JEA Doctora",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "J Tuffin",
+              "bowler": "A Wichakam",
+              "non_striker": "JEA Doctora",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "J Tuffin",
+              "bowler": "A Wichakam",
+              "non_striker": "JEA Doctora",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "J Tuffin",
+              "bowler": "A Wichakam",
+              "non_striker": "JEA Doctora",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "J Tuffin",
+              "bowler": "A Wichakam",
+              "non_striker": "JEA Doctora",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "J Tuffin",
+              "bowler": "A Wichakam",
+              "non_striker": "JEA Doctora",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "JEA Doctora",
+              "bowler": "T Buri",
+              "non_striker": "J Tuffin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "J Tuffin",
+              "bowler": "T Buri",
+              "non_striker": "JEA Doctora",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "J Tuffin",
+              "bowler": "T Buri",
+              "non_striker": "JEA Doctora",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "J Tuffin",
+              "bowler": "T Buri",
+              "non_striker": "JEA Doctora",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "J Tuffin",
+                  "fielders": [
+                    {
+                      "name": "P Thongsa"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "ASF Sirah",
+              "bowler": "T Buri",
+              "non_striker": "JEA Doctora",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "JEA Doctora",
+              "bowler": "T Buri",
+              "non_striker": "ASF Sirah",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "ASF Sirah",
+              "bowler": "A Wichakam",
+              "non_striker": "JEA Doctora",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "JEA Doctora",
+              "bowler": "A Wichakam",
+              "non_striker": "ASF Sirah",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              },
+              "wickets": [
+                {
+                  "player_out": "ASF Sirah",
+                  "fielders": [
+                    {
+                      "name": "A Wichakam"
+                    }
+                  ],
+                  "kind": "run out"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "JEA Doctora",
+              "bowler": "A Wichakam",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "Kulwinderjeet Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "Kulwinderjeet Singh",
+              "bowler": "A Wichakam",
+              "non_striker": "JEA Doctora",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "Kulwinderjeet Singh",
+              "bowler": "A Wichakam",
+              "non_striker": "JEA Doctora",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "JEA Doctora",
+              "bowler": "A Wichakam",
+              "non_striker": "Kulwinderjeet Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "JEA Doctora",
+                  "fielders": [
+                    {
+                      "name": "C Chatphaisan"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "Kulwinderjeet Singh",
+              "bowler": "C Pengkumta",
+              "non_striker": "R Goodwin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "R Goodwin",
+              "bowler": "C Pengkumta",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Kulwinderjeet Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "R Goodwin",
+              "bowler": "C Pengkumta",
+              "non_striker": "Kulwinderjeet Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "R Goodwin",
+              "bowler": "C Pengkumta",
+              "non_striker": "Kulwinderjeet Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "R Goodwin",
+              "bowler": "C Pengkumta",
+              "non_striker": "Kulwinderjeet Singh",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "R Goodwin",
+              "bowler": "C Pengkumta",
+              "non_striker": "Kulwinderjeet Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.6",
+              "batter": "R Goodwin",
+              "bowler": "C Pengkumta",
+              "non_striker": "Kulwinderjeet Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              },
+              "wickets": [
+                {
+                  "player_out": "Kulwinderjeet Singh",
+                  "fielders": [
+                    {
+                      "name": "Y Saranonnakkun"
+                    }
+                  ],
+                  "kind": "run out"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 18,
+          "deliveries": [
+            {
+              "actual_delivery": "18.1",
+              "batter": "R Goodwin",
+              "bowler": "T Buri",
+              "non_striker": "CJ Stamp",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.2",
+              "batter": "CJ Stamp",
+              "bowler": "T Buri",
+              "non_striker": "R Goodwin",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "18.3",
+              "batter": "CJ Stamp",
+              "bowler": "T Buri",
+              "non_striker": "R Goodwin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.4",
+              "batter": "R Goodwin",
+              "bowler": "T Buri",
+              "non_striker": "CJ Stamp",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.5",
+              "batter": "CJ Stamp",
+              "bowler": "T Buri",
+              "non_striker": "R Goodwin",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "18.6",
+              "batter": "CJ Stamp",
+              "bowler": "T Buri",
+              "non_striker": "R Goodwin",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 19,
+          "deliveries": [
+            {
+              "actual_delivery": "19.1",
+              "batter": "R Goodwin",
+              "bowler": "C Pengkumta",
+              "non_striker": "CJ Stamp",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.2",
+              "batter": "CJ Stamp",
+              "bowler": "C Pengkumta",
+              "non_striker": "R Goodwin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.3",
+              "batter": "R Goodwin",
+              "bowler": "C Pengkumta",
+              "extras": {
+                "legbyes": 2
+              },
+              "non_striker": "CJ Stamp",
+              "runs": {
+                "batter": 0,
+                "extras": 2,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "19.4",
+              "batter": "R Goodwin",
+              "bowler": "C Pengkumta",
+              "non_striker": "CJ Stamp",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.5",
+              "batter": "CJ Stamp",
+              "bowler": "C Pengkumta",
+              "non_striker": "R Goodwin",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "19.6",
+              "batter": "CJ Stamp",
+              "bowler": "C Pengkumta",
+              "non_striker": "R Goodwin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ]
+    },
+    {
+      "team": "Thailand",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "AP Yadav",
+              "bowler": "Huzaifa Mohammed",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "P Suanchuai",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.1",
+              "batter": "AP Yadav",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "P Suanchuai",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "AP Yadav",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "P Suanchuai",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "AP Yadav",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "P Suanchuai",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "AP Yadav",
+              "bowler": "Huzaifa Mohammed",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "P Suanchuai",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "AP Yadav",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "P Suanchuai",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "P Suanchuai",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "P Suanchuai",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "AP Yadav",
+              "bowler": "J Tuffin",
+              "non_striker": "P Suanchuai",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "P Suanchuai",
+              "bowler": "J Tuffin",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "P Suanchuai",
+              "bowler": "J Tuffin",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "P Suanchuai",
+              "bowler": "J Tuffin",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "P Suanchuai",
+              "bowler": "J Tuffin",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "P Suanchuai",
+              "bowler": "J Tuffin",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "P Suanchuai",
+              "bowler": "J Tuffin",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "AP Yadav",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "P Suanchuai",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "P Suanchuai",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "P Suanchuai",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "P Suanchuai",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "P Suanchuai",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "AP Yadav",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "P Suanchuai",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "P Suanchuai",
+              "bowler": "J Tuffin",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "P Suanchuai",
+              "bowler": "J Tuffin",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "P Suanchuai",
+              "bowler": "J Tuffin",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "P Suanchuai",
+                  "fielders": [
+                    {
+                      "name": "CJ Stamp"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "Y Saranonnakkun",
+              "bowler": "J Tuffin",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "Y Saranonnakkun",
+              "bowler": "J Tuffin",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "AP Yadav",
+              "bowler": "J Tuffin",
+              "non_striker": "Y Saranonnakkun",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "Y Saranonnakkun",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "Y Saranonnakkun",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "Y Saranonnakkun",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "AP Yadav",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "Y Saranonnakkun",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "AP Yadav",
+              "bowler": "Huzaifa Mohammed",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Y Saranonnakkun",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "AP Yadav",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "Y Saranonnakkun",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "Y Saranonnakkun",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "AP Yadav",
+              "bowler": "JEA Doctora",
+              "non_striker": "Y Saranonnakkun",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "AP Yadav",
+              "bowler": "JEA Doctora",
+              "non_striker": "Y Saranonnakkun",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "Y Saranonnakkun",
+              "bowler": "JEA Doctora",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "Y Saranonnakkun",
+              "bowler": "JEA Doctora",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "Y Saranonnakkun",
+              "bowler": "JEA Doctora",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "Y Saranonnakkun",
+              "bowler": "JEA Doctora",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "Y Saranonnakkun",
+              "bowler": "JEA Doctora",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "Y Saranonnakkun",
+              "bowler": "G Chohan",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "Y Saranonnakkun",
+              "bowler": "G Chohan",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "AP Yadav",
+              "bowler": "G Chohan",
+              "non_striker": "Y Saranonnakkun",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "AP Yadav",
+              "bowler": "G Chohan",
+              "non_striker": "Y Saranonnakkun",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "AP Yadav",
+              "bowler": "G Chohan",
+              "non_striker": "Y Saranonnakkun",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "AP Yadav",
+              "bowler": "G Chohan",
+              "non_striker": "Y Saranonnakkun",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "AP Yadav",
+              "bowler": "N Tanner",
+              "non_striker": "Y Saranonnakkun",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "Y Saranonnakkun",
+              "bowler": "N Tanner",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "AP Yadav",
+              "bowler": "N Tanner",
+              "non_striker": "Y Saranonnakkun",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "AP Yadav",
+              "bowler": "N Tanner",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "Y Saranonnakkun",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "Y Saranonnakkun",
+              "bowler": "N Tanner",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "AP Yadav",
+              "bowler": "N Tanner",
+              "non_striker": "Y Saranonnakkun",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "Y Saranonnakkun",
+              "bowler": "ASF Sirah",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Y Saranonnakkun",
+                  "fielders": [
+                    {
+                      "name": "JEA Doctora"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "AV Lazarus",
+              "bowler": "ASF Sirah",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "AP Yadav",
+              "bowler": "ASF Sirah",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "AP Yadav",
+              "bowler": "ASF Sirah",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "AV Lazarus",
+              "bowler": "ASF Sirah",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "AV Lazarus",
+              "bowler": "ASF Sirah",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "AP Yadav",
+              "bowler": "N Tanner",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "AV Lazarus",
+              "bowler": "N Tanner",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "AV Lazarus",
+              "bowler": "N Tanner",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "AP Yadav",
+              "bowler": "N Tanner",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "AV Lazarus",
+              "bowler": "N Tanner",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "AP Yadav",
+              "bowler": "N Tanner",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "AP Yadav",
+              "bowler": "ASF Sirah",
+              "extras": {
+                "wides": 3
+              },
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 3,
+                "total": 3
+              }
+            },
+            {
+              "actual_delivery": "10.1",
+              "batter": "AP Yadav",
+              "bowler": "ASF Sirah",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.1",
+              "batter": "AP Yadav",
+              "bowler": "ASF Sirah",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "AP Yadav",
+              "bowler": "ASF Sirah",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "AP Yadav",
+              "bowler": "ASF Sirah",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "AP Yadav",
+              "bowler": "ASF Sirah",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "AP Yadav",
+              "bowler": "ASF Sirah",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "AP Yadav",
+              "bowler": "ASF Sirah",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "AP Yadav",
+              "bowler": "ASF Sirah",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "AP Yadav",
+              "bowler": "G Chohan",
+              "extras": {
+                "noballs": 1
+              },
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 1,
+                "extras": 1,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "11.1",
+              "batter": "AV Lazarus",
+              "bowler": "G Chohan",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "AP Yadav",
+              "bowler": "G Chohan",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "AP Yadav",
+              "bowler": "G Chohan",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "AP Yadav",
+              "bowler": "G Chohan",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "AV Lazarus",
+              "bowler": "G Chohan",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "AV Lazarus",
+              "bowler": "G Chohan",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "AV Lazarus",
+              "bowler": "G Chohan",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "AV Lazarus",
+              "bowler": "G Chohan",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "AV Lazarus",
+              "bowler": "ASF Sirah",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "AV Lazarus",
+              "bowler": "ASF Sirah",
+              "non_striker": "AP Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "AP Yadav",
+              "bowler": "ASF Sirah",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "AP Yadav",
+              "bowler": "ASF Sirah",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "AP Yadav",
+              "bowler": "ASF Sirah",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "AP Yadav",
+                  "fielders": [
+                    {
+                      "name": "R Goodwin"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "C Chatphaisan",
+              "bowler": "ASF Sirah",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "AV Lazarus",
+              "bowler": "J Tuffin",
+              "non_striker": "C Chatphaisan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "C Chatphaisan",
+              "bowler": "J Tuffin",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "C Chatphaisan",
+              "bowler": "J Tuffin",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "AV Lazarus",
+              "bowler": "J Tuffin",
+              "non_striker": "C Chatphaisan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "AV Lazarus",
+              "bowler": "J Tuffin",
+              "non_striker": "C Chatphaisan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "C Chatphaisan",
+              "bowler": "J Tuffin",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "C Chatphaisan",
+              "bowler": "J Tuffin",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "AV Lazarus",
+              "bowler": "ASF Sirah",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "C Chatphaisan",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.1",
+              "batter": "AV Lazarus",
+              "bowler": "ASF Sirah",
+              "non_striker": "C Chatphaisan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "C Chatphaisan",
+              "bowler": "ASF Sirah",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "AV Lazarus",
+              "bowler": "ASF Sirah",
+              "non_striker": "C Chatphaisan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "C Chatphaisan",
+              "bowler": "ASF Sirah",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "C Chatphaisan",
+                  "fielders": [
+                    {
+                      "name": "A Donovan"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "S Rungrueang",
+              "bowler": "ASF Sirah",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "S Rungrueang",
+              "bowler": "ASF Sirah",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "S Rungrueang",
+              "bowler": "J Tuffin",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "S Rungrueang",
+              "bowler": "J Tuffin",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "S Rungrueang",
+              "bowler": "J Tuffin",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "S Rungrueang",
+              "bowler": "J Tuffin",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "AV Lazarus",
+              "bowler": "J Tuffin",
+              "non_striker": "S Rungrueang",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "AV Lazarus",
+              "bowler": "J Tuffin",
+              "non_striker": "S Rungrueang",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "AV Lazarus",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "S Rungrueang",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "S Rungrueang",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "S Rungrueang",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "S Rungrueang",
+                  "fielders": [
+                    {
+                      "name": "J Tuffin"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "P Thongsa",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "P Thongsa",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "P Thongsa",
+              "bowler": "Huzaifa Mohammed",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "P Thongsa",
+              "bowler": "N Tanner",
+              "non_striker": "AV Lazarus",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "AV Lazarus",
+              "bowler": "N Tanner",
+              "non_striker": "P Thongsa",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "AV Lazarus",
+              "bowler": "N Tanner",
+              "non_striker": "P Thongsa",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.7,
+          "type": "mandatory"
+        }
+      ],
+      "target": {
+        "overs": 20,
+        "runs": 122
+      }
+    }
+  ]
+}

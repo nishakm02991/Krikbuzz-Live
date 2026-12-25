@@ -1,0 +1,649 @@
+
+/* =========================================
+   KRIKBUZZ LIVE - AI COMMENTARY PAGE
+   PREMIUM CRICKET DASHBOARD DESIGN
+========================================= */
+
+.commentary-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 30px;
+  color: #eaf2ff;
+  background:
+    radial-gradient(
+      circle at 85% 0%,
+      rgba(22, 133, 255, 0.08),
+      transparent 32%
+    ),
+    #070d1b;
+  box-sizing: border-box;
+}
+
+.commentary-page * {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   PAGE HEADING
+========================================= */
+
+.commentary-page .page-heading {
+  position: relative;
+  margin-bottom: 28px;
+}
+
+.commentary-page .page-heading-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  margin-bottom: 17px;
+  border: 1px solid #245783;
+  border-radius: 14px;
+  background: rgba(22, 133, 255, 0.13);
+  color: #38bdf8;
+}
+
+.commentary-page .page-heading h1 {
+  margin: 0 0 10px;
+  color: #f1f5f9;
+  font-size: 30px;
+  font-weight: 850;
+  letter-spacing: -0.7px;
+}
+
+.commentary-page .page-heading p {
+  max-width: 650px;
+  margin: 0;
+  color: #91a5c1;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   MATCH CENTRE BANNER
+========================================= */
+
+.commentary-match-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 24px;
+  margin-bottom: 25px;
+  overflow: hidden;
+  border: 1px solid #21476b;
+  border-radius: 16px;
+  background: linear-gradient(
+    115deg,
+    #142e4c,
+    #102039 65%,
+    #102b49
+  );
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.17);
+}
+
+.commentary-match-banner::after {
+  content: "";
+  position: absolute;
+  top: -85px;
+  right: -35px;
+  width: 180px;
+  height: 180px;
+  border: 1px solid rgba(56, 189, 248, 0.15);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 25px rgba(56, 189, 248, 0.025),
+    0 0 0 50px rgba(56, 189, 248, 0.02);
+  pointer-events: none;
+}
+
+.commentary-live-icon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  border: 1px solid #28618c;
+  border-radius: 14px;
+  background: rgba(22, 133, 255, 0.14);
+  color: #53c5ff;
+}
+
+.commentary-match-banner > div:nth-child(2) {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  min-width: 0;
+}
+
+.commentary-match-banner span {
+  display: block;
+  margin-bottom: 7px;
+  color: #51c5ff;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 1.5px;
+}
+
+.commentary-match-banner h2 {
+  margin: 0 0 6px;
+  color: #f1f5f9;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.commentary-match-banner p {
+  margin: 0;
+  color: #9db5d0;
+  font-size: 12px;
+}
+
+.commentary-match-banner button {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 41px;
+  padding: 0 17px;
+  border: 1px solid #327bb5;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #1678d6, #1256a5);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.commentary-match-banner button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #2696ef, #176ac2);
+  transform: translateY(-2px);
+}
+
+.commentary-match-banner button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   MAIN COMMENTARY SECTION
+========================================= */
+
+.commentary-content {
+  padding: 24px;
+  margin-bottom: 22px;
+  border: 1px solid #1d3857;
+  border-radius: 15px;
+  background: linear-gradient(
+    145deg,
+    #101f34,
+    #0c192b
+  );
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.13);
+}
+
+.commentary-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding-bottom: 19px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #203750;
+}
+
+.commentary-section-heading svg {
+  color: #55baff;
+}
+
+.commentary-section-heading h2 {
+  margin: 0;
+  color: #e8f1fc;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+/* =========================================
+   COMMENTARY LIST
+========================================= */
+
+.commentary-list {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.commentary-result {
+  position: relative;
+  padding: 21px;
+  border: 1px solid #254665;
+  border-radius: 12px;
+  background: #0d1b2e;
+  transition: 0.22s ease;
+}
+
+.commentary-result:hover {
+  border-color: #3479a9;
+  background: #10223a;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+}
+
+.commentary-entry-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+  padding-bottom: 13px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #203750;
+}
+
+.commentary-entry-heading > svg {
+  color: #38bdf8;
+}
+
+.commentary-entry-heading > span:first-of-type {
+  color: #63c5ff;
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.commentary-time {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  color: #829bb7;
+  font-size: 10px;
+  font-weight: 550;
+}
+
+.commentary-time svg {
+  color: #60a5fa;
+}
+
+/* =========================================
+   MARKDOWN COMMENTARY CONTENT
+========================================= */
+
+.commentary-result > p {
+  margin: 0 0 13px;
+  color: #c2d2e5;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.commentary-result > p:last-child {
+  margin-bottom: 0;
+}
+
+.commentary-result h1,
+.commentary-result h2,
+.commentary-result h3,
+.commentary-result h4 {
+  margin: 18px 0 10px;
+  color: #eaf4ff;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.commentary-result h1 {
+  font-size: 20px;
+}
+
+.commentary-result h2 {
+  font-size: 18px;
+}
+
+.commentary-result h3 {
+  font-size: 15px;
+}
+
+.commentary-result h4 {
+  font-size: 13px;
+}
+
+.commentary-result strong {
+  color: #70caff;
+  font-weight: 800;
+}
+
+.commentary-result em {
+  color: #b8d9f5;
+}
+
+.commentary-result ul,
+.commentary-result ol {
+  padding-left: 22px;
+  margin: 10px 0 15px;
+  color: #b9cce0;
+}
+
+.commentary-result li {
+  padding-left: 4px;
+  margin-bottom: 8px;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.commentary-result blockquote {
+  padding: 12px 16px;
+  margin: 15px 0;
+  border-left: 3px solid #1685ff;
+  border-radius: 0 8px 8px 0;
+  background: rgba(22, 133, 255, 0.08);
+  color: #b9d8f2;
+}
+
+.commentary-result code {
+  padding: 3px 6px;
+  border-radius: 5px;
+  background: #172c45;
+  color: #75d3ff;
+  font-size: 11px;
+}
+
+.commentary-result pre {
+  padding: 15px;
+  overflow-x: auto;
+  border: 1px solid #294563;
+  border-radius: 9px;
+  background: #081525;
+}
+
+.commentary-result pre code {
+  padding: 0;
+  background: transparent;
+  color: #c6e7ff;
+}
+
+.commentary-result a {
+  color: #55baff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.commentary-result hr {
+  border: none;
+  border-top: 1px solid #29415b;
+  margin: 17px 0;
+}
+
+/* =========================================
+   LOADING STATE
+========================================= */
+
+.commentary-loading {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 230px;
+  gap: 15px;
+  border: 1px dashed #294563;
+  border-radius: 11px;
+  background: #0d1b2e;
+}
+
+.commentary-loading svg {
+  color: #38bdf8;
+}
+
+.commentary-loading p {
+  margin: 0;
+  color: #9bb0c9;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+/* =========================================
+   ERROR STATE
+========================================= */
+
+.commentary-error {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 230px;
+  padding: 25px;
+  border: 1px solid rgba(248, 113, 113, 0.25);
+  border-radius: 11px;
+  background: rgba(127, 29, 29, 0.1);
+  text-align: center;
+}
+
+.commentary-error > svg {
+  margin-bottom: 13px;
+  color: #f87171;
+}
+
+.commentary-error p {
+  margin: 0 0 18px;
+  color: #fca5a5;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.commentary-error button {
+  min-height: 38px;
+  padding: 0 18px;
+  border: 1px solid #a84444;
+  border-radius: 8px;
+  background: #7f2929;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.commentary-error button:hover:not(:disabled) {
+  background: #a83232;
+}
+
+.commentary-error button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.commentary-empty {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 260px;
+  padding: 30px 20px;
+  border: 1px dashed #294563;
+  border-radius: 11px;
+  background: #0d1b2e;
+  text-align: center;
+}
+
+.commentary-empty > svg {
+  margin-bottom: 16px;
+  color: #55baff;
+}
+
+.commentary-empty h3 {
+  margin: 0 0 9px;
+  color: #eaf2ff;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.commentary-empty p {
+  max-width: 420px;
+  margin: 0 0 19px;
+  color: #91a5c1;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.commentary-empty button {
+  min-height: 39px;
+  padding: 0 18px;
+  border: 1px solid #327bb5;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #1678d6, #1256a5);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.commentary-empty button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #2696ef, #176ac2);
+}
+
+.commentary-empty button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   DISCLAIMER
+========================================= */
+
+.commentary-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 15px 17px;
+  margin: 0;
+  border: 1px solid rgba(251, 191, 36, 0.23);
+  border-radius: 10px;
+  background: rgba(120, 83, 13, 0.1);
+  color: #c7ae79;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   REFRESH ANIMATION
+========================================= */
+
+.commentary-page .spin {
+  animation: commentary-spin 1s linear infinite;
+}
+
+@keyframes commentary-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .commentary-page {
+    padding: 23px;
+  }
+
+  .commentary-page .page-heading h1 {
+    font-size: 27px;
+  }
+
+  .commentary-content {
+    padding: 20px;
+  }
+}
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .commentary-page {
+    padding: 15px;
+  }
+
+  .commentary-page .page-heading h1 {
+    font-size: 23px;
+  }
+
+  .commentary-page .page-heading p {
+    font-size: 12px;
+  }
+
+  .commentary-match-banner {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 13px;
+    padding: 17px;
+  }
+
+  .commentary-live-icon {
+    width: 45px;
+    height: 45px;
+  }
+
+  .commentary-match-banner > div:nth-child(2) {
+    flex-basis: calc(100% - 60px);
+  }
+
+  .commentary-match-banner h2 {
+    font-size: 17px;
+  }
+
+  .commentary-match-banner button {
+    width: 100%;
+  }
+
+  .commentary-content {
+    padding: 15px;
+  }
+
+  .commentary-section-heading h2 {
+    font-size: 16px;
+  }
+
+  .commentary-result {
+    padding: 15px;
+  }
+
+  .commentary-result > p {
+    font-size: 12px;
+  }
+
+  .commentary-time {
+    width: 100%;
+    margin-left: 28px;
+  }
+
+  .commentary-disclaimer {
+    padding: 13px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 380px) {
+  .commentary-page {
+    padding: 11px;
+  }
+
+  .commentary-page .page-heading h1 {
+    font-size: 21px;
+  }
+
+  .commentary-match-banner {
+    padding: 14px;
+  }
+
+  .commentary-content {
+    padding: 12px;
+  }
+}

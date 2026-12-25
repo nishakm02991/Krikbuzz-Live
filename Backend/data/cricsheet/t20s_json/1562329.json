@@ -1,0 +1,3124 @@
+{
+  "meta": {
+    "data_version": "1.3.0",
+    "created": "2026-11-25",
+    "revision": 1
+  },
+  "info": {
+    "balls_per_over": 6,
+    "city": "Kuala Lumpur",
+    "dates": [
+      "2026-11-24"
+    ],
+    "event": {
+      "name": "Malaysia Women's T20I Tri-Series",
+      "match_number": 5
+    },
+    "gender": "female",
+    "match_type": "T20",
+    "match_type_number": 3096,
+    "officials": {
+      "match_referees": [
+        "B Ramani"
+      ],
+      "umpires": [
+        "Nur Hijrah",
+        "Rudy Ismandy"
+      ]
+    },
+    "outcome": {
+      "winner": "Indonesia",
+      "by": {
+        "runs": 91
+      }
+    },
+    "overs": 20,
+    "player_of_match": [
+      "M Corazon"
+    ],
+    "players": {
+      "Indonesia": [
+        "M Corazon",
+        "RD Pangestuti",
+        "NLKWR Dewi",
+        "NPAN Sakarini",
+        "D Wulandari",
+        "KS Kasse",
+        "NMP Suwandewi",
+        "AEE Yaung",
+        "NK Ariani",
+        "L Qiao",
+        "SAN Maypriani"
+      ],
+      "China": [
+        "Wang Huiying",
+        "Wei Haiting",
+        "M Zhu",
+        "Jiaping Li",
+        "Gong Yuting",
+        "Cai Yuzhi",
+        "Lyu Yihan",
+        "Hong Yali",
+        "Wu Ruoruo",
+        "Wang Chunjing",
+        "Yang Shuting"
+      ]
+    },
+    "registry": {
+      "people": {
+        "AEE Yaung": "84287642",
+        "B Ramani": "92ad5353",
+        "Cai Yuzhi": "80d30c5f",
+        "D Wulandari": "8c0d904e",
+        "Gong Yuting": "edcd847a",
+        "Hong Yali": "a375ac64",
+        "Jiaping Li": "35cac794",
+        "KS Kasse": "007a3773",
+        "L Qiao": "2b0deff9",
+        "Lyu Yihan": "6196a626",
+        "M Corazon": "0baa36e0",
+        "M Zhu": "36c3302e",
+        "NK Ariani": "382377a4",
+        "NLKWR Dewi": "d04fc4a4",
+        "NMP Suwandewi": "52b57a65",
+        "NPAN Sakarini": "72b5decf",
+        "Nur Hijrah": "6c068720",
+        "RD Pangestuti": "63fc4b92",
+        "Rudy Ismandy": "84682045",
+        "SAN Maypriani": "ad135bde",
+        "Wang Chunjing": "a0bf11b1",
+        "Wang Huiying": "c84a3e06",
+        "Wei Haiting": "a1e30490",
+        "Wu Ruoruo": "e2c0a704",
+        "Yang Shuting": "927d9612"
+      },
+      "venues": {
+        "Bayuemas Oval, Kuala Lumpur": "8755e10d"
+      }
+    },
+    "season": "2026/27",
+    "team_type": "international",
+    "teams": [
+      "Indonesia",
+      "China"
+    ],
+    "toss": {
+      "decision": "field",
+      "winner": "China"
+    },
+    "venue": "Bayuemas Oval, Kuala Lumpur"
+  },
+  "innings": [
+    {
+      "team": "Indonesia",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "M Corazon",
+              "bowler": "Wang Chunjing",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "M Corazon",
+              "bowler": "Wang Chunjing",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "M Corazon",
+              "bowler": "Wang Chunjing",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "RD Pangestuti",
+              "bowler": "Wang Chunjing",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "RD Pangestuti",
+              "bowler": "Wang Chunjing",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "RD Pangestuti",
+              "bowler": "Wang Chunjing",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "RD Pangestuti",
+              "bowler": "Wang Chunjing",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "M Corazon",
+              "bowler": "Wang Huiying",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "M Corazon",
+              "bowler": "Wang Huiying",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "M Corazon",
+              "bowler": "Wang Huiying",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "RD Pangestuti",
+              "bowler": "Wang Huiying",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "RD Pangestuti",
+              "bowler": "Wang Huiying",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "RD Pangestuti",
+              "bowler": "Wang Huiying",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "RD Pangestuti",
+              "bowler": "Wang Chunjing",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "RD Pangestuti",
+              "bowler": "Wang Chunjing",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "RD Pangestuti",
+              "bowler": "Wang Chunjing",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "RD Pangestuti",
+              "bowler": "Wang Chunjing",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "M Corazon",
+              "bowler": "Wang Chunjing",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "RD Pangestuti",
+              "bowler": "Wang Chunjing",
+              "extras": {
+                "noballs": 1
+              },
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "RD Pangestuti",
+              "bowler": "Wang Chunjing",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "M Corazon",
+              "bowler": "Wang Huiying",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "M Corazon",
+              "bowler": "Wang Huiying",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "M Corazon",
+              "bowler": "Wang Huiying",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "M Corazon",
+              "bowler": "Wang Huiying",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "M Corazon",
+              "bowler": "Wang Huiying",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "M Corazon",
+              "bowler": "Wang Huiying",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "M Corazon",
+              "bowler": "Wang Huiying",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "M Corazon",
+              "bowler": "Jiaping Li",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.1",
+              "batter": "M Corazon",
+              "bowler": "Jiaping Li",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "M Corazon",
+              "bowler": "Jiaping Li",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "M Corazon",
+              "bowler": "Jiaping Li",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "M Corazon",
+              "bowler": "Jiaping Li",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "M Corazon",
+              "bowler": "Jiaping Li",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "RD Pangestuti",
+              "bowler": "Jiaping Li",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "RD Pangestuti",
+              "bowler": "Jiaping Li",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "M Corazon",
+              "bowler": "M Zhu",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "M Corazon",
+              "bowler": "M Zhu",
+              "extras": {
+                "noballs": 1
+              },
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 1,
+                "extras": 1,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "RD Pangestuti",
+              "bowler": "M Zhu",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "RD Pangestuti",
+              "bowler": "M Zhu",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "M Corazon",
+              "bowler": "M Zhu",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "M Corazon",
+              "bowler": "M Zhu",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "M Corazon",
+              "bowler": "M Zhu",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "RD Pangestuti",
+              "bowler": "Yang Shuting",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "M Corazon",
+              "bowler": "Yang Shuting",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "RD Pangestuti",
+              "bowler": "Yang Shuting",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "M Corazon",
+              "bowler": "Yang Shuting",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "RD Pangestuti",
+              "bowler": "Yang Shuting",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "RD Pangestuti",
+              "bowler": "Yang Shuting",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "RD Pangestuti",
+              "bowler": "Yang Shuting",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "M Corazon",
+              "bowler": "Wu Ruoruo",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.1",
+              "batter": "M Corazon",
+              "bowler": "Wu Ruoruo",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.1",
+              "batter": "M Corazon",
+              "bowler": "Wu Ruoruo",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "M Corazon",
+              "bowler": "Wu Ruoruo",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "RD Pangestuti",
+              "bowler": "Wu Ruoruo",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "M Corazon",
+              "bowler": "Wu Ruoruo",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "M Corazon",
+              "bowler": "Wu Ruoruo",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "M Corazon",
+              "bowler": "Wu Ruoruo",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "M Corazon",
+              "bowler": "Wu Ruoruo",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "RD Pangestuti",
+              "bowler": "Yang Shuting",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "M Corazon",
+              "bowler": "Yang Shuting",
+              "non_striker": "RD Pangestuti",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "RD Pangestuti",
+              "bowler": "Yang Shuting",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "RD Pangestuti",
+                  "fielders": [
+                    {
+                      "name": "Hong Yali"
+                    }
+                  ],
+                  "kind": "stumped"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "NLKWR Dewi",
+              "bowler": "Yang Shuting",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "M Corazon",
+              "bowler": "Yang Shuting",
+              "non_striker": "NLKWR Dewi",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "M Corazon",
+              "bowler": "Yang Shuting",
+              "non_striker": "NLKWR Dewi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "M Corazon",
+              "bowler": "Wu Ruoruo",
+              "non_striker": "NLKWR Dewi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "NLKWR Dewi",
+              "bowler": "Wu Ruoruo",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "NLKWR Dewi",
+              "bowler": "Wu Ruoruo",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "M Corazon",
+              "bowler": "Wu Ruoruo",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "NLKWR Dewi",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "M Corazon",
+              "bowler": "Wu Ruoruo",
+              "non_striker": "NLKWR Dewi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "M Corazon",
+              "bowler": "Wu Ruoruo",
+              "non_striker": "NLKWR Dewi",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "M Corazon",
+              "bowler": "Wu Ruoruo",
+              "non_striker": "NLKWR Dewi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "NLKWR Dewi",
+              "bowler": "Yang Shuting",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "M Corazon",
+              "bowler": "Yang Shuting",
+              "non_striker": "NLKWR Dewi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "NLKWR Dewi",
+              "bowler": "Yang Shuting",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "NLKWR Dewi",
+              "bowler": "Yang Shuting",
+              "extras": {
+                "wides": 2
+              },
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 0,
+                "extras": 2,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "M Corazon",
+              "bowler": "Yang Shuting",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "NLKWR Dewi",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "M Corazon",
+              "bowler": "Yang Shuting",
+              "non_striker": "NLKWR Dewi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "NLKWR Dewi",
+              "bowler": "Yang Shuting",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "NLKWR Dewi",
+              "bowler": "Yang Shuting",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "M Corazon",
+              "bowler": "Gong Yuting",
+              "non_striker": "NLKWR Dewi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "NLKWR Dewi",
+              "bowler": "Gong Yuting",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "M Corazon",
+              "bowler": "Gong Yuting",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "NLKWR Dewi",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "M Corazon",
+              "bowler": "Gong Yuting",
+              "non_striker": "NLKWR Dewi",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "M Corazon",
+              "bowler": "Gong Yuting",
+              "non_striker": "NLKWR Dewi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "NLKWR Dewi",
+              "bowler": "Gong Yuting",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "NLKWR Dewi",
+              "bowler": "Gong Yuting",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "NLKWR Dewi",
+                  "fielders": [
+                    {
+                      "name": "Jiaping Li"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "NPAN Sakarini",
+              "bowler": "Gong Yuting",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "NPAN Sakarini",
+              "bowler": "M Zhu",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "NPAN Sakarini",
+              "bowler": "M Zhu",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "NPAN Sakarini",
+              "bowler": "M Zhu",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "M Corazon",
+              "bowler": "M Zhu",
+              "non_striker": "NPAN Sakarini",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "M Corazon",
+              "bowler": "M Zhu",
+              "non_striker": "NPAN Sakarini",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "NPAN Sakarini",
+              "bowler": "M Zhu",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "NPAN Sakarini",
+              "bowler": "Gong Yuting",
+              "non_striker": "M Corazon",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "M Corazon",
+              "bowler": "Gong Yuting",
+              "non_striker": "NPAN Sakarini",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "M Corazon",
+              "bowler": "Gong Yuting",
+              "non_striker": "NPAN Sakarini",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "M Corazon",
+                  "fielders": [
+                    {
+                      "name": "M Zhu"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "D Wulandari",
+              "bowler": "Gong Yuting",
+              "non_striker": "NPAN Sakarini",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "D Wulandari",
+              "bowler": "Gong Yuting",
+              "non_striker": "NPAN Sakarini",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "D Wulandari",
+              "bowler": "Gong Yuting",
+              "non_striker": "NPAN Sakarini",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "NPAN Sakarini",
+              "bowler": "M Zhu",
+              "non_striker": "D Wulandari",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "D Wulandari",
+              "bowler": "M Zhu",
+              "non_striker": "NPAN Sakarini",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "D Wulandari",
+              "bowler": "M Zhu",
+              "non_striker": "NPAN Sakarini",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "NPAN Sakarini",
+              "bowler": "M Zhu",
+              "non_striker": "D Wulandari",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "D Wulandari",
+              "bowler": "M Zhu",
+              "non_striker": "NPAN Sakarini",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "D Wulandari",
+              "bowler": "M Zhu",
+              "non_striker": "NPAN Sakarini",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "NPAN Sakarini",
+              "bowler": "Gong Yuting",
+              "non_striker": "D Wulandari",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "NPAN Sakarini",
+              "bowler": "Gong Yuting",
+              "non_striker": "D Wulandari",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "NPAN Sakarini",
+              "bowler": "Gong Yuting",
+              "non_striker": "D Wulandari",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "D Wulandari",
+              "bowler": "Gong Yuting",
+              "non_striker": "NPAN Sakarini",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "D Wulandari",
+              "bowler": "Gong Yuting",
+              "non_striker": "NPAN Sakarini",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "NPAN Sakarini",
+              "bowler": "Gong Yuting",
+              "non_striker": "D Wulandari",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "D Wulandari",
+              "bowler": "M Zhu",
+              "non_striker": "NPAN Sakarini",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "D Wulandari",
+                  "fielders": [
+                    {
+                      "name": "Hong Yali"
+                    }
+                  ],
+                  "kind": "stumped"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "KS Kasse",
+              "bowler": "M Zhu",
+              "non_striker": "NPAN Sakarini",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "NPAN Sakarini",
+              "bowler": "M Zhu",
+              "non_striker": "KS Kasse",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "KS Kasse",
+              "bowler": "M Zhu",
+              "non_striker": "NPAN Sakarini",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "KS Kasse",
+              "bowler": "M Zhu",
+              "non_striker": "NPAN Sakarini",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "KS Kasse",
+              "bowler": "M Zhu",
+              "non_striker": "NPAN Sakarini",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "KS Kasse",
+              "bowler": "Gong Yuting",
+              "non_striker": "NPAN Sakarini",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "NPAN Sakarini",
+              "bowler": "Gong Yuting",
+              "non_striker": "KS Kasse",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "NPAN Sakarini",
+                  "fielders": [
+                    {
+                      "name": "M Zhu"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "NMP Suwandewi",
+              "bowler": "Gong Yuting",
+              "non_striker": "KS Kasse",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "NMP Suwandewi",
+              "bowler": "Gong Yuting",
+              "non_striker": "KS Kasse",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "KS Kasse",
+              "bowler": "Gong Yuting",
+              "non_striker": "NMP Suwandewi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.6",
+              "batter": "NMP Suwandewi",
+              "bowler": "Gong Yuting",
+              "non_striker": "KS Kasse",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "NMP Suwandewi",
+                  "fielders": [
+                    {
+                      "name": "Wei Haiting"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 18,
+          "deliveries": [
+            {
+              "actual_delivery": "18.1",
+              "batter": "KS Kasse",
+              "bowler": "Yang Shuting",
+              "non_striker": "AEE Yaung",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "18.2",
+              "batter": "KS Kasse",
+              "bowler": "Yang Shuting",
+              "non_striker": "AEE Yaung",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.3",
+              "batter": "AEE Yaung",
+              "bowler": "Yang Shuting",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "KS Kasse",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.3",
+              "batter": "AEE Yaung",
+              "bowler": "Yang Shuting",
+              "non_striker": "KS Kasse",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "18.4",
+              "batter": "AEE Yaung",
+              "bowler": "Yang Shuting",
+              "non_striker": "KS Kasse",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "18.5",
+              "batter": "AEE Yaung",
+              "bowler": "Yang Shuting",
+              "non_striker": "KS Kasse",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "AEE Yaung",
+                  "fielders": [
+                    {
+                      "name": "Hong Yali"
+                    }
+                  ],
+                  "kind": "stumped"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "18.6",
+              "batter": "NK Ariani",
+              "bowler": "Yang Shuting",
+              "non_striker": "KS Kasse",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 19,
+          "deliveries": [
+            {
+              "actual_delivery": "19.1",
+              "batter": "KS Kasse",
+              "bowler": "Jiaping Li",
+              "non_striker": "NK Ariani",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "19.2",
+              "batter": "KS Kasse",
+              "bowler": "Jiaping Li",
+              "non_striker": "NK Ariani",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "19.3",
+              "batter": "KS Kasse",
+              "bowler": "Jiaping Li",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "NK Ariani",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.3",
+              "batter": "KS Kasse",
+              "bowler": "Jiaping Li",
+              "non_striker": "NK Ariani",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "19.4",
+              "batter": "KS Kasse",
+              "bowler": "Jiaping Li",
+              "non_striker": "NK Ariani",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.5",
+              "batter": "NK Ariani",
+              "bowler": "Jiaping Li",
+              "non_striker": "KS Kasse",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.6",
+              "batter": "KS Kasse",
+              "bowler": "Jiaping Li",
+              "non_striker": "NK Ariani",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "KS Kasse",
+                  "kind": "bowled"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.7,
+          "type": "mandatory"
+        }
+      ]
+    },
+    {
+      "team": "China",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "Wang Huiying",
+              "bowler": "AEE Yaung",
+              "non_striker": "Wei Haiting",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "Wang Huiying",
+              "bowler": "AEE Yaung",
+              "non_striker": "Wei Haiting",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "Wei Haiting",
+              "bowler": "AEE Yaung",
+              "non_striker": "Wang Huiying",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "Wang Huiying",
+              "bowler": "AEE Yaung",
+              "non_striker": "Wei Haiting",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Wang Huiying",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "M Zhu",
+              "bowler": "AEE Yaung",
+              "non_striker": "Wei Haiting",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "M Zhu",
+              "bowler": "AEE Yaung",
+              "non_striker": "Wei Haiting",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "Wei Haiting",
+              "bowler": "NK Ariani",
+              "non_striker": "M Zhu",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "M Zhu",
+              "bowler": "NK Ariani",
+              "non_striker": "Wei Haiting",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "M Zhu",
+              "bowler": "NK Ariani",
+              "non_striker": "Wei Haiting",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "Wei Haiting",
+              "bowler": "NK Ariani",
+              "non_striker": "M Zhu",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "M Zhu",
+              "bowler": "NK Ariani",
+              "non_striker": "Wei Haiting",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "M Zhu",
+              "bowler": "NK Ariani",
+              "non_striker": "Wei Haiting",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "M Zhu",
+                  "fielders": [
+                    {
+                      "name": "L Qiao"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "Wei Haiting",
+              "bowler": "RD Pangestuti",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "Wei Haiting",
+              "bowler": "RD Pangestuti",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "Jiaping Li",
+              "bowler": "RD Pangestuti",
+              "non_striker": "Wei Haiting",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "Jiaping Li",
+              "bowler": "RD Pangestuti",
+              "non_striker": "Wei Haiting",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "Jiaping Li",
+              "bowler": "RD Pangestuti",
+              "non_striker": "Wei Haiting",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "Jiaping Li",
+              "bowler": "RD Pangestuti",
+              "non_striker": "Wei Haiting",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "Jiaping Li",
+              "bowler": "NK Ariani",
+              "non_striker": "Wei Haiting",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "Wei Haiting",
+              "bowler": "NK Ariani",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "Wei Haiting",
+              "bowler": "NK Ariani",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "Wei Haiting",
+              "bowler": "NK Ariani",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "Wei Haiting",
+              "bowler": "NK Ariani",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "Wei Haiting",
+              "bowler": "NK Ariani",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "Jiaping Li",
+              "bowler": "RD Pangestuti",
+              "non_striker": "Wei Haiting",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "Wei Haiting",
+              "bowler": "RD Pangestuti",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "Wei Haiting",
+              "bowler": "RD Pangestuti",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "Jiaping Li",
+              "bowler": "RD Pangestuti",
+              "non_striker": "Wei Haiting",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "Jiaping Li",
+              "bowler": "RD Pangestuti",
+              "non_striker": "Wei Haiting",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "Wei Haiting",
+              "bowler": "RD Pangestuti",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Wei Haiting",
+                  "fielders": [
+                    {
+                      "name": "NLKWR Dewi"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "Jiaping Li",
+              "bowler": "SAN Maypriani",
+              "non_striker": "Gong Yuting",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "Gong Yuting",
+              "bowler": "SAN Maypriani",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "Gong Yuting",
+              "bowler": "SAN Maypriani",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "Gong Yuting",
+              "bowler": "SAN Maypriani",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "Gong Yuting",
+              "bowler": "SAN Maypriani",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "Jiaping Li",
+              "bowler": "SAN Maypriani",
+              "non_striker": "Gong Yuting",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "Jiaping Li",
+              "bowler": "L Qiao",
+              "non_striker": "Gong Yuting",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "Gong Yuting",
+              "bowler": "L Qiao",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "Gong Yuting",
+              "bowler": "L Qiao",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Gong Yuting",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "Cai Yuzhi",
+              "bowler": "L Qiao",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "Cai Yuzhi",
+              "bowler": "L Qiao",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "Jiaping Li",
+              "bowler": "L Qiao",
+              "non_striker": "Cai Yuzhi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "Jiaping Li",
+              "bowler": "L Qiao",
+              "non_striker": "Cai Yuzhi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "Jiaping Li",
+              "bowler": "SAN Maypriani",
+              "non_striker": "Cai Yuzhi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Cai Yuzhi",
+                  "fielders": [
+                    {
+                      "name": "NPAN Sakarini"
+                    },
+                    {
+                      "name": "NMP Suwandewi"
+                    }
+                  ],
+                  "kind": "run out"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "Lyu Yihan",
+              "bowler": "SAN Maypriani",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "Lyu Yihan",
+              "bowler": "SAN Maypriani",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "Lyu Yihan",
+              "bowler": "SAN Maypriani",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "Lyu Yihan",
+              "bowler": "SAN Maypriani",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "Lyu Yihan",
+              "bowler": "SAN Maypriani",
+              "non_striker": "Jiaping Li",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              },
+              "wickets": [
+                {
+                  "player_out": "Jiaping Li",
+                  "fielders": [
+                    {
+                      "name": "M Corazon"
+                    },
+                    {
+                      "name": "NPAN Sakarini"
+                    }
+                  ],
+                  "kind": "run out"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "Lyu Yihan",
+              "bowler": "L Qiao",
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "Hong Yali",
+              "bowler": "L Qiao",
+              "non_striker": "Lyu Yihan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "Hong Yali",
+              "bowler": "L Qiao",
+              "non_striker": "Lyu Yihan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "Hong Yali",
+              "bowler": "L Qiao",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "Lyu Yihan",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "Lyu Yihan",
+              "bowler": "L Qiao",
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "Lyu Yihan",
+              "bowler": "L Qiao",
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "Lyu Yihan",
+              "bowler": "SAN Maypriani",
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "Lyu Yihan",
+              "bowler": "SAN Maypriani",
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "Hong Yali",
+              "bowler": "SAN Maypriani",
+              "non_striker": "Lyu Yihan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "Hong Yali",
+              "bowler": "SAN Maypriani",
+              "non_striker": "Lyu Yihan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "Lyu Yihan",
+              "bowler": "SAN Maypriani",
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "Lyu Yihan",
+              "bowler": "SAN Maypriani",
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "Hong Yali",
+              "bowler": "AEE Yaung",
+              "non_striker": "Lyu Yihan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "Hong Yali",
+              "bowler": "AEE Yaung",
+              "non_striker": "Lyu Yihan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "Hong Yali",
+              "bowler": "AEE Yaung",
+              "non_striker": "Lyu Yihan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "Hong Yali",
+              "bowler": "AEE Yaung",
+              "non_striker": "Lyu Yihan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "Lyu Yihan",
+              "bowler": "AEE Yaung",
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "Lyu Yihan",
+              "bowler": "AEE Yaung",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "Lyu Yihan",
+              "bowler": "AEE Yaung",
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "Lyu Yihan",
+              "bowler": "M Corazon",
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "Hong Yali",
+              "bowler": "M Corazon",
+              "non_striker": "Lyu Yihan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "Hong Yali",
+              "bowler": "M Corazon",
+              "non_striker": "Lyu Yihan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "Hong Yali",
+              "bowler": "M Corazon",
+              "non_striker": "Lyu Yihan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "Lyu Yihan",
+              "bowler": "M Corazon",
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "Hong Yali",
+              "bowler": "M Corazon",
+              "non_striker": "Lyu Yihan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "Hong Yali",
+              "bowler": "AEE Yaung",
+              "non_striker": "Lyu Yihan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "Lyu Yihan",
+              "bowler": "AEE Yaung",
+              "extras": {
+                "byes": 1
+              },
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "Hong Yali",
+              "bowler": "AEE Yaung",
+              "non_striker": "Lyu Yihan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "Hong Yali",
+              "bowler": "AEE Yaung",
+              "non_striker": "Lyu Yihan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "Hong Yali",
+              "bowler": "AEE Yaung",
+              "non_striker": "Lyu Yihan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "Lyu Yihan",
+              "bowler": "AEE Yaung",
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Lyu Yihan",
+                  "kind": "bowled"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "Hong Yali",
+              "bowler": "M Corazon",
+              "non_striker": "Wu Ruoruo",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "Wu Ruoruo",
+              "bowler": "M Corazon",
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "Hong Yali",
+              "bowler": "M Corazon",
+              "non_striker": "Wu Ruoruo",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "Hong Yali",
+              "bowler": "M Corazon",
+              "non_striker": "Wu Ruoruo",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "Wu Ruoruo",
+              "bowler": "M Corazon",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "Wu Ruoruo",
+              "bowler": "M Corazon",
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "Wu Ruoruo",
+              "bowler": "M Corazon",
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "Wu Ruoruo",
+              "bowler": "AEE Yaung",
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "Wu Ruoruo",
+              "bowler": "AEE Yaung",
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "Wu Ruoruo",
+              "bowler": "AEE Yaung",
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Wu Ruoruo",
+                  "kind": "lbw"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "Wang Chunjing",
+              "bowler": "AEE Yaung",
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "Hong Yali",
+              "bowler": "AEE Yaung",
+              "non_striker": "Wang Chunjing",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "Wang Chunjing",
+              "bowler": "AEE Yaung",
+              "non_striker": "Hong Yali",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Hong Yali",
+                  "fielders": [
+                    {
+                      "name": "M Corazon"
+                    },
+                    {
+                      "name": "NPAN Sakarini"
+                    }
+                  ],
+                  "kind": "run out"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "Wang Chunjing",
+              "bowler": "SAN Maypriani",
+              "non_striker": "Yang Shuting",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "Wang Chunjing",
+              "bowler": "SAN Maypriani",
+              "non_striker": "Yang Shuting",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Wang Chunjing",
+                  "fielders": [
+                    {
+                      "name": "NK Ariani"
+                    },
+                    {
+                      "name": "SAN Maypriani"
+                    }
+                  ],
+                  "kind": "run out"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ],
+      "target": {
+        "overs": 20,
+        "runs": 147
+      }
+    }
+  ]
+}

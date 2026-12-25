@@ -1,0 +1,279 @@
+
+.official-media-manager {
+  width: 100%;
+  margin: 28px 0;
+  padding: 26px;
+  color: #e8f0ff;
+  background: #101d32;
+  border: 1px solid #1d385d;
+  border-radius: 16px;
+}
+
+.omm-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.omm-eyebrow {
+  color: #29c5ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.omm-heading h2 {
+  margin: 7px 0;
+  font-size: 22px;
+}
+
+.omm-heading p {
+  margin: 0;
+  color: #91a5c1;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.omm-heading-icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  color: #29c5ff;
+  background: #142b49;
+  border-radius: 14px;
+}
+
+.omm-match-search {
+  padding: 18px;
+  margin-bottom: 25px;
+  background: #0b1426;
+  border: 1px solid #1d385d;
+  border-radius: 12px;
+}
+
+.omm-match-search label,
+.omm-field label {
+  display: block;
+  margin-bottom: 8px;
+  color: #b9c9df;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.omm-search-row {
+  display: flex;
+  gap: 10px;
+}
+
+.omm-search-row input,
+.omm-field input {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 13px;
+  color: #e8f0ff;
+  background: #0b1426;
+  border: 1px solid #294363;
+  border-radius: 8px;
+  outline: none;
+  font-size: 13px;
+}
+
+.omm-search-row input:focus,
+.omm-field input:focus {
+  border-color: #29c5ff;
+}
+
+.omm-search-row input::placeholder,
+.omm-field input::placeholder {
+  color: #647994;
+}
+
+.omm-search-row button,
+.omm-add-button,
+.omm-save-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 17px;
+  color: white;
+  background: #147ce5;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.omm-search-row button:hover,
+.omm-add-button:hover,
+.omm-save-button:hover {
+  background: #0868ca;
+}
+
+.omm-search-row button:disabled,
+.omm-save-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.omm-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.omm-section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 5px;
+  color: #29c5ff;
+}
+
+.omm-section-title h3 {
+  margin: 0;
+  color: #e8f0ff;
+  font-size: 15px;
+}
+
+.omm-two-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.omm-field {
+  min-width: 0;
+}
+
+.omm-divider {
+  width: 100%;
+  height: 1px;
+  margin: 5px 0;
+  background: #1d385d;
+}
+
+.omm-highlight-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px;
+  background: #0b1426;
+  border: 1px solid #1d385d;
+  border-radius: 12px;
+}
+
+.omm-add-button {
+  align-self: flex-start;
+  background: #174b76;
+}
+
+.omm-highlight-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.omm-highlight-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  background: #0b1426;
+  border: 1px solid #1d385d;
+  border-radius: 9px;
+}
+
+.omm-highlight-item div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.omm-highlight-item strong {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.omm-highlight-item span {
+  color: #91a5c1;
+  font-size: 11px;
+}
+
+.omm-highlight-item button {
+  display: grid;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+  flex-shrink: 0;
+  color: #ff7777;
+  background: #351d2b;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.omm-notice {
+  padding: 13px;
+  color: #a9c8e8;
+  background: #102b43;
+  border: 1px solid #205078;
+  border-radius: 8px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.omm-message {
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.omm-error {
+  color: #ffaaaa;
+  background: #3a1d28;
+  border: 1px solid #713244;
+}
+
+.omm-success {
+  color: #9bf0c0;
+  background: #123728;
+  border: 1px solid #236344;
+}
+
+.omm-save-button {
+  width: 100%;
+  min-height: 46px;
+  margin-top: 5px;
+  background: #087eaa;
+}
+
+@media (max-width: 600px) {
+  .official-media-manager {
+    padding: 17px;
+  }
+
+  .omm-heading h2 {
+    font-size: 18px;
+  }
+
+  .omm-search-row {
+    flex-direction: column;
+  }
+
+  .omm-search-row button {
+    width: 100%;
+  }
+
+  .omm-two-columns {
+    grid-template-columns: 1fr;
+  }
+}

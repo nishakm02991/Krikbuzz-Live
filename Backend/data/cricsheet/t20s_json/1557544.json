@@ -1,0 +1,2733 @@
+{
+  "meta": {
+    "data_version": "1.3.0",
+    "created": "2026-11-15",
+    "revision": 1
+  },
+  "info": {
+    "balls_per_over": 6,
+    "city": "Ajman",
+    "dates": [
+      "2026-11-12"
+    ],
+    "event": {
+      "name": "ICC Women's Emerging Nations Trophy",
+      "match_number": 2,
+      "group": "A"
+    },
+    "gender": "female",
+    "match_type": "T20",
+    "match_type_number": 3060,
+    "officials": {
+      "match_referees": [
+        "GS Lakshmi"
+      ],
+      "reserve_umpires": [
+        "N Perera"
+      ],
+      "umpires": [
+        "AS Guha",
+        "Gayathri Venugopal"
+      ]
+    },
+    "outcome": {
+      "winner": "Scotland",
+      "by": {
+        "wickets": 7
+      }
+    },
+    "overs": 20,
+    "player_of_match": [
+      "K Fraser"
+    ],
+    "players": {
+      "Papua New Guinea": [
+        "H Doriga",
+        "N Vare",
+        "B Tau",
+        "S Jimmy",
+        "T Ruma",
+        "P Siaka",
+        "HJ Thomas",
+        "HL Tau",
+        "GP Tom",
+        "D Lohia",
+        "V Buruka"
+      ],
+      "Scotland": [
+        "DEM Carter",
+        "K Fraser",
+        "KE Bryce",
+        "SJ Bryce",
+        "PN Sproul",
+        "M McColl",
+        "PA Chatterji",
+        "KL Gordon",
+        "AH Maqsood",
+        "HRA Rainey",
+        "C Abel"
+      ]
+    },
+    "registry": {
+      "people": {
+        "AH Maqsood": "f61e2829",
+        "AS Guha": "c21b184d",
+        "B Tau": "3a6cbb8e",
+        "C Abel": "d92d3563",
+        "D Lohia": "01341439",
+        "DEM Carter": "c3394c16",
+        "GP Tom": "88bcd09d",
+        "GS Lakshmi": "ba8d5615",
+        "Gayathri Venugopal": "20e3ae99",
+        "H Doriga": "5aa874da",
+        "HJ Thomas": "a3034d3d",
+        "HL Tau": "ace63b7f",
+        "HRA Rainey": "7027d12f",
+        "K Fraser": "a0a65375",
+        "KE Bryce": "f13d3eba",
+        "KL Gordon": "00823a96",
+        "M McColl": "d5fa2ab3",
+        "N Perera": "129709f9",
+        "N Vare": "20ace887",
+        "P Siaka": "595433d2",
+        "PA Chatterji": "8e7be59c",
+        "PN Sproul": "789fe152",
+        "S Jimmy": "2daa8e40",
+        "SJ Bryce": "2ca65aee",
+        "T Ruma": "3697a0ff",
+        "V Buruka": "62d92d76"
+      },
+      "venues": {
+        "Seven Districts Sports Club, Ajman": "0f2a1ace"
+      }
+    },
+    "season": "2026/27",
+    "team_type": "international",
+    "teams": [
+      "Papua New Guinea",
+      "Scotland"
+    ],
+    "toss": {
+      "decision": "field",
+      "winner": "Scotland"
+    },
+    "venue": "Seven Districts Sports Club, Ajman"
+  },
+  "innings": [
+    {
+      "team": "Papua New Guinea",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "H Doriga",
+              "bowler": "KE Bryce",
+              "non_striker": "N Vare",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "H Doriga",
+              "bowler": "KE Bryce",
+              "non_striker": "N Vare",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "H Doriga",
+              "bowler": "KE Bryce",
+              "non_striker": "N Vare",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "H Doriga",
+              "bowler": "KE Bryce",
+              "non_striker": "N Vare",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "H Doriga",
+              "bowler": "KE Bryce",
+              "non_striker": "N Vare",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "H Doriga",
+              "bowler": "KE Bryce",
+              "non_striker": "N Vare",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "N Vare",
+              "bowler": "HRA Rainey",
+              "non_striker": "H Doriga",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "N Vare",
+              "bowler": "HRA Rainey",
+              "non_striker": "H Doriga",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "N Vare",
+              "bowler": "HRA Rainey",
+              "non_striker": "H Doriga",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "N Vare",
+              "bowler": "HRA Rainey",
+              "non_striker": "H Doriga",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "N Vare",
+              "bowler": "HRA Rainey",
+              "non_striker": "H Doriga",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "N Vare",
+              "bowler": "HRA Rainey",
+              "non_striker": "H Doriga",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "H Doriga",
+              "bowler": "KE Bryce",
+              "non_striker": "N Vare",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "H Doriga",
+              "bowler": "KE Bryce",
+              "non_striker": "N Vare",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "H Doriga",
+              "bowler": "KE Bryce",
+              "non_striker": "N Vare",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "N Vare",
+                  "fielders": [
+                    {
+                      "name": "SJ Bryce"
+                    },
+                    {
+                      "name": "AH Maqsood"
+                    }
+                  ],
+                  "kind": "run out"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "B Tau",
+              "bowler": "KE Bryce",
+              "non_striker": "H Doriga",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "H Doriga",
+              "bowler": "KE Bryce",
+              "non_striker": "B Tau",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "H Doriga",
+              "bowler": "KE Bryce",
+              "non_striker": "B Tau",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "B Tau",
+              "bowler": "K Fraser",
+              "non_striker": "H Doriga",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "B Tau",
+              "bowler": "K Fraser",
+              "non_striker": "H Doriga",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "B Tau",
+              "bowler": "K Fraser",
+              "non_striker": "H Doriga",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "B Tau",
+              "bowler": "K Fraser",
+              "non_striker": "H Doriga",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "H Doriga",
+              "bowler": "K Fraser",
+              "non_striker": "B Tau",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "H Doriga",
+              "bowler": "K Fraser",
+              "extras": {
+                "legbyes": 2
+              },
+              "non_striker": "B Tau",
+              "runs": {
+                "batter": 0,
+                "extras": 2,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "B Tau",
+              "bowler": "KL Gordon",
+              "non_striker": "H Doriga",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "B Tau",
+              "bowler": "KL Gordon",
+              "non_striker": "H Doriga",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "B Tau",
+                  "kind": "lbw"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "S Jimmy",
+              "bowler": "KL Gordon",
+              "non_striker": "H Doriga",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "S Jimmy",
+              "bowler": "KL Gordon",
+              "non_striker": "H Doriga",
+              "runs": {
+                "batter": 3,
+                "extras": 0,
+                "total": 3
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "H Doriga",
+              "bowler": "KL Gordon",
+              "non_striker": "S Jimmy",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "S Jimmy",
+              "bowler": "KL Gordon",
+              "non_striker": "H Doriga",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "H Doriga",
+              "bowler": "HRA Rainey",
+              "non_striker": "S Jimmy",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "H Doriga",
+              "bowler": "HRA Rainey",
+              "non_striker": "S Jimmy",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "S Jimmy",
+              "bowler": "HRA Rainey",
+              "non_striker": "H Doriga",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "S Jimmy",
+              "bowler": "HRA Rainey",
+              "non_striker": "H Doriga",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "S Jimmy",
+              "bowler": "HRA Rainey",
+              "non_striker": "H Doriga",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "H Doriga",
+              "bowler": "HRA Rainey",
+              "non_striker": "S Jimmy",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "H Doriga",
+              "bowler": "AH Maqsood",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "S Jimmy",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.1",
+              "batter": "H Doriga",
+              "bowler": "AH Maqsood",
+              "non_striker": "S Jimmy",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "H Doriga",
+                  "fielders": [
+                    {
+                      "name": "KE Bryce"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "T Ruma",
+              "bowler": "AH Maqsood",
+              "non_striker": "S Jimmy",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "T Ruma",
+              "bowler": "AH Maqsood",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "S Jimmy",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "S Jimmy",
+              "bowler": "AH Maqsood",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "S Jimmy",
+              "bowler": "AH Maqsood",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "S Jimmy",
+              "bowler": "AH Maqsood",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "T Ruma",
+              "bowler": "K Fraser",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "S Jimmy",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.1",
+              "batter": "T Ruma",
+              "bowler": "K Fraser",
+              "non_striker": "S Jimmy",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "T Ruma",
+              "bowler": "K Fraser",
+              "non_striker": "S Jimmy",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "S Jimmy",
+              "bowler": "K Fraser",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "S Jimmy",
+              "bowler": "K Fraser",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "S Jimmy",
+                  "fielders": [
+                    {
+                      "name": "DEM Carter"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "P Siaka",
+              "bowler": "K Fraser",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "P Siaka",
+              "bowler": "K Fraser",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "P Siaka",
+              "bowler": "KL Gordon",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "T Ruma",
+              "bowler": "KL Gordon",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "T Ruma",
+              "bowler": "KL Gordon",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "T Ruma",
+              "bowler": "KL Gordon",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "T Ruma",
+              "bowler": "KL Gordon",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "T Ruma",
+              "bowler": "KL Gordon",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "P Siaka",
+              "bowler": "K Fraser",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "P Siaka",
+              "bowler": "K Fraser",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "P Siaka",
+              "bowler": "K Fraser",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "P Siaka",
+              "bowler": "K Fraser",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "P Siaka",
+              "bowler": "K Fraser",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "P Siaka",
+              "bowler": "K Fraser",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "T Ruma",
+              "bowler": "AH Maqsood",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "T Ruma",
+              "bowler": "AH Maqsood",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "T Ruma",
+              "bowler": "AH Maqsood",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "P Siaka",
+              "bowler": "AH Maqsood",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "P Siaka",
+              "bowler": "AH Maqsood",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "T Ruma",
+              "bowler": "AH Maqsood",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "P Siaka",
+              "bowler": "KL Gordon",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "P Siaka",
+              "bowler": "KL Gordon",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "T Ruma",
+              "bowler": "KL Gordon",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "T Ruma",
+              "bowler": "KL Gordon",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "T Ruma",
+              "bowler": "KL Gordon",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "T Ruma",
+              "bowler": "KL Gordon",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "T Ruma",
+              "bowler": "AH Maqsood",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "T Ruma",
+              "bowler": "AH Maqsood",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "P Siaka",
+              "bowler": "AH Maqsood",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "P Siaka",
+              "bowler": "AH Maqsood",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "T Ruma",
+              "bowler": "AH Maqsood",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "T Ruma",
+              "bowler": "AH Maqsood",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "P Siaka",
+              "bowler": "KE Bryce",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "T Ruma",
+              "bowler": "KE Bryce",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "T Ruma",
+              "bowler": "KE Bryce",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "T Ruma",
+              "bowler": "KE Bryce",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "T Ruma",
+              "bowler": "KE Bryce",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "T Ruma",
+              "bowler": "KE Bryce",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "P Siaka",
+              "bowler": "PA Chatterji",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "P Siaka",
+              "bowler": "PA Chatterji",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "P Siaka",
+              "bowler": "PA Chatterji",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "T Ruma",
+              "bowler": "PA Chatterji",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "P Siaka",
+              "bowler": "PA Chatterji",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "P Siaka",
+              "bowler": "PA Chatterji",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "P Siaka",
+              "bowler": "HRA Rainey",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "T Ruma",
+              "bowler": "HRA Rainey",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "P Siaka",
+              "bowler": "HRA Rainey",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "P Siaka",
+              "bowler": "HRA Rainey",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "T Ruma",
+              "bowler": "HRA Rainey",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "T Ruma",
+              "bowler": "HRA Rainey",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "P Siaka",
+              "bowler": "KL Gordon",
+              "non_striker": "T Ruma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "T Ruma",
+              "bowler": "KL Gordon",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "T Ruma",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "HJ Thomas",
+              "bowler": "KL Gordon",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "HJ Thomas",
+              "bowler": "KL Gordon",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "HJ Thomas",
+              "bowler": "KL Gordon",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "P Siaka",
+              "bowler": "KL Gordon",
+              "non_striker": "HJ Thomas",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "HJ Thomas",
+              "bowler": "K Fraser",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "P Siaka",
+              "bowler": "K Fraser",
+              "non_striker": "HJ Thomas",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "HJ Thomas",
+              "bowler": "K Fraser",
+              "non_striker": "P Siaka",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "P Siaka",
+              "bowler": "K Fraser",
+              "non_striker": "HJ Thomas",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "P Siaka",
+                  "kind": "caught and bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "HL Tau",
+              "bowler": "K Fraser",
+              "non_striker": "HJ Thomas",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "HL Tau",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "17.6",
+              "batter": "GP Tom",
+              "bowler": "K Fraser",
+              "non_striker": "HJ Thomas",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 18,
+          "deliveries": [
+            {
+              "actual_delivery": "18.1",
+              "batter": "GP Tom",
+              "bowler": "KE Bryce",
+              "non_striker": "HJ Thomas",
+              "runs": {
+                "batter": 3,
+                "extras": 0,
+                "total": 3
+              }
+            },
+            {
+              "actual_delivery": "18.2",
+              "batter": "HJ Thomas",
+              "bowler": "KE Bryce",
+              "non_striker": "GP Tom",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.3",
+              "batter": "GP Tom",
+              "bowler": "KE Bryce",
+              "non_striker": "HJ Thomas",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "18.4",
+              "batter": "GP Tom",
+              "bowler": "KE Bryce",
+              "non_striker": "HJ Thomas",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "GP Tom",
+                  "fielders": [
+                    {
+                      "name": "DEM Carter"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "18.5",
+              "batter": "D Lohia",
+              "bowler": "KE Bryce",
+              "non_striker": "HJ Thomas",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "18.6",
+              "batter": "D Lohia",
+              "bowler": "KE Bryce",
+              "non_striker": "HJ Thomas",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 19,
+          "deliveries": [
+            {
+              "actual_delivery": "19.1",
+              "batter": "D Lohia",
+              "bowler": "PA Chatterji",
+              "non_striker": "HJ Thomas",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.2",
+              "batter": "HJ Thomas",
+              "bowler": "PA Chatterji",
+              "non_striker": "D Lohia",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.3",
+              "batter": "D Lohia",
+              "bowler": "PA Chatterji",
+              "non_striker": "HJ Thomas",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              },
+              "wickets": [
+                {
+                  "player_out": "D Lohia",
+                  "fielders": [
+                    {
+                      "name": "K Fraser"
+                    },
+                    {
+                      "name": "SJ Bryce"
+                    }
+                  ],
+                  "kind": "run out"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "19.4",
+              "batter": "V Buruka",
+              "bowler": "PA Chatterji",
+              "non_striker": "HJ Thomas",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.5",
+              "batter": "HJ Thomas",
+              "bowler": "PA Chatterji",
+              "non_striker": "V Buruka",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "19.6",
+              "batter": "HJ Thomas",
+              "bowler": "PA Chatterji",
+              "non_striker": "V Buruka",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "HJ Thomas",
+                  "fielders": [
+                    {
+                      "name": "AH Maqsood"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ]
+    },
+    {
+      "team": "Scotland",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "DEM Carter",
+              "bowler": "GP Tom",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "DEM Carter",
+              "bowler": "GP Tom",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "K Fraser",
+              "bowler": "GP Tom",
+              "non_striker": "DEM Carter",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "K Fraser",
+              "bowler": "GP Tom",
+              "non_striker": "DEM Carter",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "K Fraser",
+              "bowler": "GP Tom",
+              "non_striker": "DEM Carter",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "K Fraser",
+              "bowler": "GP Tom",
+              "non_striker": "DEM Carter",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "DEM Carter",
+              "bowler": "V Buruka",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "DEM Carter",
+              "bowler": "V Buruka",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "K Fraser",
+              "bowler": "V Buruka",
+              "non_striker": "DEM Carter",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "K Fraser",
+              "bowler": "V Buruka",
+              "non_striker": "DEM Carter",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "K Fraser",
+              "bowler": "V Buruka",
+              "non_striker": "DEM Carter",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "K Fraser",
+              "bowler": "V Buruka",
+              "non_striker": "DEM Carter",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "DEM Carter",
+              "bowler": "HJ Thomas",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "DEM Carter",
+              "bowler": "HJ Thomas",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "K Fraser",
+              "bowler": "HJ Thomas",
+              "non_striker": "DEM Carter",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "K Fraser",
+              "bowler": "HJ Thomas",
+              "non_striker": "DEM Carter",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "K Fraser",
+              "bowler": "HJ Thomas",
+              "non_striker": "DEM Carter",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "K Fraser",
+              "bowler": "HJ Thomas",
+              "non_striker": "DEM Carter",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "DEM Carter",
+              "bowler": "S Jimmy",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "DEM Carter",
+              "bowler": "S Jimmy",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "DEM Carter",
+              "bowler": "S Jimmy",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "K Fraser",
+              "bowler": "S Jimmy",
+              "non_striker": "DEM Carter",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "K Fraser",
+              "bowler": "S Jimmy",
+              "non_striker": "DEM Carter",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "K Fraser",
+              "bowler": "S Jimmy",
+              "non_striker": "DEM Carter",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "DEM Carter",
+              "bowler": "HJ Thomas",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "DEM Carter",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "KE Bryce",
+              "bowler": "HJ Thomas",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "KE Bryce",
+              "bowler": "HJ Thomas",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "KE Bryce",
+              "bowler": "HJ Thomas",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "K Fraser",
+              "bowler": "HJ Thomas",
+              "non_striker": "KE Bryce",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "K Fraser",
+              "bowler": "HJ Thomas",
+              "non_striker": "KE Bryce",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "KE Bryce",
+              "bowler": "S Jimmy",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "KE Bryce",
+              "bowler": "S Jimmy",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "KE Bryce",
+              "bowler": "S Jimmy",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "KE Bryce",
+              "bowler": "S Jimmy",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "KE Bryce",
+              "bowler": "S Jimmy",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "KE Bryce",
+              "bowler": "S Jimmy",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "K Fraser",
+              "bowler": "HJ Thomas",
+              "non_striker": "KE Bryce",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "K Fraser",
+              "bowler": "HJ Thomas",
+              "non_striker": "KE Bryce",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "KE Bryce",
+              "bowler": "HJ Thomas",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "K Fraser",
+              "bowler": "HJ Thomas",
+              "non_striker": "KE Bryce",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "KE Bryce",
+              "bowler": "HJ Thomas",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "K Fraser",
+              "bowler": "HJ Thomas",
+              "non_striker": "KE Bryce",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "K Fraser",
+              "bowler": "HL Tau",
+              "non_striker": "KE Bryce",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "KE Bryce",
+              "bowler": "HL Tau",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "KE Bryce",
+              "bowler": "HL Tau",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "K Fraser",
+              "bowler": "HL Tau",
+              "non_striker": "KE Bryce",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "KE Bryce",
+              "bowler": "HL Tau",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "KE Bryce",
+              "bowler": "HL Tau",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "KE Bryce",
+                  "fielders": [
+                    {
+                      "name": "N Vare"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "SJ Bryce",
+              "bowler": "HL Tau",
+              "non_striker": "K Fraser",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "K Fraser",
+              "bowler": "P Siaka",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "SJ Bryce",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.1",
+              "batter": "K Fraser",
+              "bowler": "P Siaka",
+              "non_striker": "SJ Bryce",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "K Fraser",
+              "bowler": "P Siaka",
+              "non_striker": "SJ Bryce",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "K Fraser",
+              "bowler": "P Siaka",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "SJ Bryce",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "K Fraser",
+              "bowler": "P Siaka",
+              "non_striker": "SJ Bryce",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "K Fraser",
+              "bowler": "P Siaka",
+              "non_striker": "SJ Bryce",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "K Fraser",
+              "bowler": "P Siaka",
+              "non_striker": "SJ Bryce",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "K Fraser",
+              "bowler": "P Siaka",
+              "non_striker": "SJ Bryce",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "K Fraser",
+                  "fielders": [
+                    {
+                      "name": "H Doriga"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "SJ Bryce",
+              "bowler": "HL Tau",
+              "non_striker": "PN Sproul",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "PN Sproul",
+              "bowler": "HL Tau",
+              "non_striker": "SJ Bryce",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "SJ Bryce",
+              "bowler": "HL Tau",
+              "non_striker": "PN Sproul",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "SJ Bryce",
+              "bowler": "HL Tau",
+              "non_striker": "PN Sproul",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "PN Sproul",
+              "bowler": "HL Tau",
+              "non_striker": "SJ Bryce",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "SJ Bryce",
+              "bowler": "HL Tau",
+              "non_striker": "PN Sproul",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "PN Sproul",
+              "bowler": "P Siaka",
+              "non_striker": "SJ Bryce",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "PN Sproul",
+              "bowler": "P Siaka",
+              "non_striker": "SJ Bryce",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "SJ Bryce",
+              "bowler": "P Siaka",
+              "non_striker": "PN Sproul",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "SJ Bryce",
+              "bowler": "P Siaka",
+              "non_striker": "PN Sproul",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "PN Sproul",
+              "bowler": "P Siaka",
+              "non_striker": "SJ Bryce",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "SJ Bryce",
+              "bowler": "P Siaka",
+              "non_striker": "PN Sproul",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "SJ Bryce",
+              "bowler": "D Lohia",
+              "non_striker": "PN Sproul",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "PN Sproul",
+              "bowler": "D Lohia",
+              "non_striker": "SJ Bryce",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "PN Sproul",
+              "bowler": "D Lohia",
+              "non_striker": "SJ Bryce",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "SJ Bryce",
+              "bowler": "D Lohia",
+              "non_striker": "PN Sproul",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "PN Sproul",
+              "bowler": "D Lohia",
+              "non_striker": "SJ Bryce",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "SJ Bryce",
+              "bowler": "D Lohia",
+              "non_striker": "PN Sproul",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "SJ Bryce",
+              "bowler": "GP Tom",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "PN Sproul",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.1",
+              "batter": "SJ Bryce",
+              "bowler": "GP Tom",
+              "non_striker": "PN Sproul",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "PN Sproul",
+              "bowler": "GP Tom",
+              "non_striker": "SJ Bryce",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "PN Sproul",
+              "bowler": "GP Tom",
+              "non_striker": "SJ Bryce",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "SJ Bryce",
+              "bowler": "GP Tom",
+              "non_striker": "PN Sproul",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "SJ Bryce",
+              "bowler": "GP Tom",
+              "non_striker": "PN Sproul",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "SJ Bryce",
+              "bowler": "GP Tom",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "PN Sproul",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "SJ Bryce",
+              "bowler": "GP Tom",
+              "non_striker": "PN Sproul",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "PN Sproul",
+              "bowler": "V Buruka",
+              "non_striker": "SJ Bryce",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ],
+      "target": {
+        "overs": 20,
+        "runs": 94
+      }
+    }
+  ]
+}

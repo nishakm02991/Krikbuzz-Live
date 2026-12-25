@@ -1,0 +1,808 @@
+
+/* =========================================
+   KRIKBUZZ LIVE - PREMIUM SCORECARD
+   PROFESSIONAL CRICKET ANALYTICS UI
+========================================= */
+
+.scorecard-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 30px;
+  color: #eaf2ff;
+  background:
+    radial-gradient(
+      circle at 85% 0%,
+      rgba(22, 133, 255, 0.08),
+      transparent 30%
+    ),
+    #070d1b;
+  box-sizing: border-box;
+}
+
+.scorecard-page * {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.scorecard-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.scorecard-heading h1 {
+  margin: 8px 0;
+  color: #f1f5f9;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+}
+
+.scorecard-heading p {
+  margin: 5px 0;
+  color: #91a5c1;
+  font-size: 13px;
+}
+
+.scorecard-heading .admin-eyebrow {
+  color: #38bdf8;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* HEADER ACTIONS */
+
+.scorecard-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.scorecard-header-actions button,
+.scorecard-empty-state button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 41px;
+  padding: 0 17px;
+  border: 1px solid #2869a3;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #1678d6, #1256a5);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.scorecard-header-actions button:hover:not(:disabled),
+.scorecard-empty-state button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #2696ef, #176ac2);
+  transform: translateY(-2px);
+}
+
+.scorecard-header-actions button:disabled,
+.scorecard-empty-state button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   MATCH STATUS
+========================================= */
+
+.scorecard-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border: 1px solid #355273;
+  border-radius: 8px;
+  background: #152840;
+  color: #a9d9ff;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.scorecard-status.live {
+  border-color: rgba(74, 222, 128, 0.3);
+  background: rgba(22, 101, 52, 0.2);
+  color: #4ade80;
+}
+
+.scorecard-status.live::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #4ade80;
+  box-shadow: 0 0 10px #4ade80;
+}
+
+.scorecard-status.completed {
+  border-color: rgba(96, 165, 250, 0.3);
+  background: rgba(30, 64, 175, 0.18);
+  color: #93c5fd;
+}
+
+.scorecard-status.upcoming {
+  border-color: rgba(251, 191, 36, 0.3);
+  background: rgba(146, 92, 10, 0.15);
+  color: #fbbf24;
+}
+
+/* =========================================
+   MATCH SUMMARY
+========================================= */
+
+.scorecard-match-summary {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 26px;
+  margin-bottom: 24px;
+  overflow: hidden;
+  border: 1px solid #21476b;
+  border-radius: 17px;
+  background: linear-gradient(
+    120deg,
+    #132b48,
+    #0e1e34 65%,
+    #102b49
+  );
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+.scorecard-match-summary::after {
+  content: "";
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  right: -60px;
+  top: -100px;
+  border: 1px solid rgba(56, 189, 248, 0.13);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 25px rgba(56, 189, 248, 0.025),
+    0 0 0 50px rgba(56, 189, 248, 0.02);
+  pointer-events: none;
+}
+
+.scorecard-summary-icon {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border: 1px solid #28618c;
+  border-radius: 15px;
+  background: rgba(22, 133, 255, 0.14);
+  color: #5cc5ff;
+}
+
+.scorecard-summary-content {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+}
+
+.scorecard-match-summary h2 {
+  margin: 0 0 8px;
+  color: #f1f5f9;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.scorecard-match-summary p {
+  margin: 0;
+  color: #a7bed6;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.scorecard-match-summary span {
+  display: block;
+  margin-top: 8px;
+  color: #71caff;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+/* =========================================
+   COMMON SECTIONS
+========================================= */
+
+.scorecard-section {
+  padding: 23px;
+  margin-bottom: 23px;
+  border: 1px solid #1d3857;
+  border-radius: 15px;
+  background: linear-gradient(
+    145deg,
+    #101f34,
+    #0c192b
+  );
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.13);
+}
+
+.scorecard-section h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 19px;
+  color: #e8f1fc;
+  font-size: 17px;
+  font-weight: 750;
+}
+
+.scorecard-section h2 svg {
+  flex-shrink: 0;
+  color: #55baff;
+}
+
+.scorecard-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.scorecard-section-heading h2 {
+  margin: 0;
+}
+
+/* =========================================
+   INNINGS SUMMARY
+========================================= */
+
+.innings-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.innings-summary-grid > article {
+  position: relative;
+  min-width: 0;
+  padding: 22px;
+  overflow: hidden;
+  border: 1px solid #285078;
+  border-radius: 13px;
+  background: linear-gradient(
+    140deg,
+    #142c49,
+    #102039
+  );
+  transition: 0.25s ease;
+}
+
+.innings-summary-grid > article:hover {
+  transform: translateY(-3px);
+  border-color: #388bc3;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.innings-summary-grid > article::after {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  right: -35px;
+  bottom: -55px;
+  border: 1px solid rgba(56, 189, 248, 0.13);
+  border-radius: 50%;
+}
+
+.innings-summary-grid > article > span {
+  display: block;
+  margin-bottom: 10px;
+  color: #69c6ff;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.innings-summary-grid h3 {
+  margin: 0 0 13px;
+  color: #d5e4f5;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.innings-summary-grid strong {
+  display: block;
+  color: #ffffff;
+  font-size: clamp(25px, 3vw, 34px);
+  font-weight: 850;
+  letter-spacing: -1px;
+}
+
+.innings-summary-grid p {
+  margin: 9px 0 0;
+  color: #8fa9c6;
+  font-size: 11px;
+}
+
+/* =========================================
+   INNINGS TABS
+========================================= */
+
+.scorecard-innings-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-bottom: 18px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #203750;
+}
+
+.scorecard-innings-tabs button {
+  min-height: 39px;
+  padding: 0 18px;
+  border: 1px solid #294563;
+  border-radius: 8px;
+  background: #12233a;
+  color: #a7bed6;
+  font-size: 11px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.scorecard-innings-tabs button:hover {
+  border-color: #3689c8;
+  background: #193754;
+  color: #e6f4ff;
+}
+
+.scorecard-innings-tabs button.active {
+  border-color: #1685ff;
+  background: linear-gradient(135deg, #1678d6, #1459a3);
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(22, 133, 255, 0.2);
+}
+
+/* =========================================
+   DETAILED INNINGS INFORMATION
+========================================= */
+
+.scorecard-section > .scorecard-section {
+  padding: 17px;
+  margin: 15px 0;
+  border-color: #25415e;
+  background: #0d1a2b;
+  box-shadow: none;
+}
+
+.scorecard-section > p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 8px 0;
+  color: #a9bed5;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.scorecard-section > p strong {
+  color: #55baff;
+}
+
+/* =========================================
+   TABLE WRAPPER
+========================================= */
+
+.scorecard-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #203c5a;
+  border-radius: 11px;
+  background: #0b1728;
+  scrollbar-width: thin;
+  scrollbar-color: #315b80 #0b1728;
+}
+
+.scorecard-table-wrapper::-webkit-scrollbar {
+  height: 6px;
+}
+
+.scorecard-table-wrapper::-webkit-scrollbar-track {
+  background: #0b1728;
+}
+
+.scorecard-table-wrapper::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background: #315b80;
+}
+
+/* =========================================
+   BATTING AND BOWLING TABLES
+========================================= */
+
+.scorecard-table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.scorecard-table th {
+  padding: 15px 13px;
+  border-bottom: 1px solid #284766;
+  background: #152942;
+  color: #82caff;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.scorecard-table td {
+  padding: 15px 13px;
+  border-bottom: 1px solid #1c324a;
+  color: #c4d3e5;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.scorecard-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.scorecard-table tbody tr:hover {
+  background: rgba(56, 189, 248, 0.055);
+}
+
+.scorecard-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.scorecard-table td:first-child {
+  min-width: 150px;
+  color: #f1f5f9;
+  font-weight: 700;
+}
+
+.scorecard-table td:first-child small {
+  display: block;
+  max-width: 220px;
+  margin-top: 5px;
+  overflow: hidden;
+  color: #8198b2;
+  font-size: 10px;
+  font-weight: 450;
+  text-overflow: ellipsis;
+}
+
+.scorecard-table td strong {
+  color: #edf5ff;
+  font-weight: 750;
+}
+
+/* =========================================
+   EMPTY DATA STATES
+========================================= */
+
+.scorecard-empty {
+  padding: 16px;
+  border: 1px dashed #34516e;
+  border-radius: 9px;
+  background: rgba(16, 36, 58, 0.65);
+  color: #94a9c2;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   FALL OF WICKETS
+========================================= */
+
+.fall-of-wickets-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.fall-of-wickets-item {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 105px;
+  padding: 15px 17px;
+  border: 1px solid #294563;
+  border-radius: 10px;
+  background: #12243b;
+  text-align: center;
+  transition: 0.2s ease;
+}
+
+.fall-of-wickets-item:hover {
+  border-color: #e87979;
+  background: #241d2d;
+}
+
+.fall-of-wickets-item strong {
+  color: #fb8585;
+  font-size: 20px;
+  font-weight: 850;
+}
+
+.fall-of-wickets-item span {
+  margin-top: 7px;
+  color: #d4dfec;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.fall-of-wickets-item small {
+  margin-top: 5px;
+  color: #8399b2;
+  font-size: 10px;
+}
+
+/* =========================================
+   EXTRAS
+========================================= */
+
+.scorecard-section > p {
+  overflow-wrap: anywhere;
+}
+
+.scorecard-section > p strong {
+  color: #70caff;
+}
+
+/* =========================================
+   PROVIDER NOTICE
+========================================= */
+
+.scorecard-provider-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 19px;
+  margin-bottom: 22px;
+  border: 1px solid rgba(251, 191, 36, 0.25);
+  border-radius: 12px;
+  background: rgba(120, 83, 13, 0.12);
+  color: #fbbf24;
+}
+
+.scorecard-provider-note > svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.scorecard-provider-note h3 {
+  margin: 0 0 7px;
+  color: #f7d48a;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.scorecard-provider-note p {
+  margin: 0;
+  color: #c2ae82;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   LOADING AND ERROR SCREEN
+========================================= */
+
+.scorecard-empty-state {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 350px;
+  padding: 35px 20px;
+  border: 1px dashed #294563;
+  border-radius: 16px;
+  background: #0e1c30;
+  text-align: center;
+}
+
+.scorecard-empty-state > svg {
+  margin-bottom: 17px;
+  color: #55baff;
+}
+
+.scorecard-empty-state h2 {
+  margin: 0 0 10px;
+  color: #edf5ff;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.scorecard-empty-state p {
+  max-width: 500px;
+  margin: 0 0 20px;
+  color: #91a5c1;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.scorecard-empty-state button {
+  margin-top: 5px;
+}
+
+/* =========================================
+   REFRESH ANIMATION
+========================================= */
+
+.scorecard-spinning {
+  animation: scorecard-spin 1s linear infinite;
+}
+
+@keyframes scorecard-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================
+   PAGE ERROR MESSAGE
+========================================= */
+
+.scorecard-page > p {
+  padding: 12px 15px;
+  border: 1px solid rgba(248, 113, 113, 0.25);
+  border-radius: 8px;
+  background: rgba(127, 29, 29, 0.12);
+  color: #fca5a5;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .scorecard-page {
+    padding: 23px;
+  }
+
+  .scorecard-heading h1 {
+    font-size: 26px;
+  }
+
+  .scorecard-section {
+    padding: 19px;
+  }
+
+  .scorecard-match-summary {
+    padding: 21px;
+  }
+}
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .scorecard-page {
+    padding: 15px;
+  }
+
+  .scorecard-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .scorecard-heading h1 {
+    font-size: 24px;
+  }
+
+  .scorecard-header-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .scorecard-match-summary {
+    align-items: flex-start;
+    gap: 13px;
+    padding: 17px;
+  }
+
+  .scorecard-summary-icon {
+    width: 45px;
+    height: 45px;
+  }
+
+  .scorecard-summary-icon svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .scorecard-match-summary h2 {
+    font-size: 16px;
+  }
+
+  .scorecard-match-summary p {
+    font-size: 11px;
+  }
+
+  .scorecard-section {
+    padding: 16px;
+    margin-bottom: 16px;
+  }
+
+  .scorecard-section h2 {
+    font-size: 15px;
+  }
+
+  .innings-summary-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .innings-summary-grid > article {
+    padding: 18px;
+  }
+
+  .scorecard-innings-tabs {
+    gap: 8px;
+  }
+
+  .scorecard-innings-tabs button {
+    flex: 1;
+    padding: 0 10px;
+    font-size: 10px;
+  }
+
+  .fall-of-wickets-item {
+    flex: 1;
+    min-width: 85px;
+  }
+
+  .scorecard-provider-note {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 380px) {
+  .scorecard-page {
+    padding: 11px;
+  }
+
+  .scorecard-heading h1 {
+    font-size: 21px;
+  }
+
+  .scorecard-header-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .scorecard-header-actions button {
+    width: 100%;
+  }
+
+  .scorecard-match-summary {
+    flex-direction: column;
+  }
+
+  .scorecard-table {
+    min-width: 580px;
+  }
+}

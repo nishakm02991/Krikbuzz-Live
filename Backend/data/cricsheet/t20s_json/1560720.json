@@ -1,0 +1,3281 @@
+{
+  "meta": {
+    "data_version": "1.3.0",
+    "created": "2026-11-13",
+    "revision": 1
+  },
+  "info": {
+    "balls_per_over": 6,
+    "city": "Entebbe",
+    "dates": [
+      "2026-11-07"
+    ],
+    "event": {
+      "name": "Women's Victoria T20 Series",
+      "match_number": 3
+    },
+    "gender": "female",
+    "match_type": "T20",
+    "match_type_number": 3051,
+    "officials": {
+      "reserve_umpires": [
+        "Rajesh Pillai"
+      ],
+      "umpires": [
+        "AN Igihozo",
+        "S Kintu"
+      ]
+    },
+    "outcome": {
+      "winner": "Namibia",
+      "by": {
+        "runs": 8
+      }
+    },
+    "overs": 20,
+    "player_of_match": [
+      "JA Diergaardt"
+    ],
+    "players": {
+      "Namibia": [
+        "SA Wittmann",
+        "M Gorases",
+        "M Mwatile",
+        "KA Green",
+        "JA Diergaardt",
+        "W Mwatile",
+        "SN Shihepo",
+        "E Van Zyl",
+        "N Benjamin",
+        "EU Kejarukua",
+        "V Hamunyela"
+      ],
+      "United States of America": [
+        "CR Pagydyala",
+        "S Kambalapalli",
+        "IM Vaghela",
+        "E Claridge",
+        "NP Doshi",
+        "GC Bhogle",
+        "RP Singh",
+        "AI Chudasama",
+        "T Chopra",
+        "JL Aras",
+        "G Kodali"
+      ]
+    },
+    "registry": {
+      "people": {
+        "AI Chudasama": "9414a81c",
+        "AN Igihozo": "58ab9dd9",
+        "CR Pagydyala": "d7c02672",
+        "E Claridge": "d8c6a647",
+        "E Van Zyl": "79ff52b5",
+        "EU Kejarukua": "e7068bfd",
+        "G Kodali": "f606177e",
+        "GC Bhogle": "a1965ce2",
+        "IM Vaghela": "8d62fc14",
+        "JA Diergaardt": "b72a8938",
+        "JL Aras": "e21475a5",
+        "KA Green": "fa9fdefa",
+        "M Gorases": "d034d60a",
+        "M Mwatile": "92b9e9af",
+        "N Benjamin": "58317766",
+        "NP Doshi": "8cb7d27f",
+        "RP Singh": "0ab3c788",
+        "Rajesh Pillai": "03197911",
+        "S Kambalapalli": "4fd4cef9",
+        "S Kintu": "ff387f93",
+        "SA Wittmann": "531aef3b",
+        "SN Shihepo": "1b3f7dbb",
+        "T Chopra": "73df1fe8",
+        "V Hamunyela": "d758a366",
+        "W Mwatile": "5728635a"
+      },
+      "venues": {
+        "Entebbe Cricket Oval": "660368d7"
+      }
+    },
+    "season": "2026/27",
+    "team_type": "international",
+    "teams": [
+      "Namibia",
+      "United States of America"
+    ],
+    "toss": {
+      "decision": "field",
+      "winner": "United States of America"
+    },
+    "venue": "Entebbe Cricket Oval"
+  },
+  "innings": [
+    {
+      "team": "Namibia",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "SA Wittmann",
+              "bowler": "G Kodali",
+              "non_striker": "M Gorases",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "M Gorases",
+              "bowler": "G Kodali",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "SA Wittmann",
+              "bowler": "G Kodali",
+              "non_striker": "M Gorases",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "SA Wittmann",
+              "bowler": "G Kodali",
+              "non_striker": "M Gorases",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "SA Wittmann",
+              "bowler": "G Kodali",
+              "non_striker": "M Gorases",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "SA Wittmann",
+              "bowler": "G Kodali",
+              "non_striker": "M Gorases",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "SA Wittmann",
+              "bowler": "JL Aras",
+              "non_striker": "M Gorases",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "M Gorases",
+              "bowler": "JL Aras",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "SA Wittmann",
+              "bowler": "JL Aras",
+              "non_striker": "M Gorases",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "M Gorases",
+              "bowler": "JL Aras",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "M Gorases",
+              "bowler": "JL Aras",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "SA Wittmann",
+              "bowler": "JL Aras",
+              "non_striker": "M Gorases",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "M Gorases",
+              "bowler": "G Kodali",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "SA Wittmann",
+              "bowler": "G Kodali",
+              "non_striker": "M Gorases",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "SA Wittmann",
+              "bowler": "G Kodali",
+              "non_striker": "M Gorases",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "M Gorases",
+              "bowler": "G Kodali",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "M Gorases",
+              "bowler": "G Kodali",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "M Gorases",
+              "bowler": "G Kodali",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "SA Wittmann",
+              "bowler": "JL Aras",
+              "non_striker": "M Gorases",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "SA Wittmann",
+              "bowler": "JL Aras",
+              "non_striker": "M Gorases",
+              "runs": {
+                "batter": 3,
+                "extras": 0,
+                "total": 3
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "M Gorases",
+              "bowler": "JL Aras",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "M Gorases",
+              "bowler": "JL Aras",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "M Gorases",
+                  "fielders": [
+                    {
+                      "name": "T Chopra"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "M Mwatile",
+              "bowler": "JL Aras",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "M Mwatile",
+              "bowler": "JL Aras",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "M Mwatile",
+              "bowler": "JL Aras",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "SA Wittmann",
+              "bowler": "AI Chudasama",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "SA Wittmann",
+              "bowler": "AI Chudasama",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "M Mwatile",
+              "bowler": "AI Chudasama",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "SA Wittmann",
+              "bowler": "AI Chudasama",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "M Mwatile",
+              "bowler": "AI Chudasama",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "M Mwatile",
+              "bowler": "AI Chudasama",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "SA Wittmann",
+              "bowler": "RP Singh",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "SA Wittmann",
+              "bowler": "RP Singh",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "M Mwatile",
+              "bowler": "RP Singh",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "SA Wittmann",
+              "bowler": "RP Singh",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "SA Wittmann",
+              "bowler": "RP Singh",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "SA Wittmann",
+              "bowler": "RP Singh",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "SA Wittmann",
+              "bowler": "AI Chudasama",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "SA Wittmann",
+              "bowler": "AI Chudasama",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "M Mwatile",
+              "bowler": "AI Chudasama",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "M Mwatile",
+              "bowler": "AI Chudasama",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "M Mwatile",
+              "bowler": "AI Chudasama",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "SA Wittmann",
+              "bowler": "AI Chudasama",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "M Mwatile",
+              "bowler": "RP Singh",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "M Mwatile",
+              "bowler": "RP Singh",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "SA Wittmann",
+              "bowler": "RP Singh",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "SA Wittmann",
+              "bowler": "RP Singh",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "M Mwatile",
+              "bowler": "RP Singh",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "M Mwatile",
+              "bowler": "RP Singh",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "SA Wittmann",
+              "bowler": "S Kambalapalli",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "M Mwatile",
+              "bowler": "S Kambalapalli",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "M Mwatile",
+              "bowler": "S Kambalapalli",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "SA Wittmann",
+              "bowler": "S Kambalapalli",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "SA Wittmann",
+              "bowler": "S Kambalapalli",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "M Mwatile",
+              "bowler": "S Kambalapalli",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "SA Wittmann",
+              "bowler": "RP Singh",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "M Mwatile",
+              "bowler": "RP Singh",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "M Mwatile",
+              "bowler": "RP Singh",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "M Mwatile",
+              "bowler": "RP Singh",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "SA Wittmann",
+              "bowler": "RP Singh",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "SA Wittmann",
+              "bowler": "RP Singh",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "M Mwatile",
+              "bowler": "S Kambalapalli",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 3,
+                "extras": 0,
+                "total": 3
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "SA Wittmann",
+              "bowler": "S Kambalapalli",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "SA Wittmann",
+              "bowler": "S Kambalapalli",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "SA Wittmann",
+              "bowler": "S Kambalapalli",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "M Mwatile",
+              "bowler": "S Kambalapalli",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "M Mwatile",
+              "bowler": "S Kambalapalli",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "SA Wittmann",
+              "bowler": "RP Singh",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "SA Wittmann",
+              "bowler": "RP Singh",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "M Mwatile",
+              "bowler": "RP Singh",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "M Mwatile",
+              "bowler": "RP Singh",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "M Mwatile",
+              "bowler": "RP Singh",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "M Mwatile",
+              "bowler": "RP Singh",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "M Mwatile",
+              "bowler": "S Kambalapalli",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "M Mwatile",
+                  "fielders": [
+                    {
+                      "name": "E Claridge"
+                    }
+                  ],
+                  "kind": "stumped"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "KA Green",
+              "bowler": "S Kambalapalli",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "SA Wittmann",
+              "bowler": "S Kambalapalli",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "SA Wittmann",
+              "bowler": "S Kambalapalli",
+              "extras": {
+                "noballs": 1
+              },
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "SA Wittmann",
+              "bowler": "S Kambalapalli",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "SA Wittmann",
+              "bowler": "S Kambalapalli",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "KA Green",
+              "bowler": "S Kambalapalli",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "KA Green",
+              "bowler": "T Chopra",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.1",
+              "batter": "KA Green",
+              "bowler": "T Chopra",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "KA Green",
+              "bowler": "T Chopra",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "SA Wittmann",
+              "bowler": "T Chopra",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "KA Green",
+              "bowler": "T Chopra",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "KA Green",
+              "bowler": "T Chopra",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "SA Wittmann",
+              "bowler": "T Chopra",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "SA Wittmann",
+              "bowler": "S Kambalapalli",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "SA Wittmann",
+              "bowler": "S Kambalapalli",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "SA Wittmann",
+                  "fielders": [
+                    {
+                      "name": "E Claridge"
+                    }
+                  ],
+                  "kind": "stumped"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "JA Diergaardt",
+              "bowler": "S Kambalapalli",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "JA Diergaardt",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "W Mwatile",
+              "bowler": "S Kambalapalli",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "W Mwatile",
+              "bowler": "S Kambalapalli",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "W Mwatile",
+              "bowler": "S Kambalapalli",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "W Mwatile",
+              "bowler": "T Chopra",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "KA Green",
+              "bowler": "T Chopra",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "KA Green",
+              "bowler": "T Chopra",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "W Mwatile",
+              "bowler": "T Chopra",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "KA Green",
+              "bowler": "T Chopra",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "KA Green",
+              "bowler": "T Chopra",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "KA Green",
+                  "fielders": [
+                    {
+                      "name": "G Kodali"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "W Mwatile",
+              "bowler": "AI Chudasama",
+              "non_striker": "SN Shihepo",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "W Mwatile",
+              "bowler": "AI Chudasama",
+              "non_striker": "SN Shihepo",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "W Mwatile",
+              "bowler": "AI Chudasama",
+              "non_striker": "SN Shihepo",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "W Mwatile",
+              "bowler": "AI Chudasama",
+              "non_striker": "SN Shihepo",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "SN Shihepo",
+              "bowler": "AI Chudasama",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "W Mwatile",
+              "bowler": "AI Chudasama",
+              "non_striker": "SN Shihepo",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "SN Shihepo",
+              "bowler": "T Chopra",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.1",
+              "batter": "SN Shihepo",
+              "bowler": "T Chopra",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 3,
+                "extras": 0,
+                "total": 3
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "W Mwatile",
+              "bowler": "T Chopra",
+              "non_striker": "SN Shihepo",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "SN Shihepo",
+              "bowler": "T Chopra",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "W Mwatile",
+              "bowler": "T Chopra",
+              "non_striker": "SN Shihepo",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "SN Shihepo",
+              "bowler": "T Chopra",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.6",
+              "batter": "SN Shihepo",
+              "bowler": "T Chopra",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 18,
+          "deliveries": [
+            {
+              "actual_delivery": "18.1",
+              "batter": "W Mwatile",
+              "bowler": "AI Chudasama",
+              "non_striker": "SN Shihepo",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "18.2",
+              "batter": "W Mwatile",
+              "bowler": "AI Chudasama",
+              "non_striker": "SN Shihepo",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.3",
+              "batter": "SN Shihepo",
+              "bowler": "AI Chudasama",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "SN Shihepo",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "18.4",
+              "batter": "E Van Zyl",
+              "bowler": "AI Chudasama",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "18.5",
+              "batter": "E Van Zyl",
+              "bowler": "AI Chudasama",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "E Van Zyl",
+                  "fielders": [
+                    {
+                      "name": "G Kodali"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "18.6",
+              "batter": "N Benjamin",
+              "bowler": "AI Chudasama",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 19,
+          "deliveries": [
+            {
+              "actual_delivery": "19.1",
+              "batter": "W Mwatile",
+              "bowler": "T Chopra",
+              "non_striker": "N Benjamin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.2",
+              "batter": "N Benjamin",
+              "bowler": "T Chopra",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.3",
+              "batter": "W Mwatile",
+              "bowler": "T Chopra",
+              "non_striker": "N Benjamin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.4",
+              "batter": "N Benjamin",
+              "bowler": "T Chopra",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.5",
+              "batter": "W Mwatile",
+              "bowler": "T Chopra",
+              "non_striker": "N Benjamin",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "19.6",
+              "batter": "W Mwatile",
+              "bowler": "T Chopra",
+              "non_striker": "N Benjamin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              },
+              "wickets": [
+                {
+                  "player_out": "W Mwatile",
+                  "fielders": [
+                    {
+                      "name": "E Claridge"
+                    },
+                    {
+                      "name": "NP Doshi"
+                    }
+                  ],
+                  "kind": "run out"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ]
+    },
+    {
+      "team": "United States of America",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "CR Pagydyala",
+              "bowler": "W Mwatile",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 3,
+                "extras": 0,
+                "total": 3
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "S Kambalapalli",
+              "bowler": "W Mwatile",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "CR Pagydyala",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "CR Pagydyala",
+              "bowler": "W Mwatile",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "CR Pagydyala",
+              "bowler": "W Mwatile",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "CR Pagydyala",
+              "bowler": "W Mwatile",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "CR Pagydyala",
+              "bowler": "W Mwatile",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "S Kambalapalli",
+              "bowler": "EU Kejarukua",
+              "non_striker": "CR Pagydyala",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "S Kambalapalli",
+              "bowler": "EU Kejarukua",
+              "non_striker": "CR Pagydyala",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "CR Pagydyala",
+              "bowler": "EU Kejarukua",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "CR Pagydyala",
+              "bowler": "EU Kejarukua",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "CR Pagydyala",
+              "bowler": "EU Kejarukua",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "S Kambalapalli",
+              "bowler": "EU Kejarukua",
+              "non_striker": "CR Pagydyala",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "CR Pagydyala",
+              "bowler": "W Mwatile",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "S Kambalapalli",
+              "bowler": "W Mwatile",
+              "non_striker": "CR Pagydyala",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "S Kambalapalli",
+              "bowler": "W Mwatile",
+              "non_striker": "CR Pagydyala",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "S Kambalapalli",
+              "bowler": "W Mwatile",
+              "non_striker": "CR Pagydyala",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "S Kambalapalli",
+              "bowler": "W Mwatile",
+              "non_striker": "CR Pagydyala",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "S Kambalapalli",
+              "bowler": "W Mwatile",
+              "non_striker": "CR Pagydyala",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "CR Pagydyala",
+              "bowler": "EU Kejarukua",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "CR Pagydyala",
+              "bowler": "EU Kejarukua",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "S Kambalapalli",
+              "bowler": "EU Kejarukua",
+              "non_striker": "CR Pagydyala",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "S Kambalapalli",
+              "bowler": "EU Kejarukua",
+              "non_striker": "CR Pagydyala",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "S Kambalapalli",
+              "bowler": "EU Kejarukua",
+              "non_striker": "CR Pagydyala",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "CR Pagydyala",
+              "bowler": "EU Kejarukua",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "CR Pagydyala",
+              "bowler": "M Mwatile",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "CR Pagydyala",
+              "bowler": "M Mwatile",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "CR Pagydyala",
+              "bowler": "M Mwatile",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "S Kambalapalli",
+              "bowler": "M Mwatile",
+              "non_striker": "CR Pagydyala",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "CR Pagydyala",
+              "bowler": "M Mwatile",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "CR Pagydyala",
+              "bowler": "M Mwatile",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "S Kambalapalli",
+              "bowler": "JA Diergaardt",
+              "non_striker": "CR Pagydyala",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "CR Pagydyala",
+              "bowler": "JA Diergaardt",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "CR Pagydyala",
+              "bowler": "JA Diergaardt",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "CR Pagydyala",
+              "bowler": "JA Diergaardt",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "CR Pagydyala",
+              "bowler": "JA Diergaardt",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "CR Pagydyala",
+              "bowler": "JA Diergaardt",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "CR Pagydyala",
+                  "kind": "lbw"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "IM Vaghela",
+              "bowler": "JA Diergaardt",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "S Kambalapalli",
+              "bowler": "V Hamunyela",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "IM Vaghela",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.1",
+              "batter": "S Kambalapalli",
+              "bowler": "V Hamunyela",
+              "non_striker": "IM Vaghela",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "S Kambalapalli",
+              "bowler": "V Hamunyela",
+              "non_striker": "IM Vaghela",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "IM Vaghela",
+              "bowler": "V Hamunyela",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "IM Vaghela",
+              "bowler": "V Hamunyela",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "S Kambalapalli",
+              "bowler": "V Hamunyela",
+              "non_striker": "IM Vaghela",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "S Kambalapalli",
+              "bowler": "V Hamunyela",
+              "non_striker": "IM Vaghela",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "S Kambalapalli",
+              "bowler": "SN Shihepo",
+              "non_striker": "IM Vaghela",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "IM Vaghela",
+              "bowler": "SN Shihepo",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "IM Vaghela",
+              "bowler": "SN Shihepo",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "IM Vaghela",
+              "bowler": "SN Shihepo",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "IM Vaghela",
+              "bowler": "SN Shihepo",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "IM Vaghela",
+                  "fielders": [
+                    {
+                      "name": "EU Kejarukua"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "E Claridge",
+              "bowler": "SN Shihepo",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "E Claridge",
+                  "kind": "lbw"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "S Kambalapalli",
+              "bowler": "V Hamunyela",
+              "non_striker": "NP Doshi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "NP Doshi",
+              "bowler": "V Hamunyela",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "NP Doshi",
+              "bowler": "V Hamunyela",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "NP Doshi",
+              "bowler": "V Hamunyela",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "S Kambalapalli",
+              "bowler": "V Hamunyela",
+              "non_striker": "NP Doshi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "S Kambalapalli",
+              "bowler": "V Hamunyela",
+              "non_striker": "NP Doshi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "NP Doshi",
+              "bowler": "EU Kejarukua",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "S Kambalapalli",
+              "bowler": "EU Kejarukua",
+              "non_striker": "NP Doshi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "S Kambalapalli",
+              "bowler": "EU Kejarukua",
+              "non_striker": "NP Doshi",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "S Kambalapalli",
+              "bowler": "EU Kejarukua",
+              "non_striker": "NP Doshi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "NP Doshi",
+              "bowler": "EU Kejarukua",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "NP Doshi",
+              "bowler": "EU Kejarukua",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "S Kambalapalli",
+              "bowler": "V Hamunyela",
+              "non_striker": "NP Doshi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "NP Doshi",
+              "bowler": "V Hamunyela",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "S Kambalapalli",
+              "bowler": "V Hamunyela",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "NP Doshi",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "S Kambalapalli",
+              "bowler": "V Hamunyela",
+              "non_striker": "NP Doshi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "NP Doshi",
+              "bowler": "V Hamunyela",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "NP Doshi",
+              "bowler": "V Hamunyela",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "S Kambalapalli",
+              "bowler": "V Hamunyela",
+              "non_striker": "NP Doshi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "S Kambalapalli",
+              "bowler": "EU Kejarukua",
+              "non_striker": "NP Doshi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "NP Doshi",
+              "bowler": "EU Kejarukua",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "S Kambalapalli",
+              "bowler": "EU Kejarukua",
+              "non_striker": "NP Doshi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "S Kambalapalli",
+              "bowler": "EU Kejarukua",
+              "non_striker": "NP Doshi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "NP Doshi",
+              "bowler": "EU Kejarukua",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "S Kambalapalli",
+              "bowler": "EU Kejarukua",
+              "non_striker": "NP Doshi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "NP Doshi",
+              "bowler": "M Mwatile",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "NP Doshi",
+              "bowler": "M Mwatile",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "NP Doshi",
+              "bowler": "M Mwatile",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "NP Doshi",
+              "bowler": "M Mwatile",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "S Kambalapalli",
+              "bowler": "M Mwatile",
+              "non_striker": "NP Doshi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "NP Doshi",
+              "bowler": "M Mwatile",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "S Kambalapalli",
+              "bowler": "JA Diergaardt",
+              "non_striker": "NP Doshi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "NP Doshi",
+              "bowler": "JA Diergaardt",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "S Kambalapalli",
+              "bowler": "JA Diergaardt",
+              "non_striker": "NP Doshi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "NP Doshi",
+              "bowler": "JA Diergaardt",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "NP Doshi",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "GC Bhogle",
+              "bowler": "JA Diergaardt",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "GC Bhogle",
+              "bowler": "JA Diergaardt",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "S Kambalapalli",
+              "bowler": "W Mwatile",
+              "non_striker": "GC Bhogle",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "S Kambalapalli",
+              "bowler": "W Mwatile",
+              "non_striker": "GC Bhogle",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "S Kambalapalli",
+              "bowler": "W Mwatile",
+              "non_striker": "GC Bhogle",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "S Kambalapalli",
+              "bowler": "W Mwatile",
+              "non_striker": "GC Bhogle",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "GC Bhogle",
+              "bowler": "W Mwatile",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "S Kambalapalli",
+              "bowler": "W Mwatile",
+              "non_striker": "GC Bhogle",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "S Kambalapalli",
+              "bowler": "JA Diergaardt",
+              "extras": {
+                "wides": 2
+              },
+              "non_striker": "GC Bhogle",
+              "runs": {
+                "batter": 0,
+                "extras": 2,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "15.1",
+              "batter": "GC Bhogle",
+              "bowler": "JA Diergaardt",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "GC Bhogle",
+                  "fielders": [
+                    {
+                      "name": "SA Wittmann"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "RP Singh",
+              "bowler": "JA Diergaardt",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "S Kambalapalli",
+              "bowler": "JA Diergaardt",
+              "non_striker": "RP Singh",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "S Kambalapalli",
+              "bowler": "JA Diergaardt",
+              "non_striker": "RP Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "RP Singh",
+              "bowler": "JA Diergaardt",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "S Kambalapalli",
+              "bowler": "JA Diergaardt",
+              "non_striker": "RP Singh",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "RP Singh",
+              "bowler": "V Hamunyela",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "S Kambalapalli",
+              "bowler": "V Hamunyela",
+              "non_striker": "RP Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "RP Singh",
+              "bowler": "V Hamunyela",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "RP Singh",
+              "bowler": "V Hamunyela",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "RP Singh",
+              "bowler": "V Hamunyela",
+              "non_striker": "S Kambalapalli",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "S Kambalapalli",
+              "bowler": "V Hamunyela",
+              "non_striker": "RP Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "S Kambalapalli",
+                  "fielders": [
+                    {
+                      "name": "SA Wittmann"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "RP Singh",
+              "bowler": "SN Shihepo",
+              "non_striker": "AI Chudasama",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "RP Singh",
+              "bowler": "SN Shihepo",
+              "non_striker": "AI Chudasama",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "AI Chudasama",
+              "bowler": "SN Shihepo",
+              "non_striker": "RP Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "AI Chudasama",
+              "bowler": "SN Shihepo",
+              "non_striker": "RP Singh",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "AI Chudasama",
+              "bowler": "SN Shihepo",
+              "non_striker": "RP Singh",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "17.6",
+              "batter": "AI Chudasama",
+              "bowler": "SN Shihepo",
+              "non_striker": "RP Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 18,
+          "deliveries": [
+            {
+              "actual_delivery": "18.1",
+              "batter": "AI Chudasama",
+              "bowler": "W Mwatile",
+              "non_striker": "RP Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.2",
+              "batter": "RP Singh",
+              "bowler": "W Mwatile",
+              "non_striker": "AI Chudasama",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "18.3",
+              "batter": "RP Singh",
+              "bowler": "W Mwatile",
+              "non_striker": "AI Chudasama",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "18.4",
+              "batter": "RP Singh",
+              "bowler": "W Mwatile",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "AI Chudasama",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.4",
+              "batter": "RP Singh",
+              "bowler": "W Mwatile",
+              "non_striker": "AI Chudasama",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.5",
+              "batter": "AI Chudasama",
+              "bowler": "W Mwatile",
+              "non_striker": "RP Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.6",
+              "batter": "RP Singh",
+              "bowler": "W Mwatile",
+              "non_striker": "AI Chudasama",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 19,
+          "deliveries": [
+            {
+              "actual_delivery": "19.1",
+              "batter": "RP Singh",
+              "bowler": "JA Diergaardt",
+              "non_striker": "AI Chudasama",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              },
+              "wickets": [
+                {
+                  "player_out": "RP Singh",
+                  "fielders": [
+                    {
+                      "name": "M Gorases"
+                    },
+                    {
+                      "name": "E Van Zyl"
+                    }
+                  ],
+                  "kind": "run out"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "19.2",
+              "batter": "T Chopra",
+              "bowler": "JA Diergaardt",
+              "non_striker": "AI Chudasama",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "19.3",
+              "batter": "T Chopra",
+              "bowler": "JA Diergaardt",
+              "non_striker": "AI Chudasama",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "T Chopra",
+                  "fielders": [
+                    {
+                      "name": "M Mwatile"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "19.4",
+              "batter": "JL Aras",
+              "bowler": "JA Diergaardt",
+              "non_striker": "AI Chudasama",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "19.5",
+              "batter": "JL Aras",
+              "bowler": "JA Diergaardt",
+              "non_striker": "AI Chudasama",
+              "runs": {
+                "batter": 3,
+                "extras": 0,
+                "total": 3
+              }
+            },
+            {
+              "actual_delivery": "19.6",
+              "batter": "AI Chudasama",
+              "bowler": "JA Diergaardt",
+              "non_striker": "JL Aras",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "AI Chudasama",
+                  "fielders": [
+                    {
+                      "name": "W Mwatile"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.7,
+          "type": "mandatory"
+        }
+      ],
+      "target": {
+        "overs": 20,
+        "runs": 117
+      }
+    }
+  ]
+}

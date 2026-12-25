@@ -1,0 +1,3132 @@
+{
+  "meta": {
+    "data_version": "1.3.0",
+    "created": "2026-11-13",
+    "revision": 1
+  },
+  "info": {
+    "balls_per_over": 6,
+    "city": "Entebbe",
+    "dates": [
+      "2026-11-08"
+    ],
+    "event": {
+      "name": "Women's Victoria T20 Series",
+      "match_number": 5
+    },
+    "gender": "female",
+    "match_type": "T20",
+    "match_type_number": 3053,
+    "officials": {
+      "reserve_umpires": [
+        "S Athuola"
+      ],
+      "umpires": [
+        "AN Igihozo",
+        "Norbert Abbi"
+      ]
+    },
+    "outcome": {
+      "winner": "Namibia",
+      "by": {
+        "runs": 39
+      }
+    },
+    "overs": 20,
+    "player_of_match": [
+      "KA Green"
+    ],
+    "players": {
+      "Namibia": [
+        "SA Wittmann",
+        "KA Green",
+        "M Mwatile",
+        "M Gorases",
+        "E Van Zyl",
+        "SN Shihepo",
+        "W Mwatile",
+        "N Benjamin",
+        "JA Diergaardt",
+        "V Hamunyela",
+        "EU Kejarukua"
+      ],
+      "Rwanda": [
+        "F Utagushimaninde",
+        "G Ishimwe",
+        "B Murekatete",
+        "S Niyomuhoza",
+        "G Ingabire",
+        "MD Bimenyimana",
+        "H Ishimwe",
+        "A Ikuzwe",
+        "F Irakoze",
+        "Rosine Irera",
+        "R Uwimana"
+      ]
+    },
+    "registry": {
+      "people": {
+        "A Ikuzwe": "6762a445",
+        "AN Igihozo": "58ab9dd9",
+        "B Murekatete": "2d4317da",
+        "E Van Zyl": "79ff52b5",
+        "EU Kejarukua": "e7068bfd",
+        "F Irakoze": "14f0a5e3",
+        "F Utagushimaninde": "b973a7ee",
+        "G Ingabire": "2c00691c",
+        "G Ishimwe": "b5ae57ee",
+        "H Ishimwe": "ffa296f7",
+        "JA Diergaardt": "b72a8938",
+        "KA Green": "fa9fdefa",
+        "M Gorases": "d034d60a",
+        "M Mwatile": "92b9e9af",
+        "MD Bimenyimana": "c1a0cebe",
+        "N Benjamin": "58317766",
+        "Norbert Abbi": "00ce4e29",
+        "R Uwimana": "d8c37884",
+        "Rosine Irera": "b84718fd",
+        "S Athuola": "7c94cfd1",
+        "S Niyomuhoza": "a5424013",
+        "SA Wittmann": "531aef3b",
+        "SN Shihepo": "1b3f7dbb",
+        "V Hamunyela": "d758a366",
+        "W Mwatile": "5728635a"
+      },
+      "venues": {
+        "Entebbe Cricket Oval": "660368d7"
+      }
+    },
+    "season": "2026/27",
+    "team_type": "international",
+    "teams": [
+      "Namibia",
+      "Rwanda"
+    ],
+    "toss": {
+      "decision": "bat",
+      "winner": "Namibia"
+    },
+    "venue": "Entebbe Cricket Oval"
+  },
+  "innings": [
+    {
+      "team": "Namibia",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "SA Wittmann",
+              "bowler": "B Murekatete",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "KA Green",
+              "bowler": "B Murekatete",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "KA Green",
+              "bowler": "B Murekatete",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "KA Green",
+              "bowler": "B Murekatete",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "KA Green",
+              "bowler": "B Murekatete",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "SA Wittmann",
+              "bowler": "B Murekatete",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "KA Green",
+              "bowler": "Rosine Irera",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "SA Wittmann",
+              "bowler": "Rosine Irera",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "SA Wittmann",
+              "bowler": "Rosine Irera",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "SA Wittmann",
+              "bowler": "Rosine Irera",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "SA Wittmann",
+              "bowler": "Rosine Irera",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "KA Green",
+              "bowler": "Rosine Irera",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "KA Green",
+              "bowler": "B Murekatete",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "SA Wittmann",
+              "bowler": "B Murekatete",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "KA Green",
+              "bowler": "B Murekatete",
+              "non_striker": "SA Wittmann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "SA Wittmann",
+              "bowler": "B Murekatete",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "SA Wittmann",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "M Mwatile",
+              "bowler": "B Murekatete",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "M Mwatile",
+              "bowler": "B Murekatete",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "KA Green",
+              "bowler": "Rosine Irera",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "KA Green",
+              "bowler": "Rosine Irera",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "KA Green",
+              "bowler": "Rosine Irera",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "M Mwatile",
+              "bowler": "Rosine Irera",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "KA Green",
+              "bowler": "Rosine Irera",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "M Mwatile",
+              "bowler": "Rosine Irera",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "KA Green",
+              "bowler": "B Murekatete",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.1",
+              "batter": "KA Green",
+              "bowler": "B Murekatete",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "KA Green",
+              "bowler": "B Murekatete",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "KA Green",
+              "bowler": "B Murekatete",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "KA Green",
+              "bowler": "B Murekatete",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "KA Green",
+              "bowler": "B Murekatete",
+              "extras": {
+                "legbyes": 2
+              },
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 2,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "KA Green",
+              "bowler": "B Murekatete",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "M Mwatile",
+              "bowler": "H Ishimwe",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "M Mwatile",
+              "bowler": "H Ishimwe",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "M Mwatile",
+              "bowler": "H Ishimwe",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "M Mwatile",
+              "bowler": "H Ishimwe",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "KA Green",
+              "bowler": "H Ishimwe",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "KA Green",
+              "bowler": "H Ishimwe",
+              "non_striker": "M Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "M Mwatile",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "M Mwatile",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "M Gorases",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "M Gorases",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "M Gorases",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "M Gorases",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "KA Green",
+              "bowler": "MD Bimenyimana",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "M Gorases",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "KA Green",
+              "bowler": "H Ishimwe",
+              "non_striker": "M Gorases",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "KA Green",
+              "bowler": "H Ishimwe",
+              "non_striker": "M Gorases",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "KA Green",
+              "bowler": "H Ishimwe",
+              "non_striker": "M Gorases",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "M Gorases",
+              "bowler": "H Ishimwe",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "M Gorases",
+              "bowler": "H Ishimwe",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "M Gorases",
+              "bowler": "H Ishimwe",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "M Gorases",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "M Gorases",
+                  "fielders": [
+                    {
+                      "name": "A Ikuzwe"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "E Van Zyl",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "KA Green",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "E Van Zyl",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "E Van Zyl",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "KA Green",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "E Van Zyl",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "KA Green",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "E Van Zyl",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "E Van Zyl",
+              "bowler": "R Uwimana",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "KA Green",
+              "bowler": "R Uwimana",
+              "non_striker": "E Van Zyl",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "KA Green",
+              "bowler": "R Uwimana",
+              "non_striker": "E Van Zyl",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "KA Green",
+              "bowler": "R Uwimana",
+              "non_striker": "E Van Zyl",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "KA Green",
+              "bowler": "R Uwimana",
+              "non_striker": "E Van Zyl",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "KA Green",
+              "bowler": "R Uwimana",
+              "non_striker": "E Van Zyl",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "E Van Zyl",
+              "bowler": "A Ikuzwe",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "KA Green",
+              "bowler": "A Ikuzwe",
+              "non_striker": "E Van Zyl",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "KA Green",
+              "bowler": "A Ikuzwe",
+              "non_striker": "E Van Zyl",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "E Van Zyl",
+              "bowler": "A Ikuzwe",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "E Van Zyl",
+              "bowler": "A Ikuzwe",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "KA Green",
+              "bowler": "A Ikuzwe",
+              "non_striker": "E Van Zyl",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              },
+              "wickets": [
+                {
+                  "player_out": "E Van Zyl",
+                  "fielders": [
+                    {
+                      "name": "G Ingabire"
+                    },
+                    {
+                      "name": "A Ikuzwe"
+                    }
+                  ],
+                  "kind": "run out"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "SN Shihepo",
+              "bowler": "R Uwimana",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "KA Green",
+              "bowler": "R Uwimana",
+              "non_striker": "SN Shihepo",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "SN Shihepo",
+              "bowler": "R Uwimana",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "SN Shihepo",
+              "bowler": "R Uwimana",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "SN Shihepo",
+              "bowler": "R Uwimana",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "SN Shihepo",
+              "bowler": "R Uwimana",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "SN Shihepo",
+              "bowler": "A Ikuzwe",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "SN Shihepo",
+              "bowler": "A Ikuzwe",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "KA Green",
+              "bowler": "A Ikuzwe",
+              "non_striker": "SN Shihepo",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "KA Green",
+              "bowler": "A Ikuzwe",
+              "non_striker": "SN Shihepo",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "SN Shihepo",
+              "bowler": "A Ikuzwe",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "SN Shihepo",
+              "bowler": "A Ikuzwe",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "KA Green",
+              "bowler": "R Uwimana",
+              "non_striker": "SN Shihepo",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "KA Green",
+              "bowler": "R Uwimana",
+              "non_striker": "SN Shihepo",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "KA Green",
+              "bowler": "R Uwimana",
+              "non_striker": "SN Shihepo",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "SN Shihepo",
+              "bowler": "R Uwimana",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "SN Shihepo",
+                  "fielders": [
+                    {
+                      "name": "S Niyomuhoza"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "W Mwatile",
+              "bowler": "R Uwimana",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "W Mwatile",
+              "bowler": "R Uwimana",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "KA Green",
+              "bowler": "A Ikuzwe",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "W Mwatile",
+              "bowler": "A Ikuzwe",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "W Mwatile",
+              "bowler": "A Ikuzwe",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "W Mwatile",
+              "bowler": "A Ikuzwe",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "W Mwatile",
+              "bowler": "A Ikuzwe",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "KA Green",
+              "bowler": "A Ikuzwe",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "KA Green",
+              "bowler": "R Uwimana",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "KA Green",
+              "bowler": "R Uwimana",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "KA Green",
+              "bowler": "R Uwimana",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "W Mwatile",
+              "bowler": "R Uwimana",
+              "non_striker": "KA Green",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "KA Green",
+              "bowler": "R Uwimana",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "KA Green",
+              "bowler": "R Uwimana",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "KA Green",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "KA Green",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "N Benjamin",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "W Mwatile",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "N Benjamin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "N Benjamin",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "W Mwatile",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "N Benjamin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "N Benjamin",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "W Mwatile",
+              "bowler": "H Ishimwe",
+              "non_striker": "N Benjamin",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "W Mwatile",
+              "bowler": "H Ishimwe",
+              "non_striker": "N Benjamin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "N Benjamin",
+              "bowler": "H Ishimwe",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "N Benjamin",
+              "bowler": "H Ishimwe",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "N Benjamin",
+              "bowler": "H Ishimwe",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 3,
+                "extras": 0,
+                "total": 3
+              }
+            },
+            {
+              "actual_delivery": "17.6",
+              "batter": "W Mwatile",
+              "bowler": "H Ishimwe",
+              "non_striker": "N Benjamin",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 18,
+          "deliveries": [
+            {
+              "actual_delivery": "18.1",
+              "batter": "N Benjamin",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "18.2",
+              "batter": "N Benjamin",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.3",
+              "batter": "W Mwatile",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "N Benjamin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.4",
+              "batter": "N Benjamin",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "18.5",
+              "batter": "N Benjamin",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.6",
+              "batter": "W Mwatile",
+              "bowler": "MD Bimenyimana",
+              "non_striker": "N Benjamin",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 19,
+          "deliveries": [
+            {
+              "actual_delivery": "19.1",
+              "batter": "N Benjamin",
+              "bowler": "H Ishimwe",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.2",
+              "batter": "W Mwatile",
+              "bowler": "H Ishimwe",
+              "non_striker": "N Benjamin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.3",
+              "batter": "N Benjamin",
+              "bowler": "H Ishimwe",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "19.4",
+              "batter": "N Benjamin",
+              "bowler": "H Ishimwe",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "N Benjamin",
+                  "fielders": [
+                    {
+                      "name": "S Niyomuhoza"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "19.5",
+              "batter": "JA Diergaardt",
+              "bowler": "H Ishimwe",
+              "non_striker": "W Mwatile",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "W Mwatile",
+                  "fielders": [
+                    {
+                      "name": "H Ishimwe"
+                    }
+                  ],
+                  "kind": "run out"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "19.6",
+              "batter": "JA Diergaardt",
+              "bowler": "H Ishimwe",
+              "non_striker": "V Hamunyela",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ]
+    },
+    {
+      "team": "Rwanda",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "F Utagushimaninde",
+              "bowler": "W Mwatile",
+              "extras": {
+                "wides": 2
+              },
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 2,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "0.1",
+              "batter": "G Ishimwe",
+              "bowler": "W Mwatile",
+              "non_striker": "F Utagushimaninde",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "G Ishimwe",
+              "bowler": "W Mwatile",
+              "non_striker": "F Utagushimaninde",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "G Ishimwe",
+              "bowler": "W Mwatile",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "F Utagushimaninde",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "F Utagushimaninde",
+              "bowler": "W Mwatile",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "F Utagushimaninde",
+              "bowler": "W Mwatile",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "F Utagushimaninde",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "B Murekatete",
+              "bowler": "W Mwatile",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "B Murekatete",
+              "bowler": "W Mwatile",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "B Murekatete",
+                  "kind": "bowled"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "G Ishimwe",
+              "bowler": "EU Kejarukua",
+              "non_striker": "S Niyomuhoza",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "G Ishimwe",
+              "bowler": "EU Kejarukua",
+              "non_striker": "S Niyomuhoza",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "G Ishimwe",
+              "bowler": "EU Kejarukua",
+              "non_striker": "S Niyomuhoza",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "S Niyomuhoza",
+              "bowler": "EU Kejarukua",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "S Niyomuhoza",
+              "bowler": "EU Kejarukua",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "S Niyomuhoza",
+              "bowler": "EU Kejarukua",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "G Ishimwe",
+              "bowler": "W Mwatile",
+              "non_striker": "S Niyomuhoza",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "G Ishimwe",
+              "bowler": "W Mwatile",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "S Niyomuhoza",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "G Ishimwe",
+              "bowler": "W Mwatile",
+              "non_striker": "S Niyomuhoza",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "G Ishimwe",
+              "bowler": "W Mwatile",
+              "non_striker": "S Niyomuhoza",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "G Ishimwe",
+              "bowler": "W Mwatile",
+              "non_striker": "S Niyomuhoza",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "G Ishimwe",
+              "bowler": "W Mwatile",
+              "non_striker": "S Niyomuhoza",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "G Ishimwe",
+              "bowler": "W Mwatile",
+              "non_striker": "S Niyomuhoza",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "S Niyomuhoza",
+              "bowler": "EU Kejarukua",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "S Niyomuhoza",
+              "bowler": "EU Kejarukua",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "S Niyomuhoza",
+              "bowler": "EU Kejarukua",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "S Niyomuhoza",
+              "bowler": "EU Kejarukua",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "S Niyomuhoza",
+              "bowler": "EU Kejarukua",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "G Ishimwe",
+              "bowler": "EU Kejarukua",
+              "non_striker": "S Niyomuhoza",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "S Niyomuhoza",
+              "bowler": "M Mwatile",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "S Niyomuhoza",
+              "bowler": "M Mwatile",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "S Niyomuhoza",
+              "bowler": "M Mwatile",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "S Niyomuhoza",
+              "bowler": "M Mwatile",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "S Niyomuhoza",
+              "bowler": "M Mwatile",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "S Niyomuhoza",
+              "bowler": "M Mwatile",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "G Ishimwe",
+              "bowler": "JA Diergaardt",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "S Niyomuhoza",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.1",
+              "batter": "G Ishimwe",
+              "bowler": "JA Diergaardt",
+              "non_striker": "S Niyomuhoza",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "G Ishimwe",
+              "bowler": "JA Diergaardt",
+              "non_striker": "S Niyomuhoza",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "G Ishimwe",
+              "bowler": "JA Diergaardt",
+              "non_striker": "S Niyomuhoza",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "G Ishimwe",
+              "bowler": "JA Diergaardt",
+              "non_striker": "S Niyomuhoza",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "G Ishimwe",
+              "bowler": "JA Diergaardt",
+              "non_striker": "S Niyomuhoza",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "G Ishimwe",
+              "bowler": "JA Diergaardt",
+              "non_striker": "S Niyomuhoza",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "S Niyomuhoza",
+              "bowler": "M Mwatile",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "S Niyomuhoza",
+                  "kind": "caught and bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "G Ingabire",
+              "bowler": "M Mwatile",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "G Ingabire",
+              "bowler": "M Mwatile",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "G Ingabire",
+              "bowler": "M Mwatile",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "G Ishimwe",
+              "bowler": "M Mwatile",
+              "non_striker": "G Ingabire",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "G Ingabire",
+              "bowler": "M Mwatile",
+              "non_striker": "G Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "G Ishimwe",
+              "bowler": "KA Green",
+              "non_striker": "G Ingabire",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "G Ishimwe",
+              "bowler": "KA Green",
+              "non_striker": "G Ingabire",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "G Ishimwe",
+              "bowler": "KA Green",
+              "non_striker": "G Ingabire",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "G Ishimwe",
+                  "fielders": [
+                    {
+                      "name": "SN Shihepo"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "MD Bimenyimana",
+              "bowler": "KA Green",
+              "non_striker": "G Ingabire",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "MD Bimenyimana",
+              "bowler": "KA Green",
+              "non_striker": "G Ingabire",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "MD Bimenyimana",
+              "bowler": "KA Green",
+              "non_striker": "G Ingabire",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "G Ingabire",
+              "bowler": "V Hamunyela",
+              "non_striker": "MD Bimenyimana",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "G Ingabire",
+              "bowler": "V Hamunyela",
+              "non_striker": "MD Bimenyimana",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "MD Bimenyimana",
+              "bowler": "V Hamunyela",
+              "non_striker": "G Ingabire",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "MD Bimenyimana",
+              "bowler": "V Hamunyela",
+              "non_striker": "G Ingabire",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "MD Bimenyimana",
+              "bowler": "V Hamunyela",
+              "non_striker": "G Ingabire",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "G Ingabire",
+              "bowler": "V Hamunyela",
+              "non_striker": "MD Bimenyimana",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "G Ingabire",
+                  "kind": "caught and bowled"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "MD Bimenyimana",
+              "bowler": "EU Kejarukua",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "H Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.1",
+              "batter": "MD Bimenyimana",
+              "bowler": "EU Kejarukua",
+              "non_striker": "H Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "MD Bimenyimana",
+              "bowler": "EU Kejarukua",
+              "non_striker": "H Ishimwe",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "H Ishimwe",
+              "bowler": "EU Kejarukua",
+              "non_striker": "MD Bimenyimana",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "H Ishimwe",
+              "bowler": "EU Kejarukua",
+              "non_striker": "MD Bimenyimana",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "H Ishimwe",
+              "bowler": "EU Kejarukua",
+              "non_striker": "MD Bimenyimana",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "H Ishimwe",
+              "bowler": "EU Kejarukua",
+              "non_striker": "MD Bimenyimana",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "MD Bimenyimana",
+              "bowler": "V Hamunyela",
+              "non_striker": "H Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "MD Bimenyimana",
+              "bowler": "V Hamunyela",
+              "non_striker": "H Ishimwe",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "H Ishimwe",
+              "bowler": "V Hamunyela",
+              "non_striker": "MD Bimenyimana",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "H Ishimwe",
+              "bowler": "V Hamunyela",
+              "non_striker": "MD Bimenyimana",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "H Ishimwe",
+              "bowler": "V Hamunyela",
+              "non_striker": "MD Bimenyimana",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "MD Bimenyimana",
+              "bowler": "V Hamunyela",
+              "non_striker": "H Ishimwe",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "MD Bimenyimana",
+              "bowler": "EU Kejarukua",
+              "non_striker": "H Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "MD Bimenyimana",
+              "bowler": "EU Kejarukua",
+              "non_striker": "H Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "MD Bimenyimana",
+              "bowler": "EU Kejarukua",
+              "non_striker": "H Ishimwe",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "H Ishimwe",
+              "bowler": "EU Kejarukua",
+              "non_striker": "MD Bimenyimana",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "H Ishimwe",
+              "bowler": "EU Kejarukua",
+              "non_striker": "MD Bimenyimana",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "MD Bimenyimana",
+              "bowler": "EU Kejarukua",
+              "non_striker": "H Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "H Ishimwe",
+              "bowler": "M Mwatile",
+              "non_striker": "MD Bimenyimana",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "H Ishimwe",
+              "bowler": "M Mwatile",
+              "non_striker": "MD Bimenyimana",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "MD Bimenyimana",
+              "bowler": "M Mwatile",
+              "non_striker": "H Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "MD Bimenyimana",
+              "bowler": "M Mwatile",
+              "non_striker": "H Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "MD Bimenyimana",
+                  "fielders": [
+                    {
+                      "name": "M Gorases"
+                    }
+                  ],
+                  "kind": "stumped"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "A Ikuzwe",
+              "bowler": "M Mwatile",
+              "non_striker": "H Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "A Ikuzwe",
+              "bowler": "M Mwatile",
+              "non_striker": "H Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "H Ishimwe",
+              "bowler": "JA Diergaardt",
+              "non_striker": "A Ikuzwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "H Ishimwe",
+              "bowler": "JA Diergaardt",
+              "non_striker": "A Ikuzwe",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "H Ishimwe",
+              "bowler": "JA Diergaardt",
+              "non_striker": "A Ikuzwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "H Ishimwe",
+              "bowler": "JA Diergaardt",
+              "non_striker": "A Ikuzwe",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "H Ishimwe",
+              "bowler": "JA Diergaardt",
+              "non_striker": "A Ikuzwe",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "A Ikuzwe",
+              "bowler": "JA Diergaardt",
+              "extras": {
+                "wides": 2
+              },
+              "non_striker": "H Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 2,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "H Ishimwe",
+              "bowler": "JA Diergaardt",
+              "non_striker": "A Ikuzwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "A Ikuzwe",
+              "bowler": "M Mwatile",
+              "non_striker": "H Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "A Ikuzwe",
+              "bowler": "M Mwatile",
+              "non_striker": "H Ishimwe",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "A Ikuzwe",
+              "bowler": "M Mwatile",
+              "non_striker": "H Ishimwe",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "H Ishimwe",
+              "bowler": "M Mwatile",
+              "non_striker": "A Ikuzwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "H Ishimwe",
+              "bowler": "M Mwatile",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "A Ikuzwe",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "H Ishimwe",
+              "bowler": "M Mwatile",
+              "non_striker": "A Ikuzwe",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "A Ikuzwe",
+              "bowler": "M Mwatile",
+              "non_striker": "H Ishimwe",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "A Ikuzwe",
+              "bowler": "KA Green",
+              "non_striker": "H Ishimwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "A Ikuzwe",
+              "bowler": "KA Green",
+              "non_striker": "H Ishimwe",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "H Ishimwe",
+              "bowler": "KA Green",
+              "non_striker": "A Ikuzwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "H Ishimwe",
+              "bowler": "KA Green",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "A Ikuzwe",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "H Ishimwe",
+              "bowler": "KA Green",
+              "non_striker": "A Ikuzwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "H Ishimwe",
+                  "fielders": [
+                    {
+                      "name": "M Mwatile"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "F Irakoze",
+              "bowler": "KA Green",
+              "non_striker": "A Ikuzwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "F Irakoze",
+              "bowler": "KA Green",
+              "non_striker": "A Ikuzwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "F Irakoze",
+                  "fielders": [
+                    {
+                      "name": "N Benjamin"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "A Ikuzwe",
+              "bowler": "W Mwatile",
+              "non_striker": "Rosine Irera",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "A Ikuzwe",
+              "bowler": "W Mwatile",
+              "non_striker": "Rosine Irera",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "Rosine Irera",
+              "bowler": "W Mwatile",
+              "non_striker": "A Ikuzwe",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "Rosine Irera",
+              "bowler": "W Mwatile",
+              "non_striker": "A Ikuzwe",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "A Ikuzwe",
+              "bowler": "W Mwatile",
+              "non_striker": "Rosine Irera",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "Rosine Irera",
+              "bowler": "W Mwatile",
+              "non_striker": "A Ikuzwe",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "Rosine Irera",
+              "bowler": "JA Diergaardt",
+              "non_striker": "A Ikuzwe",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "A Ikuzwe",
+              "bowler": "JA Diergaardt",
+              "non_striker": "Rosine Irera",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "A Ikuzwe",
+              "bowler": "JA Diergaardt",
+              "non_striker": "Rosine Irera",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "A Ikuzwe",
+                  "fielders": [
+                    {
+                      "name": "SA Wittmann"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "R Uwimana",
+              "bowler": "JA Diergaardt",
+              "non_striker": "Rosine Irera",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "R Uwimana",
+              "bowler": "JA Diergaardt",
+              "non_striker": "Rosine Irera",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "R Uwimana",
+                  "fielders": [
+                    {
+                      "name": "N Benjamin"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.7,
+          "type": "mandatory"
+        }
+      ],
+      "target": {
+        "overs": 20,
+        "runs": 99
+      }
+    }
+  ]
+}
