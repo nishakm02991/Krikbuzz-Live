@@ -7,16 +7,42 @@ import {
   AlertCircle,
   Bot,
   Clock,
+  CalendarDays,
 } from "lucide-react";
 import ReactMarkdown from "react-markdown";
 
 import { getAICommentary } from "../services/aiService";
+import { getCricketMatches } from "../services/cricketService";
 import "./Commentary.css";
 
-const DEMO_MATCH_ID = "6b2a3deaaa77c9bb11101212";
+// ========================================
+// HELPERS
+// ========================================
+
+const getTeamName = (team) => {
+  if (typeof team === "string") return team;
+
+  return (
+    team?.name ||
+    team?.short_name ||
+    team?.shortName ||
+    "TBA"
+  );
+};
+
+const getMatchId = (match) =>
+  match?.id || match?.match_id || null;
+
+const getMatchLabel = (match) => {
+  return `${getTeamName(match.home)} vs ${getTeamName(match.away)}`;
+};
+
+// ========================================
+// EXTRACT AI COMMENTARY
+// ========================================
 
 function extractCommentary(response) {
-  let data =
+  const data =
     response?.data?.data ??
     response?.data ??
     response;
@@ -87,49 +113,203 @@ function formatTime(value) {
   });
 }
 
+// ========================================
+// COMMENTARY PAGE
+// ========================================
+
 function Commentary() {
+  const [matches, setMatches] = useState([]);
+  const [selectedMatchId, setSelectedMatchId] = useState("");
+
   const [commentary, setCommentary] = useState([]);
-  const [loading, setLoading] = useState(true);
+
+  const [loadingMatches, setLoadingMatches] = useState(true);
+  const [loading, setLoading] = useState(false);
   const [refreshing, setRefreshing] = useState(false);
+
   const [error, setError] = useState("");
+  const [matchError, setMatchError] = useState("");
+
+  // ======================================
+  // LOAD REAL PROVIDER MATCHES
+  // ======================================
+
+  const loadMatches = useCallback(async () => {
+    try {
+      setMatchError("");
+
+      const response = await getCricketMatches();
+      const data = response?.data || {};
+
+      const allMatches = [
+        ...(Array.isArray(data.live)
+          ? data.live.map((match) => ({
+              ...match,
+              commentaryStatus: "LIVE",
+            }))
+          : []),
+
+        ...(Array.isArray(data.upcoming)
+          ? data.upcoming.map((match) => ({
+              ...match,
+              commentaryStatus: "UPCOMING",
+            }))
+          : []),
+
+        ...(Array.isArray(data.completed)
+          ? data.completed.map((match) => ({
+              ...match,
+              commentaryStatus: "COMPLETED",
+            }))
+          : []),
+      ];
+
+      // Never use local demo records as real fixtures.
+      const realMatches = allMatches.filter(
+        (match) =>
+          getMatchId(match) &&
+          match.source !== "LOCAL_MONGODB"
+      );
+
+      setMatches(realMatches);
+
+      // Prefer a live match, then upcoming, then completed.
+      const preferredMatch =
+        realMatches.find(
+          (match) => match.commentaryStatus === "LIVE"
+        ) ||
+        realMatches.find(
+          (match) => match.commentaryStatus === "UPCOMING"
+        ) ||
+        realMatches[0];
+
+      setSelectedMatchId((currentId) => {
+        const stillAvailable = realMatches.some(
+          (match) =>
+            String(getMatchId(match)) === String(currentId)
+        );
+
+        return stillAvailable
+          ? currentId
+          : preferredMatch
+            ? String(getMatchId(preferredMatch))
+            : "";
+      });
+
+      if (realMatches.length === 0) {
+        setCommentary([]);
+        setError("");
+        setMatchError(
+          "No real cricket matches are currently available from the provider. Please try again later."
+        );
+      }
+    } catch (err) {
+      console.error("Real match loading error:", err);
+
+      setMatchError(
+        err.response?.data?.message ||
+          "Unable to load real cricket matches."
+      );
+
+      setMatches([]);
+      setSelectedMatchId("");
+      setCommentary([]);
+    } finally {
+      setLoadingMatches(false);
+    }
+  }, []);
+
+  // Defer initial loading to avoid synchronous state updates in an effect.
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      loadMatches();
+    }, 0);
+
+    return () => window.clearTimeout(timer);
+  }, [loadMatches]);
+
+  // ======================================
+  // LOAD AI COMMENTARY FOR SELECTED MATCH
+  // ======================================
 
   const loadCommentary = useCallback(async () => {
+    if (!selectedMatchId) {
+      setCommentary([]);
+      return;
+    }
+
     try {
+      setLoading(true);
       setError("");
 
-      const response = await getAICommentary(DEMO_MATCH_ID);
-
+      const response = await getAICommentary(selectedMatchId);
       const entries = extractCommentary(response);
 
       setCommentary(entries);
+
+      if (entries.length === 0) {
+        setError(
+          "AI service did not return commentary for this match."
+        );
+      }
     } catch (err) {
-      console.error("Commentary loading error:", err);
+      console.error("AI Commentary loading error:", err);
+
+      setCommentary([]);
 
       setError(
         err.response?.data?.message ||
-          "Unable to load AI commentary."
+          "Unable to generate AI commentary for this match."
       );
     } finally {
       setLoading(false);
       setRefreshing(false);
     }
-  }, []);
+  }, [selectedMatchId]);
 
-  // Load commentary after the component mounts
+  // Defer commentary loading when the selected match changes.
   useEffect(() => {
-    const initialTimer = setTimeout(() => {
+    if (!selectedMatchId) return undefined;
+
+    const timer = window.setTimeout(() => {
       loadCommentary();
     }, 0);
 
-    return () => {
-      clearTimeout(initialTimer);
-    };
-  }, [loadCommentary]);
+    return () => window.clearTimeout(timer);
+  }, [selectedMatchId, loadCommentary]);
+
+  // ======================================
+  // SELECTED MATCH
+  // ======================================
+
+  const selectedMatch = matches.find(
+    (match) =>
+      String(getMatchId(match)) === String(selectedMatchId)
+  );
+
+  // ======================================
+  // REFRESH
+  // ======================================
 
   const handleRefresh = async () => {
+    if (refreshing || loading) return;
+
     setRefreshing(true);
     await loadCommentary();
   };
+
+  const handleMatchRefresh = async () => {
+    if (loadingMatches) return;
+
+    setLoadingMatches(true);
+    setRefreshing(false);
+
+    await loadMatches();
+  };
+
+  // ======================================
+  // UI
+  // ======================================
 
   return (
     <main className="commentary-page">
@@ -141,10 +321,12 @@ function Commentary() {
         <h1>AI Cricket Commentary</h1>
 
         <p>
-          Understand match moments with AI-generated cricket
-          analysis and insights.
+          Understand match moments with AI-generated
+          cricket analysis based on available match data.
         </p>
       </section>
+
+      {/* REAL MATCH SELECTOR */}
 
       <section className="commentary-match-banner">
         <div className="commentary-live-icon">
@@ -152,23 +334,77 @@ function Commentary() {
         </div>
 
         <div>
-          <span>DEMO MATCH CENTRE</span>
-          <h2>India vs Australia</h2>
-          <p>AI commentary demonstration</p>
+          <span>REAL CRICKET MATCH CENTRE</span>
+
+          <h2>
+            {selectedMatch
+              ? getMatchLabel(selectedMatch)
+              : "No match selected"}
+          </h2>
+
+          <p>
+            {selectedMatch
+              ? `${selectedMatch.commentaryStatus} • ${
+                  selectedMatch.format ||
+                  selectedMatch.match_type ||
+                  selectedMatch.league ||
+                  "Cricket"
+                }`
+              : "Select an available provider match"}
+          </p>
         </div>
 
         <button
           type="button"
-          onClick={handleRefresh}
-          disabled={loading || refreshing}
+          onClick={handleMatchRefresh}
+          disabled={loadingMatches}
         >
           <RefreshCw
             size={17}
-            className={refreshing ? "spin" : ""}
+            className={loadingMatches ? "spin" : ""}
           />
-          {refreshing ? "Refreshing..." : "Refresh"}
+
+          {loadingMatches ? "Loading..." : "Refresh Matches"}
         </button>
       </section>
+
+      {/* MATCH SELECTION */}
+
+      {!loadingMatches && matches.length > 0 && (
+        <section className="commentary-content">
+          <div className="commentary-section-heading">
+            <CalendarDays size={22} />
+            <h2>Select Match</h2>
+          </div>
+
+          <select
+            value={selectedMatchId}
+            onChange={(event) =>
+              setSelectedMatchId(event.target.value)
+            }
+            aria-label="Select cricket match"
+            disabled={loading}
+            style={{
+              width: "100%",
+              padding: "13px",
+              borderRadius: "10px",
+              marginBottom: "12px",
+              cursor: "pointer",
+            }}
+          >
+            {matches.map((match) => (
+              <option
+                key={getMatchId(match)}
+                value={getMatchId(match)}
+              >
+                [{match.commentaryStatus}] {getMatchLabel(match)}
+              </option>
+            ))}
+          </select>
+        </section>
+      )}
+
+      {/* AI COMMENTARY */}
 
       <section className="commentary-content">
         <div className="commentary-section-heading">
@@ -176,10 +412,28 @@ function Commentary() {
           <h2>AI Match Analysis</h2>
         </div>
 
-        {loading ? (
+        {loadingMatches ? (
           <div className="commentary-loading">
             <RefreshCw size={27} className="spin" />
-            <p>Loading AI commentary...</p>
+            <p>Loading real cricket matches...</p>
+          </div>
+        ) : matchError ? (
+          <div className="commentary-empty">
+            <AlertCircle size={30} />
+            <h3>No Real Match Available</h3>
+            <p>{matchError}</p>
+
+            <button
+              type="button"
+              onClick={handleMatchRefresh}
+            >
+              Try Again
+            </button>
+          </div>
+        ) : loading ? (
+          <div className="commentary-loading">
+            <RefreshCw size={27} className="spin" />
+            <p>Generating AI match commentary...</p>
           </div>
         ) : error ? (
           <div className="commentary-error">
@@ -218,20 +472,30 @@ function Commentary() {
                 </ReactMarkdown>
               </article>
             ))}
+
+            <button
+              type="button"
+              onClick={handleRefresh}
+              disabled={loading || refreshing}
+            >
+              <RefreshCw
+                size={16}
+                className={refreshing ? "spin" : ""}
+              />
+              {refreshing ? "Refreshing..." : "Refresh Commentary"}
+            </button>
           </div>
         ) : (
           <div className="commentary-empty">
             <MessageSquare size={36} />
             <h3>Commentary Unavailable</h3>
             <p>
-              The AI service did not return commentary for
-              this match.
+              No AI commentary is available for this match yet.
             </p>
 
             <button
               type="button"
               onClick={handleRefresh}
-              disabled={refreshing}
             >
               Try Again
             </button>
@@ -240,9 +504,10 @@ function Commentary() {
       </section>
 
       <p className="commentary-disclaimer">
-        This page currently uses the demo match AI commentary
-        service. It does not represent verified live,
-        ball-by-ball commentary for real-world fixtures.
+        AI commentary is generated using available cricket
+        provider data. It is not a verified live ball-by-ball
+        broadcast. Commentary may be limited when live match
+        information is unavailable.
       </p>
     </main>
   );

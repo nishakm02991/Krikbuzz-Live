@@ -5,13 +5,21 @@ const Ball = require("../models/Ball");
 
 const {
   getMatchesByDate,
-  getMatchState,
-  getMatchScorecard,
+  getMatchState: getBigBallsMatchState,
+  getMatchScorecard: getBigBallsMatchScorecard,
 } = require("./bigBallsCricketService");
 
+const {
+  getMatchState: getSportScoreMatchState,
+  getMatchScorecard: getSportScoreMatchScorecard,
+} = require("./sportScoreCricketService");
+
 const getMaxOvers = (matchType) => {
-  if (matchType === "T20") return 20;
-  if (matchType === "ODI") return 50;
+  const type = String(matchType || "").toUpperCase();
+
+  if (type.includes("T20")) return 20;
+  if (type.includes("ODI")) return 50;
+
   return null;
 };
 
@@ -145,8 +153,6 @@ const getLocalMatchAIContext = async (matchId) => {
         )
       : null;
 
-  // Match schema stores teamA and teamB at the root level.
-  // Keep nested teams fallback for compatibility.
   const teamA = match.teamA || match.teams?.teamA || null;
   const teamB = match.teamB || match.teams?.teamB || null;
 
@@ -194,21 +200,136 @@ const getLocalMatchAIContext = async (matchId) => {
 };
 
 // ========================================
-// EXTERNAL MATCH CONTEXT
+// SPORTSCORE MATCH CONTEXT
 // ========================================
 
-const getExternalMatchAIContext = async (matchId) => {
+const getSportScoreMatchAIContext = async (matchId) => {
+  let stateData = null;
+  let scorecardData = null;
+
+  const limitations = [];
+
+  try {
+    stateData = await getSportScoreMatchState(matchId);
+  } catch (error) {
+    console.error(
+      "SportScore match state unavailable:",
+      error.message
+    );
+
+    limitations.push(
+      "SportScore match state is currently unavailable."
+    );
+  }
+
+  try {
+    scorecardData =
+      await getSportScoreMatchScorecard(matchId);
+  } catch (error) {
+    console.error(
+      "SportScore scorecard unavailable:",
+      error.message
+    );
+
+    limitations.push(
+      "SportScore scorecard is currently unavailable."
+    );
+  }
+
+  const match =
+    stateData?.match ||
+    scorecardData?.match ||
+    null;
+
+  if (!match) {
+    throw new Error(
+      "SportScore match details are currently unavailable. Please refresh and try again."
+    );
+  }
+
+  const innings =
+    scorecardData?.innings ||
+    scorecardData?.scorecard?.innings ||
+    [];
+
+  const scorecardAvailable =
+    scorecardData?.meta?.available === true ||
+    innings.length > 0;
+
+  if (!scorecardAvailable) {
+    limitations.push(
+      "Detailed innings statistics are not available from the provider yet."
+    );
+  }
+
+  if (!stateData?.available) {
+    limitations.push(
+      "Live match state could not be verified."
+    );
+  }
+
+  return {
+    matchId: String(matchId),
+    source: "SPORTSCORE_API",
+
+    teams: {
+      teamA: match.home || null,
+      teamB: match.away || null,
+    },
+
+    matchType: match.format || null,
+    competition:
+      match.competition?.name ||
+      match.league ||
+      null,
+
+    venue: match.venue || null,
+    status: match.status || null,
+    statusText: match.status_text || null,
+    kickoff: match.kickoff_utc || null,
+
+    liveState: stateData?.state || null,
+
+    score: match.score || null,
+    innings,
+    scorecard: scorecardData?.scorecard || {
+      innings,
+    },
+
+    dataLimitations: [
+      "Match data is sourced from SportScore.",
+      "Only statistics supplied by the provider are used.",
+      ...limitations,
+    ],
+  };
+};
+
+// ========================================
+// BIGBALLSDATA MATCH CONTEXT
+// ========================================
+
+const getBigBallsMatchAIContext = async (matchId) => {
   const date = new Date().toISOString().slice(0, 10);
 
   const matches = await getMatchesByDate(date, 200);
 
-  const match = matches.find(
-    (item) => String(item.id) === String(matchId)
-  );
+  const match = matches.find((item) => {
+    const providerMatchId =
+      item.id || item.match_id || item.matchId;
+
+    return String(providerMatchId) === String(matchId);
+  });
 
   if (!match) {
+    console.error("BIGBALLSDATA MATCH LOOKUP FAILED:", {
+      requestedMatchId: String(matchId),
+      availableMatchIds: matches.slice(0, 10).map(
+        (item) => item.id || item.match_id || item.matchId
+      ),
+    });
+
     throw new Error(
-      "External match not found in the available cached match list. Please refresh matches and try again."
+      "External match not found in the available BigBallsData match list."
     );
   }
 
@@ -218,17 +339,30 @@ const getExternalMatchAIContext = async (matchId) => {
   const limitations = [];
 
   try {
-    stateData = await getMatchState(matchId);
+    stateData = await getBigBallsMatchState(matchId);
   } catch (error) {
-    console.warn("External match state unavailable:", error.message);
-    limitations.push("Live match state is currently unavailable.");
+    console.warn(
+      "BigBallsData match state unavailable:",
+      error.message
+    );
+
+    limitations.push(
+      "Live match state is currently unavailable."
+    );
   }
 
   try {
-    scorecardData = await getMatchScorecard(matchId);
+    scorecardData =
+      await getBigBallsMatchScorecard(matchId);
   } catch (error) {
-    console.warn("External scorecard unavailable:", error.message);
-    limitations.push("Detailed scorecard is currently unavailable.");
+    console.warn(
+      "BigBallsData scorecard unavailable:",
+      error.message
+    );
+
+    limitations.push(
+      "Detailed scorecard is currently unavailable."
+    );
   }
 
   const scorecard =
@@ -238,7 +372,7 @@ const getExternalMatchAIContext = async (matchId) => {
 
   if (!liveState && !scorecard) {
     throw new Error(
-      "Verified external match score data is currently unavailable."
+      "Verified BigBallsData match score information is currently unavailable."
     );
   }
 
@@ -277,11 +411,18 @@ const getMatchAIContext = async (matchId) => {
     throw new Error("Valid match ID is required.");
   }
 
+  // Local MongoDB demo matches
   if (mongoose.Types.ObjectId.isValid(matchId)) {
     return getLocalMatchAIContext(matchId);
   }
 
-  return getExternalMatchAIContext(matchId);
+  // SportScore matches
+  if (matchId.startsWith("sportscore_")) {
+    return getSportScoreMatchAIContext(matchId);
+  }
+
+  // Other external matches use BigBallsData
+  return getBigBallsMatchAIContext(matchId);
 };
 
 module.exports = {
