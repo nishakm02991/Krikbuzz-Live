@@ -29,7 +29,11 @@ import {
   getCricketMatchScorecard,
 } from "../services/cricketService";
 
-import { getMatchMedia } from "../services/matchMediaService";
+import {
+  getMatchMedia,
+  getAutoYouTubeLive,
+} from "../services/matchMediaService";
+
 import "./LiveWatch.css";
 
 const REFRESH_INTERVAL = 60000;
@@ -207,12 +211,22 @@ function getYouTubeVideoId(url) {
   }
 }
 
-function getYouTubeEmbedUrl(url) {
+/* Official YouTube player with muted autoplay */
+function getYouTubeEmbedUrl(url, autoplay = false) {
   const videoId = getYouTubeVideoId(url);
 
-  return videoId
-    ? `https://www.youtube-nocookie.com/embed/${videoId}`
-    : "";
+  if (!videoId) return "";
+
+  const params = new URLSearchParams({
+    autoplay: autoplay ? "1" : "0",
+    mute: autoplay ? "1" : "0",
+    playsinline: "1",
+    rel: "0",
+    controls: "1",
+    enablejsapi: "1",
+  });
+
+  return `https://www.youtube-nocookie.com/embed/${videoId}?${params.toString()}`;
 }
 
 function getHighlightUrl(highlight) {
@@ -423,6 +437,9 @@ function LiveWatch() {
   const [scorecard, setScorecard] = useState(null);
   const [matchMedia, setMatchMedia] = useState(null);
 
+  const [autoLiveVideo, setAutoLiveVideo] = useState(null);
+  const [autoVideoLoading, setAutoVideoLoading] = useState(false);
+
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
   const [error, setError] = useState("");
@@ -474,7 +491,6 @@ function LiveWatch() {
     }
   }, []);
 
-  // Initial match loading and automatic refresh
   useEffect(() => {
     const initialTimer = setTimeout(() => {
       loadMatches();
@@ -542,12 +558,27 @@ function LiveWatch() {
       setMatchState(null);
       setScorecard(null);
       setMatchMedia(null);
+      setAutoLiveVideo(null);
+      setAutoVideoLoading(false);
       setDetailsLoading(false);
       return;
     }
 
     setDetailsLoading(true);
     setMediaError("");
+    setAutoLiveVideo(null);
+
+    const homeTeam = getTeamName(
+      selectedMatch?.home ||
+        selectedMatch?.home_team ||
+        selectedMatch?.team1
+    );
+
+    const awayTeam = getTeamName(
+      selectedMatch?.away ||
+        selectedMatch?.away_team ||
+        selectedMatch?.team2
+    );
 
     const mediaPromise = getMatchMedia(selectedMatchId);
 
@@ -561,10 +592,28 @@ function LiveWatch() {
         ? Promise.resolve(null)
         : getCricketMatchScorecard(selectedMatchId);
 
+    const autoVideoPromise =
+      status === "LIVE" &&
+      homeTeam !== "Team unavailable" &&
+      awayTeam !== "Team unavailable"
+        ? getAutoYouTubeLive(
+            selectedMatchId,
+            homeTeam,
+            awayTeam
+          )
+        : Promise.resolve(null);
+
+    setAutoVideoLoading(
+      status === "LIVE" &&
+      homeTeam !== "Team unavailable" &&
+      awayTeam !== "Team unavailable"
+    );
+
     const results = await Promise.allSettled([
       mediaPromise,
       statePromise,
       scorecardPromise,
+      autoVideoPromise,
     ]);
 
     if (requestId !== detailsRequestRef.current) return;
@@ -589,10 +638,29 @@ function LiveWatch() {
         : null
     );
 
-    setDetailsLoading(false);
-  }, [selectedMatchId, status]);
+    if (results[3].status === "fulfilled") {
+      const automaticVideo = results[3].value?.data;
 
-  // Load details whenever selected match or its status changes
+      setAutoLiveVideo(
+        automaticVideo?.available === true &&
+          automaticVideo?.isOfficial === true &&
+          automaticVideo?.videoUrl
+          ? automaticVideo
+          : null
+      );
+    } else {
+      console.error(
+        "Automatic YouTube Live Search Error:",
+        results[3].reason
+      );
+
+      setAutoLiveVideo(null);
+    }
+
+    setAutoVideoLoading(false);
+    setDetailsLoading(false);
+  }, [selectedMatchId, status, selectedMatch]);
+
   useEffect(() => {
     const timer = setTimeout(() => {
       loadSelectedMatchDetails();
@@ -653,10 +721,22 @@ function LiveWatch() {
 
   const liveStream = matchMedia?.liveStream || {};
 
-  const liveVideoEmbed =
-    liveStream?.isOfficial === true
-      ? getYouTubeEmbedUrl(liveStream?.videoUrl)
-      : "";
+  // Admin-configured official video takes priority.
+  // Automatic YouTube video is used when no manual URL exists.
+  const officialVideoUrl =
+    liveStream?.isOfficial === true && liveStream?.videoUrl
+      ? liveStream.videoUrl
+      : autoLiveVideo?.videoUrl || "";
+
+  const liveVideoEmbed = getYouTubeEmbedUrl(
+    officialVideoUrl,
+    true
+  );
+
+  const videoSourceName =
+    liveStream?.isOfficial === true && liveStream?.videoUrl
+      ? liveStream.sourceName || "Admin configured official source"
+      : autoLiveVideo?.channelTitle || "Verified official channel";
 
   const highlights = useMemo(
     () =>
@@ -839,24 +919,40 @@ function LiveWatch() {
             >
               {liveVideoEmbed ? (
                 <iframe
+                  key={liveVideoEmbed}
                   className="watch-video-iframe"
                   src={liveVideoEmbed}
                   title={`${homeName} vs ${awayName} official cricket stream`}
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                   allowFullScreen
+                  loading="eager"
                   referrerPolicy="strict-origin-when-cross-origin"
                 />
               ) : (
                 <div className="watch-video-unavailable">
                   <div className="watch-video-icon">
-                    <Video size={42} />
+                    {autoVideoLoading ? (
+                      <RefreshCw
+                        size={42}
+                        className="watch-spin"
+                      />
+                    ) : (
+                      <Video size={42} />
+                    )}
                   </div>
 
-                  <h3>Official Live Stream Unavailable</h3>
+                  <h3>
+                    {autoVideoLoading
+                      ? "Finding Official Live Stream"
+                      : "Official Live Stream Unavailable"}
+                  </h3>
 
                   <p>
-                    Add an official HTTPS YouTube live URL
-                    through the Admin Dashboard to enable playback.
+                    {autoVideoLoading
+                      ? "Searching approved official YouTube channels for this live match..."
+                      : status !== "LIVE"
+                        ? "Automatic live video search will run when this match is live."
+                        : "No authorized official live stream was found. The player will appear when an approved broadcaster stream is available."}
                   </p>
 
                   <span>
@@ -889,8 +985,10 @@ function LiveWatch() {
 
             <p className="watch-player-note">
               {liveVideoEmbed
-                ? `Official source: ${liveStream.sourceName || "Verified broadcaster"}.`
-                : "Playback becomes available when an authorized YouTube live video is connected through Admin Dashboard."}
+                ? `Official source: ${videoSourceName}. Muted autoplay is attempted.`
+                : autoVideoLoading
+                  ? "Searching for an official live broadcast..."
+                  : "No approved official live broadcast is currently available."}
             </p>
           </section>
 

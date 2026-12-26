@@ -5,9 +5,9 @@ const {
 } = require("../services/cricsheetReplayService");
 
 // Search historical matches
-const getReplayMatches = (req, res) => {
+const getReplayMatches = async (req, res) => {
   try {
-    const result = searchReplayMatches({
+    const result = await searchReplayMatches({
       search: req.query.search || "",
       page: req.query.page || 1,
       limit: req.query.limit || 20,
@@ -39,8 +39,11 @@ const getReplayMatchDetails = (req, res) => {
       data: result,
     });
   } catch (error) {
-    const isNotFound = error.message === "Historical match not found";
-    const isInvalid = error.message === "Invalid Cricsheet match ID";
+    const isNotFound =
+      error.message === "Historical match not found";
+
+    const isInvalid =
+      error.message === "Invalid Cricsheet match ID";
 
     return res.status(isNotFound || isInvalid ? 404 : 500).json({
       success: false,

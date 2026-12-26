@@ -1,3 +1,4 @@
+
 const express = require("express");
 
 const {
@@ -12,6 +13,10 @@ const {
 } = require("../controllers/matchMediaController");
 
 const {
+  getAutoYouTubeLive,
+} = require("../controllers/youtubeLiveController");
+
+const {
   protect,
   authorizeRoles,
 } = require("../middleware/authMiddleware");
@@ -20,6 +25,9 @@ const router = express.Router();
 
 // Match media - public
 router.get("/:id/media", getMatchMedia);
+
+// Automatic YouTube Live Search - public
+router.get("/:id/youtube-live", getAutoYouTubeLive);
 
 // Match media - Admin only
 router.put(

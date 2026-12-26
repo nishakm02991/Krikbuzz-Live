@@ -1,12 +1,13 @@
 
 const Match = require("../models/Match");
 
+// SportScore is now the primary provider for match data.
 const {
   getCurrentMatches,
   getIndiaMatches,
   getMatchState,
   getMatchScorecard,
-} = require("../services/bigBallsCricketService");
+} = require("../services/sportScoreCricketService");
 
 // =========================================
 // EXTERNAL API COOLDOWN
@@ -95,7 +96,7 @@ const isVerifiedIndianVenue = (match) => {
     return venueVerified && isIndia && Boolean(venueName);
   }
 
-  // Provider matches require explicit venue and country information.
+  // SportScore matches require explicit venue and country information.
   return isIndia && Boolean(venueName);
 };
 
@@ -255,7 +256,6 @@ const applyProviderCooldown = (errorMessage) => {
 
   const quotaExceeded =
     lowerMessage.includes("quota") ||
-    lowerMessage.includes("1000 of 1000") ||
     lowerMessage.includes("rate limit") ||
     lowerMessage.includes("too many requests") ||
     lowerMessage.includes("429");
@@ -282,10 +282,15 @@ const getCricketMatches = async (req, res) => {
       return res.status(200).json({
         success: true,
         message:
-          "Showing saved matches because the cricket provider is temporarily unavailable.",
+          "Showing saved matches because SportScore is temporarily unavailable.",
         date,
         source: "LOCAL_MONGODB",
+        provider: "SPORTSCORE",
         fallback: true,
+        attribution: {
+          name: "SportScore",
+          url: "https://sportscore.com",
+        },
         data: fallbackData,
       });
     }
@@ -299,14 +304,19 @@ const getCricketMatches = async (req, res) => {
         success: true,
         message: "Cricket matches fetched successfully.",
         date,
-        source: "BIGBALLS_API",
+        source: "SPORTSCORE_API",
+        provider: "SPORTSCORE",
         fallback: false,
+        attribution: {
+          name: "SportScore",
+          url: "https://sportscore.com",
+        },
         data: matches,
       });
     } catch (providerError) {
       const errorMessage = providerError.message || "";
 
-      console.error("Cricket Provider Error:", errorMessage);
+      console.error("SportScore Provider Error:", errorMessage);
 
       const quotaExceeded = applyProviderCooldown(errorMessage);
 
@@ -315,11 +325,16 @@ const getCricketMatches = async (req, res) => {
       return res.status(200).json({
         success: true,
         message: quotaExceeded
-          ? "External cricket API quota exhausted. Showing saved local matches."
-          : "External cricket API unavailable. Showing saved local matches.",
+          ? "SportScore request limit reached. Showing saved local matches."
+          : "SportScore API unavailable. Showing saved local matches.",
         date,
         source: "LOCAL_MONGODB",
+        provider: "SPORTSCORE",
         fallback: true,
+        attribution: {
+          name: "SportScore",
+          url: "https://sportscore.com",
+        },
         data: fallbackData,
       });
     }
@@ -348,12 +363,17 @@ const getIndiaCricketMatches = async (req, res) => {
       return res.status(200).json({
         success: true,
         message:
-          "Showing saved India matches because the cricket provider is temporarily unavailable.",
+          "Showing saved India matches because SportScore is temporarily unavailable.",
         date,
         team: "India",
         teamCode: "IND",
         source: "LOCAL_MONGODB",
+        provider: "SPORTSCORE",
         fallback: true,
+        attribution: {
+          name: "SportScore",
+          url: "https://sportscore.com",
+        },
         data: fallbackData,
       });
     }
@@ -369,14 +389,19 @@ const getIndiaCricketMatches = async (req, res) => {
         date,
         team: "India",
         teamCode: "IND",
-        source: "BIGBALLS_API",
+        source: "SPORTSCORE_API",
+        provider: "SPORTSCORE",
         fallback: false,
+        attribution: {
+          name: "SportScore",
+          url: "https://sportscore.com",
+        },
         data: matches,
       });
     } catch (providerError) {
       const errorMessage = providerError.message || "";
 
-      console.error("India Cricket Provider Error:", errorMessage);
+      console.error("India SportScore Provider Error:", errorMessage);
 
       const quotaExceeded = applyProviderCooldown(errorMessage);
 
@@ -385,13 +410,18 @@ const getIndiaCricketMatches = async (req, res) => {
       return res.status(200).json({
         success: true,
         message: quotaExceeded
-          ? "External cricket API quota exhausted. Showing saved India matches."
-          : "External cricket API unavailable. Showing saved India matches.",
+          ? "SportScore request limit reached. Showing saved India matches."
+          : "SportScore API unavailable. Showing saved India matches.",
         date,
         team: "India",
         teamCode: "IND",
         source: "LOCAL_MONGODB",
+        provider: "SPORTSCORE",
         fallback: true,
+        attribution: {
+          name: "SportScore",
+          url: "https://sportscore.com",
+        },
         data: fallbackData,
       });
     }
@@ -420,11 +450,16 @@ const getIndiaVenuesMatches = async (req, res) => {
       return res.status(200).json({
         success: true,
         message:
-          "Showing verified Indian venue matches from saved local data because the cricket provider is temporarily unavailable.",
+          "Showing verified Indian venue matches from saved local data because SportScore is temporarily unavailable.",
         date,
         country: "India",
         source: "LOCAL_MONGODB",
+        provider: "SPORTSCORE",
         fallback: true,
+        attribution: {
+          name: "SportScore",
+          url: "https://sportscore.com",
+        },
         data: localMatches,
       });
     }
@@ -463,36 +498,40 @@ const getIndiaVenuesMatches = async (req, res) => {
         date,
         country: "India",
         source: "MIXED",
+        provider: "SPORTSCORE",
         fallback: false,
+        attribution: {
+          name: "SportScore",
+          url: "https://sportscore.com",
+        },
         data,
       });
     } catch (providerError) {
       const errorMessage = providerError.message || "";
 
-      console.error(
-        "India Venues Provider Error:",
-        errorMessage
-      );
+      console.error("India Venues SportScore Error:", errorMessage);
 
       const quotaExceeded = applyProviderCooldown(errorMessage);
 
       return res.status(200).json({
         success: true,
         message: quotaExceeded
-          ? "External cricket API quota exhausted. Showing verified local Indian venue matches."
-          : "External cricket API unavailable. Showing verified local Indian venue matches.",
+          ? "SportScore request limit reached. Showing verified local Indian venue matches."
+          : "SportScore API unavailable. Showing verified local Indian venue matches.",
         date,
         country: "India",
         source: "LOCAL_MONGODB",
+        provider: "SPORTSCORE",
         fallback: true,
+        attribution: {
+          name: "SportScore",
+          url: "https://sportscore.com",
+        },
         data: localMatches,
       });
     }
   } catch (error) {
-    console.error(
-      "Get India Venues Matches Error:",
-      error.message
-    );
+    console.error("Get India Venues Matches Error:", error.message);
 
     return res.status(500).json({
       success: false,
@@ -521,6 +560,11 @@ const getCricketMatchState = async (req, res) => {
     return res.status(200).json({
       success: true,
       message: "Match state fetched successfully.",
+      provider: "SPORTSCORE",
+      attribution: {
+        name: "SportScore",
+        url: "https://sportscore.com",
+      },
       data: state,
     });
   } catch (error) {
@@ -528,7 +572,7 @@ const getCricketMatchState = async (req, res) => {
 
     return res.status(500).json({
       success: false,
-      message: "Unable to fetch match state.",
+      message: error.message || "Unable to fetch match state.",
     });
   }
 };
@@ -553,6 +597,11 @@ const getCricketMatchScorecard = async (req, res) => {
     return res.status(200).json({
       success: true,
       message: "Match scorecard fetched successfully.",
+      provider: "SPORTSCORE",
+      attribution: {
+        name: "SportScore",
+        url: "https://sportscore.com",
+      },
       data: scorecard,
     });
   } catch (error) {
@@ -560,7 +609,7 @@ const getCricketMatchScorecard = async (req, res) => {
 
     return res.status(500).json({
       success: false,
-      message: "Unable to fetch match scorecard.",
+      message: error.message || "Unable to fetch match scorecard.",
     });
   }
 };

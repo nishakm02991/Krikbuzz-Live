@@ -10,7 +10,8 @@ const replayAPI = axios.create({
   headers: {
     "Content-Type": "application/json",
   },
-  timeout: 20000,
+  // Allow sufficient time for the first historical index build.
+  timeout: 60000,
 });
 
 // Common error handler
@@ -25,6 +26,12 @@ const handleReplayError = (error, defaultMessage) => {
   }
 
   if (error.request) {
+    if (error.code === "ECONNABORTED") {
+      throw new Error(
+        "Historical Replay request timed out. Please try again."
+      );
+    }
+
     throw new Error(
       "Unable to connect to Krikbuzz Live server. Please check whether the backend is running."
     );
@@ -97,7 +104,10 @@ export const getReplayMatchDetails = async (matchId) => {
       );
     }
 
-    if (!response.data.data?.match || !Array.isArray(response.data.data?.innings)) {
+    if (
+      !response.data.data?.match ||
+      !Array.isArray(response.data.data?.innings)
+    ) {
       throw new Error(
         "Invalid match replay details received from server."
       );

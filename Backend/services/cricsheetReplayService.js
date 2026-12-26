@@ -4,7 +4,17 @@ const path = require("path");
 
 const DATA_DIR = path.join(__dirname, "../data/cricsheet/t20s_json");
 
+// Persistent cache is stored outside the JSON data directory.
+const CACHE_FILE = path.join(
+  __dirname,
+  "../data/cricsheet/t20s_match_index_cache.json"
+);
+
+const CACHE_VERSION = 1;
+const READ_CONCURRENCY = 32;
+
 let matchIndex = null;
+let matchIndexPromise = null;
 
 function toNumberOrNull(value) {
   if (value === null || value === undefined || value === "") {
@@ -39,62 +49,210 @@ function getEventName(event) {
   return event.name || null;
 }
 
-function getMatchIndex() {
-  if (matchIndex) return matchIndex;
+// Build metadata for one historical match.
+async function readMatchMetadata(file) {
+  try {
+    const matchId = path.basename(file, ".json");
+    const filePath = path.join(DATA_DIR, file);
 
-  if (!fs.existsSync(DATA_DIR)) {
-    throw new Error("Cricsheet data folder not found");
+    const content = await fs.promises.readFile(filePath, "utf8");
+    const match = JSON.parse(content);
+
+    const info = match.info || {};
+    const outcome = info.outcome || {};
+
+    return {
+      id: matchId,
+      teams: Array.isArray(info.teams) ? info.teams : [],
+      date: info.dates?.[0] || null,
+      matchType: info.match_type || null,
+      season: info.season || null,
+      event: getEventName(info.event),
+      venue: info.venue || info.city || null,
+      winner: outcome.winner || null,
+      result: outcome.by || null,
+      inningsCount: Array.isArray(match.innings)
+        ? match.innings.length
+        : 0,
+    };
+  } catch (error) {
+    // Skip invalid or unreadable JSON files.
+    return null;
   }
+}
 
-  const files = fs
-    .readdirSync(DATA_DIR)
-    .filter((file) => /^\d+\.json$/.test(file));
+// Read files with limited concurrency to avoid blocking the event loop.
+async function buildMatchIndex(files) {
+  const results = new Array(files.length);
+  let nextIndex = 0;
 
-  matchIndex = [];
+  async function worker() {
+    while (true) {
+      const currentIndex = nextIndex++;
 
-  for (const file of files) {
-    try {
-      const matchId = path.basename(file, ".json");
+      if (currentIndex >= files.length) {
+        return;
+      }
 
-      const match = JSON.parse(
-        fs.readFileSync(path.join(DATA_DIR, file), "utf8")
+      results[currentIndex] = await readMatchMetadata(
+        files[currentIndex]
       );
-
-      const info = match.info || {};
-      const outcome = info.outcome || {};
-
-      matchIndex.push({
-        id: matchId,
-        teams: Array.isArray(info.teams) ? info.teams : [],
-        date: info.dates?.[0] || null,
-        matchType: info.match_type || null,
-        season: info.season || null,
-        event: getEventName(info.event),
-        venue: info.venue || info.city || null,
-        winner: outcome.winner || null,
-        result: outcome.by || null,
-        inningsCount: Array.isArray(match.innings)
-          ? match.innings.length
-          : 0,
-      });
-    } catch (error) {
-      // Skip invalid or unreadable JSON files.
     }
   }
 
-  matchIndex.sort((a, b) =>
+  const workerCount = Math.min(READ_CONCURRENCY, files.length);
+
+  await Promise.all(
+    Array.from({ length: workerCount }, () => worker())
+  );
+
+  const index = results.filter(Boolean);
+
+  index.sort((a, b) =>
     String(b.date || "").localeCompare(String(a.date || ""))
   );
 
-  return matchIndex;
+  return index;
 }
 
-function searchReplayMatches({
+// Load persistent cache if it is valid.
+async function loadCachedIndex(directoryMtime, fileCount) {
+  try {
+    const content = await fs.promises.readFile(
+      CACHE_FILE,
+      "utf8"
+    );
+
+    const cache = JSON.parse(content);
+
+    if (
+      cache.version === CACHE_VERSION &&
+      cache.directoryMtime === directoryMtime &&
+      cache.fileCount === fileCount &&
+      Array.isArray(cache.matches)
+    ) {
+      console.log(
+        `Cricsheet index loaded from disk cache: ${cache.matches.length} matches`
+      );
+
+      return cache.matches;
+    }
+  } catch (error) {
+    // Cache missing or invalid; rebuild it.
+  }
+
+  return null;
+}
+
+// Save index for future backend restarts.
+async function saveCachedIndex(index, directoryMtime, fileCount) {
+  try {
+    const cacheDirectory = path.dirname(CACHE_FILE);
+
+    await fs.promises.mkdir(cacheDirectory, {
+      recursive: true,
+    });
+
+    const cache = {
+      version: CACHE_VERSION,
+      directoryMtime,
+      fileCount,
+      matches: index,
+    };
+
+    const temporaryFile = `${CACHE_FILE}.tmp`;
+
+    await fs.promises.writeFile(
+      temporaryFile,
+      JSON.stringify(cache),
+      "utf8"
+    );
+
+    await fs.promises.rename(
+      temporaryFile,
+      CACHE_FILE
+    );
+
+    console.log(
+      `Cricsheet index saved to disk cache: ${index.length} matches`
+    );
+  } catch (error) {
+    console.error(
+      "Unable to save Cricsheet index cache:",
+      error.message
+    );
+  }
+}
+
+// Build or load the index only once per backend process.
+async function getMatchIndex() {
+  if (matchIndex) {
+    return matchIndex;
+  }
+
+  if (matchIndexPromise) {
+    return matchIndexPromise;
+  }
+
+  matchIndexPromise = (async () => {
+    const directoryStats = await fs.promises.stat(DATA_DIR);
+
+    if (!directoryStats.isDirectory()) {
+      throw new Error("Cricsheet data folder not found");
+    }
+
+    const files = (await fs.promises.readdir(DATA_DIR))
+      .filter((file) => /^\d+\.json$/.test(file));
+
+    const directoryMtime = directoryStats.mtimeMs;
+
+    const cachedIndex = await loadCachedIndex(
+      directoryMtime,
+      files.length
+    );
+
+    if (cachedIndex) {
+      matchIndex = cachedIndex;
+      return matchIndex;
+    }
+
+    console.log(
+      `Building Cricsheet match index for ${files.length} files...`
+    );
+
+    const newIndex = await buildMatchIndex(files);
+
+    await saveCachedIndex(
+      newIndex,
+      directoryMtime,
+      files.length
+    );
+
+    matchIndex = newIndex;
+
+    console.log(
+      `Cricsheet match index ready: ${matchIndex.length} matches`
+    );
+
+    return matchIndex;
+  })();
+
+  try {
+    return await matchIndexPromise;
+  } catch (error) {
+    matchIndexPromise = null;
+    throw error;
+  }
+}
+
+// Search historical matches with pagination.
+async function searchReplayMatches({
   search = "",
   page = 1,
   limit = 20,
 } = {}) {
-  const allMatches = getMatchIndex();
+  const allMatches = await getMatchIndex();
+
   const keyword = String(search).trim().toLowerCase();
 
   const filtered = keyword
@@ -113,7 +271,11 @@ function searchReplayMatches({
       )
     : allMatches;
 
-  const safePage = Math.max(1, Math.floor(Number(page) || 1));
+  const safePage = Math.max(
+    1,
+    Math.floor(Number(page) || 1)
+  );
+
   const safeLimit = Math.min(
     50,
     Math.max(1, Math.floor(Number(limit) || 20))
@@ -220,7 +382,10 @@ function buildInningsReplay(innings) {
       const extras = delivery.extras || {};
       let suffix = "";
 
-      if (extras.wides !== undefined && extras.noballs !== undefined) {
+      if (
+        extras.wides !== undefined &&
+        extras.noballs !== undefined
+      ) {
         suffix = "wd+nb";
       } else if (extras.wides !== undefined) {
         suffix = "wd";
@@ -286,11 +451,12 @@ function getReplayByMatchId(matchId) {
   const match = readMatchFile(matchId);
   const info = match.info || {};
 
-  const innings = (Array.isArray(match.innings) ? match.innings : [])
-    .map((inning, index) => ({
-      inningsNumber: index + 1,
-      ...buildInningsReplay(inning),
-    }));
+  const innings = (
+    Array.isArray(match.innings) ? match.innings : []
+  ).map((inning, index) => ({
+    inningsNumber: index + 1,
+    ...buildInningsReplay(inning),
+  }));
 
   return {
     match: {
