@@ -1,5 +1,10 @@
-
-import { useCallback, useEffect, useRef, useState } from "react";
+import {
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 
 import {
   Activity,
@@ -542,20 +547,26 @@ function AdminDashboard() {
   // ALL MATCHES FOR MEDIA SELECT
   // =========================================
 
-  const allMediaMatches = [
-    ...cricketMatches.live,
-    ...cricketMatches.upcoming,
-    ...cricketMatches.scheduled,
-    ...cricketMatches.completed,
-  ];
+  const uniqueMediaMatches = useMemo(() => {
+    const allMediaMatches = [
+      ...cricketMatches.live,
+      ...cricketMatches.upcoming,
+      ...cricketMatches.scheduled,
+      ...cricketMatches.completed,
+    ];
 
-  const uniqueMediaMatches = removeDuplicateMatches(
-    allMediaMatches
-  ).filter((item) => getMatchId(item));
+    return removeDuplicateMatches(
+      allMediaMatches
+    ).filter((item) => getMatchId(item));
+  }, [cricketMatches]);
 
-  const selectedMediaMatch = uniqueMediaMatches.find(
-    (item) =>
-      getMatchId(item) === selectedMediaMatchId
+  const selectedMediaMatch = useMemo(
+    () =>
+      uniqueMediaMatches.find(
+        (item) =>
+          getMatchId(item) === selectedMediaMatchId
+      ),
+    [uniqueMediaMatches, selectedMediaMatchId]
   );
 
   // =========================================
@@ -573,7 +584,6 @@ function AdminDashboard() {
       try {
         const response = await getMatchMedia(matchId);
 
-        // Supports Axios response and service-returned data.
         const media =
           response?.data?.data ??
           response?.data ??
@@ -631,13 +641,21 @@ function AdminDashboard() {
 
   useEffect(() => {
     if (
-      !selectedMediaMatchId &&
-      uniqueMediaMatches.length > 0
+      selectedMediaMatchId ||
+      uniqueMediaMatches.length === 0
     ) {
-      setSelectedMediaMatchId(
-        getMatchId(uniqueMediaMatches[0])
-      );
+      return;
     }
+
+    const firstMatchId = getMatchId(
+      uniqueMediaMatches[0]
+    );
+
+    const timer = setTimeout(() => {
+      setSelectedMediaMatchId(firstMatchId);
+    }, 0);
+
+    return () => clearTimeout(timer);
   }, [
     selectedMediaMatchId,
     uniqueMediaMatches,
@@ -648,9 +666,13 @@ function AdminDashboard() {
   // =========================================
 
   useEffect(() => {
-    if (selectedMediaMatchId) {
+    if (!selectedMediaMatchId) return;
+
+    const timer = setTimeout(() => {
       loadSelectedMedia(selectedMediaMatchId);
-    }
+    }, 0);
+
+    return () => clearTimeout(timer);
   }, [
     selectedMediaMatchId,
     loadSelectedMedia,
@@ -965,10 +987,6 @@ function AdminDashboard() {
   return (
     <main className="admin-dashboard">
 
-      {/* =====================================
-          HEADER
-      ====================================== */}
-
       <header className="admin-header">
         <div className="admin-brand">
           <Activity size={30} />
@@ -995,10 +1013,6 @@ function AdminDashboard() {
 
       <section className="admin-content">
 
-        {/* =====================================
-            WELCOME
-        ====================================== */}
-
         <div className="admin-welcome">
           <div>
             <p className="admin-eyebrow">
@@ -1015,10 +1029,6 @@ function AdminDashboard() {
           <ShieldCheck size={48} />
         </div>
 
-        {/* =====================================
-            DASHBOARD OVERVIEW
-        ====================================== */}
-
         <div className="admin-section-heading">
           <LayoutDashboard size={22} />
           <h2>Dashboard Overview</h2>
@@ -1028,49 +1038,35 @@ function AdminDashboard() {
 
           <article className="admin-stat-card">
             <Radio size={25} />
-
             <h3>Real Live Matches</h3>
-
             <p>{cricketMatches.live.length}</p>
-
             <span>From cricket data API</span>
           </article>
 
           <article className="admin-stat-card">
             <Trophy size={25} />
-
             <h3>Upcoming Matches</h3>
-
             <p>{cricketMatches.upcoming.length}</p>
-
             <span>Upcoming status</span>
           </article>
 
           <article className="admin-stat-card">
             <CalendarDays size={25} />
-
             <h3>Scheduled Matches</h3>
-
             <p>{cricketMatches.scheduled.length}</p>
-
             <span>Scheduled status</span>
           </article>
 
           <article className="admin-stat-card">
             <Bell size={25} />
-
             <h3>Completed Matches</h3>
-
             <p>{cricketMatches.completed.length}</p>
-
             <span>Finished matches</span>
           </article>
 
         </div>
 
-        {/* =====================================
-            REAL CRICKET MATCH CENTER
-        ====================================== */}
+        {/* REAL CRICKET MATCH CENTER */}
 
         <section className="real-cricket-center">
 
@@ -1167,9 +1163,7 @@ function AdminDashboard() {
 
         </section>
 
-        {/* =====================================
-            OFFICIAL MATCH MEDIA MANAGEMENT
-        ====================================== */}
+        {/* OFFICIAL MATCH MEDIA MANAGEMENT */}
 
         <section className="official-media-section">
 
@@ -1199,8 +1193,6 @@ function AdminDashboard() {
             className="official-media-form"
             onSubmit={handleSaveMedia}
           >
-
-            {/* SELECT MATCH */}
 
             <div className="official-media-field">
               <label htmlFor="media-match-select">
@@ -1290,9 +1282,7 @@ function AdminDashboard() {
               </div>
             )}
 
-            {/* =================================
-                LIVE VIDEO
-            ================================== */}
+            {/* LIVE VIDEO */}
 
             <div className="official-media-subsection">
               <h3>
@@ -1334,9 +1324,7 @@ function AdminDashboard() {
               </div>
             </div>
 
-            {/* =================================
-                COMMENTARY
-            ================================== */}
+            {/* COMMENTARY */}
 
             <div className="official-media-subsection">
               <h3>
@@ -1380,9 +1368,7 @@ function AdminDashboard() {
               </div>
             </div>
 
-            {/* =================================
-                HIGHLIGHTS
-            ================================== */}
+            {/* HIGHLIGHTS */}
 
             <div className="official-media-subsection">
               <h3>
@@ -1508,9 +1494,7 @@ function AdminDashboard() {
               )}
             </div>
 
-            {/* =================================
-                MEDIA STATUS
-            ================================== */}
+            {/* MEDIA STATUS */}
 
             {mediaError && (
               <div
@@ -1530,9 +1514,7 @@ function AdminDashboard() {
               </div>
             )}
 
-            {/* =================================
-                SAVE MEDIA
-            ================================== */}
+            {/* SAVE MEDIA */}
 
             <button
               type="submit"
@@ -1560,9 +1542,7 @@ function AdminDashboard() {
           </form>
         </section>
 
-        {/* =====================================
-            EXISTING DEMO SIMULATOR
-        ====================================== */}
+        {/* EXISTING DEMO SIMULATOR */}
 
         <section className="simulator-card">
 

@@ -20,6 +20,8 @@ const CACHE_TTL = {
 };
 
 const STALE_CACHE_TIME = 24 * 60 * 60 * 1000;
+const MATCH_STATE_CONCURRENCY = 5;
+const DUPLICATE_MATCH_WINDOW = 10 * 60 * 1000;
 
 // ========================================
 // CACHE HANDLER
@@ -118,7 +120,6 @@ async function makeApiRequest(url, errorPrefix) {
   return result;
 }
 
-// Cricket API request
 async function cricketApiRequest(endpoint) {
   return makeApiRequest(
     `${BASE_URL}${endpoint}`,
@@ -126,7 +127,6 @@ async function cricketApiRequest(endpoint) {
   );
 }
 
-// Player API request
 async function playerApiRequest(endpoint) {
   return makeApiRequest(
     `${PLAYER_BASE_URL}${endpoint}`,
@@ -166,10 +166,10 @@ async function getMatchesByDate(date, limit = 200) {
 }
 
 // ========================================
-// TEAM HELPERS
+// TEAM NAME HELPERS
 // ========================================
 
-function normalizeTeamName(team) {
+function cleanTeamDisplayName(team) {
   const name =
     typeof team === "string"
       ? team
@@ -179,6 +179,27 @@ function normalizeTeamName(team) {
         "";
 
   return String(name)
+    .replace(/\s+uid-[a-z0-9-]+.*$/i, "")
+    .trim();
+}
+
+function cleanTeamValue(team) {
+  if (typeof team === "string") {
+    return cleanTeamDisplayName(team);
+  }
+
+  if (!team || typeof team !== "object") {
+    return team;
+  }
+
+  return {
+    ...team,
+    name: cleanTeamDisplayName(team),
+  };
+}
+
+function normalizeTeamName(team) {
+  return cleanTeamDisplayName(team)
     .toLowerCase()
     .replace(/[^a-z0-9]/g, "");
 }
@@ -211,31 +232,104 @@ function isIndiaMatch(match) {
 // ========================================
 
 function getMatchUniqueKey(match) {
-  const home = normalizeTeamName(match.home);
-  const away = normalizeTeamName(match.away);
+  const home = normalizeTeamName(match?.home);
+  const away = normalizeTeamName(match?.away);
 
-  const kickoff = match.kickoff_utc
-    ? new Date(match.kickoff_utc).getTime()
-    : null;
-
-  if (
-    !home ||
-    !away ||
-    !kickoff ||
-    Number.isNaN(kickoff)
-  ) {
-    return match.id || null;
+  if (!home || !away) {
+    return match?.id || null;
   }
 
   const teams = [home, away].sort();
 
-  return `${teams[0]}_${teams[1]}_${kickoff}`;
+  // Team pair is used as the base key.
+  // Actual duplicate verification also checks kickoff distance.
+  return `${teams[0]}_${teams[1]}`;
 }
+
+function getMatchKickoff(match) {
+  if (!match?.kickoff_utc) {
+    return null;
+  }
+
+  const kickoff = new Date(match.kickoff_utc).getTime();
+
+  return Number.isNaN(kickoff) ? null : kickoff;
+}
+
+function getMatchQuality(match) {
+  let score = 0;
+
+  const status = normalizeMatchStatus(match?.status);
+
+  const statusPriority = {
+    live: 4000,
+    completed: 3000,
+    upcoming: 2000,
+    unknown: 1000,
+  };
+
+  score += statusPriority[status] || 0;
+
+  if (match?.score) {
+    score += 100;
+  }
+
+  if (match?.linescore) {
+    score += 100;
+  }
+
+  const league = String(match?.league || "")
+    .trim()
+    .toLowerCase();
+
+  const genericLeagues = [
+    "",
+    "t20i cricket",
+    "test cricket",
+    "odi cricket",
+  ];
+
+  if (!genericLeagues.includes(league)) {
+    score += 50;
+  }
+
+  if (match?.home?.name && match?.away?.name) {
+    score += 10;
+  }
+
+  return score;
+}
+
+function isSameMatch(first, second) {
+  const firstKey = getMatchUniqueKey(first);
+  const secondKey = getMatchUniqueKey(second);
+
+  if (!firstKey || firstKey !== secondKey) {
+    return false;
+  }
+
+  const firstKickoff = getMatchKickoff(first);
+  const secondKickoff = getMatchKickoff(second);
+
+  if (firstKickoff === null || secondKickoff === null) {
+    return false;
+  }
+
+  return (
+    Math.abs(firstKickoff - secondKickoff) <=
+    DUPLICATE_MATCH_WINDOW
+  );
+}
+
+// ========================================
+// NORMALIZE MATCH STATUS
+// ========================================
 
 function normalizeMatchStatus(status) {
   const value = String(status || "")
     .trim()
-    .toLowerCase();
+    .toLowerCase()
+    .replace(/-/g, "_");
 
   const liveStatuses = [
     "live",
@@ -244,14 +338,22 @@ function normalizeMatchStatus(status) {
     "ongoing",
     "1st innings",
     "2nd innings",
+    "innings_break",
+    "innings break",
   ];
 
   const completedStatuses = [
     "completed",
+    "complete",
     "finished",
+    "finish",
     "result",
     "ended",
     "abandoned",
+    "no_result",
+    "no result",
+    "cancelled",
+    "canceled",
   ];
 
   const upcomingStatuses = [
@@ -264,48 +366,72 @@ function normalizeMatchStatus(status) {
     "postponed",
   ];
 
-  if (liveStatuses.includes(value)) return "live";
-  if (completedStatuses.includes(value)) return "completed";
-  if (upcomingStatuses.includes(value)) return "upcoming";
+  if (liveStatuses.includes(value)) {
+    return "live";
+  }
+
+  if (completedStatuses.includes(value)) {
+    return "completed";
+  }
+
+  if (upcomingStatuses.includes(value)) {
+    return "upcoming";
+  }
 
   return "unknown";
 }
 
+// ========================================
+// REMOVE DUPLICATE MATCHES
+// ========================================
+
 function removeDuplicateMatches(matches) {
-  const uniqueMatches = new Map();
+  const uniqueMatches = [];
 
-  const priority = {
-    live: 3,
-    completed: 2,
-    upcoming: 1,
-    unknown: 0,
-  };
-
-  for (const match of matches) {
-    const key = getMatchUniqueKey(match);
-
-    if (!key) continue;
-
-    const existingMatch = uniqueMatches.get(key);
-
-    if (!existingMatch) {
-      uniqueMatches.set(key, match);
+  for (const originalMatch of matches || []) {
+    if (!originalMatch?.id) {
       continue;
     }
 
-    const existingStatus = normalizeMatchStatus(
-      existingMatch.status
+    // Clean provider UID from team display names.
+    const match = {
+      ...originalMatch,
+      home: cleanTeamValue(originalMatch.home),
+      away: cleanTeamValue(originalMatch.away),
+    };
+
+    const kickoff = getMatchKickoff(match);
+    const key = getMatchUniqueKey(match);
+
+    // Keep records with missing identifiers/timing separately.
+    if (!key || kickoff === null) {
+      uniqueMatches.push(match);
+      continue;
+    }
+
+    const duplicateIndex = uniqueMatches.findIndex(
+      (existingMatch) => isSameMatch(existingMatch, match)
     );
 
-    const newStatus = normalizeMatchStatus(match.status);
+    if (duplicateIndex === -1) {
+      uniqueMatches.push(match);
+      continue;
+    }
 
-    if (priority[newStatus] > priority[existingStatus]) {
-      uniqueMatches.set(key, match);
+    const existingMatch = uniqueMatches[duplicateIndex];
+
+    // Prefer the record with the better status and richer data.
+    if (getMatchQuality(match) > getMatchQuality(existingMatch)) {
+      uniqueMatches[duplicateIndex] = match;
     }
   }
 
-  return Array.from(uniqueMatches.values());
+  return uniqueMatches;
 }
+
+// ========================================
+// GROUP MATCHES BY STATUS
+// ========================================
 
 function groupMatchesByStatus(matches) {
   const live = [];
@@ -316,11 +442,20 @@ function groupMatchesByStatus(matches) {
     const status = normalizeMatchStatus(match.status);
 
     if (status === "live") {
-      live.push(match);
+      live.push({
+        ...match,
+        status: "live",
+      });
     } else if (status === "upcoming") {
-      upcoming.push(match);
+      upcoming.push({
+        ...match,
+        status: "upcoming",
+      });
     } else if (status === "completed") {
-      completed.push(match);
+      completed.push({
+        ...match,
+        status: "completed",
+      });
     }
   }
 
@@ -329,36 +464,6 @@ function groupMatchesByStatus(matches) {
     live,
     upcoming,
     completed,
-  };
-}
-
-// ========================================
-// CURRENT MATCHES
-// ========================================
-
-async function getCurrentMatches(date) {
-  const allMatches = await getMatchesByDate(date);
-
-  const uniqueMatches = removeDuplicateMatches(allMatches);
-
-  return groupMatchesByStatus(uniqueMatches);
-}
-
-// ========================================
-// INDIA MATCHES
-// ========================================
-
-async function getIndiaMatches(date) {
-  const allMatches = await getMatchesByDate(date);
-
-  const uniqueMatches = removeDuplicateMatches(allMatches);
-
-  const indiaMatches = uniqueMatches.filter(isIndiaMatch);
-
-  return {
-    ...groupMatchesByStatus(indiaMatches),
-    team: "India",
-    teamCode: "IND",
   };
 }
 
@@ -390,6 +495,143 @@ async function getMatchState(matchId) {
       };
     }
   );
+}
+
+// ========================================
+// REFRESH MATCH STATUS FROM PROVIDER
+// ========================================
+
+async function refreshMatchStatuses(matches) {
+  const now = Date.now();
+  const updatedMatches = new Array(matches.length);
+
+  let nextIndex = 0;
+
+  async function processNextMatch() {
+    while (nextIndex < matches.length) {
+      const index = nextIndex;
+      nextIndex += 1;
+
+      const match = matches[index];
+      const kickoff = getMatchKickoff(match);
+
+      const currentStatus = normalizeMatchStatus(
+        match.status
+      );
+
+      if (
+        !match.id ||
+        kickoff === null ||
+        kickoff > now
+      ) {
+        updatedMatches[index] = match;
+        continue;
+      }
+
+      if (
+        currentStatus === "completed" ||
+        currentStatus === "live"
+      ) {
+        updatedMatches[index] = {
+          ...match,
+          status: currentStatus,
+        };
+
+        continue;
+      }
+
+      try {
+        const matchState = await getMatchState(match.id);
+
+        // Provider must explicitly confirm live.
+        if (matchState.live === true) {
+          updatedMatches[index] = {
+            ...match,
+            status: "live",
+          };
+
+          continue;
+        }
+
+        const refreshedStatus = normalizeMatchStatus(
+          matchState.status
+        );
+
+        if (
+          refreshedStatus === "completed" ||
+          refreshedStatus === "upcoming"
+        ) {
+          updatedMatches[index] = {
+            ...match,
+            status: refreshedStatus,
+          };
+
+          continue;
+        }
+
+        updatedMatches[index] = match;
+      } catch (error) {
+        console.warn(
+          `Unable to refresh status for match ${match.id}:`,
+          error.message
+        );
+
+        updatedMatches[index] = match;
+      }
+    }
+  }
+
+  const workerCount = Math.min(
+    MATCH_STATE_CONCURRENCY,
+    matches.length
+  );
+
+  await Promise.all(
+    Array.from(
+      { length: workerCount },
+      () => processNextMatch()
+    )
+  );
+
+  return updatedMatches;
+}
+
+// ========================================
+// CURRENT MATCHES
+// ========================================
+
+async function getCurrentMatches(date) {
+  const allMatches = await getMatchesByDate(date);
+
+  const uniqueMatches = removeDuplicateMatches(allMatches);
+
+  const refreshedMatches = await refreshMatchStatuses(
+    uniqueMatches
+  );
+
+  return groupMatchesByStatus(refreshedMatches);
+}
+
+// ========================================
+// INDIA MATCHES
+// ========================================
+
+async function getIndiaMatches(date) {
+  const allMatches = await getMatchesByDate(date);
+
+  const uniqueMatches = removeDuplicateMatches(allMatches);
+
+  const indiaMatches = uniqueMatches.filter(isIndiaMatch);
+
+  const refreshedMatches = await refreshMatchStatuses(
+    indiaMatches
+  );
+
+  return {
+    ...groupMatchesByStatus(refreshedMatches),
+    team: "India",
+    teamCode: "IND",
+  };
 }
 
 // ========================================
@@ -454,7 +696,10 @@ function isPlayerNameMatch(playerName, searchName) {
   );
 }
 
-// Extract player array from possible response structures
+// ========================================
+// EXTRACT PLAYER ARRAY
+// ========================================
+
 function extractPlayerArray(result) {
   if (Array.isArray(result)) {
     return result;
@@ -514,10 +759,6 @@ async function searchCricketPlayers(name, limit = 20) {
           searchName
         )
       );
-
-      // ========================================
-      // PLAYER SEARCH DIAGNOSTICS
-      // ========================================
 
       console.log("PLAYER SEARCH:", searchName);
       console.log("API RESULTS:", apiPlayers.length);

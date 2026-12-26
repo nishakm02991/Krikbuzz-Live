@@ -13,7 +13,6 @@ import {
   CalendarDays,
   ClipboardList,
   Clock3,
-  ExternalLink,
   MapPin,
   Maximize,
   MessageSquare,
@@ -475,14 +474,20 @@ function LiveWatch() {
     }
   }, []);
 
+  // Initial match loading and automatic refresh
   useEffect(() => {
-    loadMatches();
+    const initialTimer = setTimeout(() => {
+      loadMatches();
+    }, 0);
 
     const interval = setInterval(() => {
       loadMatches(true);
     }, REFRESH_INTERVAL);
 
-    return () => clearInterval(interval);
+    return () => {
+      clearTimeout(initialTimer);
+      clearInterval(interval);
+    };
   }, [loadMatches]);
 
   const selectedMatch = useMemo(
@@ -587,10 +592,14 @@ function LiveWatch() {
     setDetailsLoading(false);
   }, [selectedMatchId, status]);
 
+  // Load details whenever selected match or its status changes
   useEffect(() => {
-    loadSelectedMatchDetails();
+    const timer = setTimeout(() => {
+      loadSelectedMatchDetails();
+    }, 0);
 
     return () => {
+      clearTimeout(timer);
       detailsRequestRef.current += 1;
     };
   }, [loadSelectedMatchDetails]);
@@ -643,7 +652,6 @@ function LiveWatch() {
   );
 
   const liveStream = matchMedia?.liveStream || {};
-  const commentary = matchMedia?.commentary || {};
 
   const liveVideoEmbed =
     liveStream?.isOfficial === true
@@ -1120,7 +1128,6 @@ function LiveWatch() {
                 </div>
               ) : selectedMatch ? (
                 <>
-                  {/* Always show available match scores */}
                   <div className="watch-innings-list">
                     <div className="watch-innings-item">
                       <div>
@@ -1145,7 +1152,6 @@ function LiveWatch() {
                     </div>
                   </div>
 
-                  {/* Detailed innings if provider returns them */}
                   {innings.length > 0 ? (
                     <div className="watch-innings-list">
                       <h3 className="watch-subsection-title">

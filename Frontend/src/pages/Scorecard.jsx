@@ -37,6 +37,21 @@ const DEMO_MATCH_ID = "6b2a3deaaa77c9bb11101212";
 // HELPERS
 // =========================================
 
+const isInvalidMatchId = (id) => {
+  const value = String(id ?? "").trim().toLowerCase();
+
+  return (
+    !value ||
+    [
+      "...",
+      "match_id",
+      "undefined",
+      "null",
+      "nan",
+    ].includes(value)
+  );
+};
+
 const getTeamName = (team) => {
   if (typeof team === "string") return team;
 
@@ -293,8 +308,11 @@ function Scorecard() {
   const isRealMatch =
     location.pathname.startsWith("/scorecard/real/");
 
-  const selectedMatchId =
-    matchId || DEMO_MATCH_ID;
+  // Real matches must have their actual route ID.
+  // Demo ID is only used for the normal demo route.
+  const selectedMatchId = isRealMatch
+    ? matchId
+    : matchId || DEMO_MATCH_ID;
 
   const [match, setMatch] = useState(null);
   const [scorecard, setScorecard] = useState(null);
@@ -317,14 +335,14 @@ function Scorecard() {
 
   const loadScorecard = useCallback(
     async (manual = false) => {
-      if (
-        !selectedMatchId ||
-        selectedMatchId === "MATCH_ID"
-      ) {
+      // Reject invalid IDs before making API requests.
+      if (isInvalidMatchId(selectedMatchId)) {
         setError(
-          "Invalid match ID. Please select a match again."
+          "Invalid match ID. Please go back and select a valid match."
         );
+
         setLoading(false);
+        setRefreshing(false);
         return;
       }
 
@@ -336,10 +354,6 @@ function Scorecard() {
         setError("");
 
         if (isRealMatch) {
-          // Fetch fixtures and scorecard independently.
-          // Scorecard request will continue even if the
-          // selected match is missing from current fixtures.
-
           const [matchesResult, scorecardResult] =
             await Promise.allSettled([
               getCricketMatches(),
@@ -348,7 +362,6 @@ function Scorecard() {
 
           let realMatch = null;
 
-          // Find match details from fixtures if available.
           if (matchesResult.status === "fulfilled") {
             const matchData =
               matchesResult.value?.data || {};
@@ -367,7 +380,6 @@ function Scorecard() {
               ) || null;
           }
 
-          // Scorecard API failure is handled separately.
           if (scorecardResult.status === "rejected") {
             throw scorecardResult.reason;
           }
@@ -375,7 +387,6 @@ function Scorecard() {
           const response =
             scorecardResult.value || {};
 
-          // Supports backend-wrapped and direct responses.
           const responseBody =
             response.data || response;
 
@@ -397,8 +408,6 @@ function Scorecard() {
           const normalizedInnings =
             providerInnings.map(normalizeInnings);
 
-          // Match information can come from either
-          // the fixtures response or scorecard response.
           const matchInfo =
             providerData.match ||
             providerData.match_info ||
@@ -517,7 +526,6 @@ function Scorecard() {
         } else {
           // =====================================
           // DEMO SCORECARD
-          // Existing demo flow remains unchanged.
           // =====================================
 
           const { data } = await api.get(
@@ -556,15 +564,28 @@ function Scorecard() {
   // =========================================
 
   useEffect(() => {
+    // Invalid ID: show error without making API requests.
+    if (isInvalidMatchId(selectedMatchId)) {
+      const timer = setTimeout(() => {
+        setError(
+          "Invalid match ID. Please go back and select a valid match."
+        );
+
+        setLoading(false);
+        setRefreshing(false);
+      }, 0);
+
+      return () => clearTimeout(timer);
+    }
+
     let isActive = true;
 
-    const initializeScorecard = () => {
+    // Defer initial loading outside the effect's synchronous execution.
+    const initialTimer = setTimeout(() => {
       if (isActive) {
         loadScorecard();
       }
-    };
-
-    initializeScorecard();
+    }, 0);
 
     const interval = setInterval(() => {
       if (isActive) {
@@ -574,9 +595,10 @@ function Scorecard() {
 
     return () => {
       isActive = false;
+      clearTimeout(initialTimer);
       clearInterval(interval);
     };
-  }, [loadScorecard, isRealMatch]);
+  }, [loadScorecard, isRealMatch, selectedMatchId]);
 
   // =========================================
   // MATCH DATA
