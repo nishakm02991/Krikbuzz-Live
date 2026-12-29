@@ -40,6 +40,9 @@ import Register from "./pages/Register";
 // Admin
 import AdminDashboard from "./pages/AdminDashboard";
 
+// Legal Pages
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+
 function App() {
   return (
     <BrowserRouter>
@@ -100,6 +103,12 @@ function App() {
           {/* Authentication */}
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
+
+          {/* Public Privacy Policy */}
+          <Route
+            path="/privacy-policy"
+            element={<PrivacyPolicy />}
+          />
 
           {/* Admin Protected Route */}
           <Route element={<ProtectedRoute allowedRoles={["ADMIN"]} />}>
