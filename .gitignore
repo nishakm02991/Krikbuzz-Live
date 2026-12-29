@@ -32,3 +32,4 @@ Thumbs.db
 
 # Cricsheet cache
 Backend/data/cricsheet/t20s_match_index_cache.json
+Backend/services/youtubeLiveService-backup.js

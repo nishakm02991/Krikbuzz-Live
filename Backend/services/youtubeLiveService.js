@@ -2,6 +2,11 @@
 const CACHE_TTL = 5 * 60 * 1000;
 const API_BASE = "https://www.googleapis.com/youtube/v3";
 
+// YouTube Search quota protection
+const YOUTUBE_SEARCH_COOLDOWN_MS = 24 * 60 * 60 * 1000;
+
+let youtubeSearchBlockedUntil = 0;
+
 const cache = new Map();
 
 // Get configured official YouTube channels
@@ -58,6 +63,28 @@ const TEAM_ALIASES = {
   "lucknow super giants": ["lsg"],
 };
 
+// Detect YouTube quota errors
+function isYouTubeQuotaError(errorData, message = "") {
+  const reasons = errorData?.error?.errors || [];
+
+  const quotaReason = reasons.some((item) =>
+    ["quotaExceeded", "dailyLimitExceeded"].includes(item?.reason)
+  );
+
+  const quotaMessage =
+    /quota.*exceed|exceed.*quota|daily limit/i.test(message);
+
+  return quotaReason || quotaMessage;
+}
+
+// Check whether Search API is temporarily blocked
+function isYouTubeSearchBlockedError(error) {
+  return (
+    error?.code === "YOUTUBE_SEARCH_QUOTA_BLOCKED" ||
+    error?.code === "YOUTUBE_SEARCH_QUOTA_EXCEEDED"
+  );
+}
+
 // Verify that a team name appears in the video metadata
 function teamNameMatches(teamName, content) {
   const normalizedTeam = normalizeText(teamName);
@@ -94,12 +121,26 @@ function isVideoForSelectedMatch(video, homeTeam, awayTeam) {
   );
 }
 
-// Make YouTube API request
+// Make YouTube API request with Search quota protection
 async function youtubeRequest(endpoint, params) {
   const apiKey = process.env.YOUTUBE_API_KEY;
 
   if (!apiKey) {
     throw new Error("YouTube API key is not configured.");
+  }
+
+  // Block Search requests while quota cooldown is active
+  if (
+    endpoint === "search" &&
+    Date.now() < youtubeSearchBlockedUntil
+  ) {
+    const error = new Error(
+      "YouTube Search quota protection is active. Search requests are temporarily paused."
+    );
+
+    error.code = "YOUTUBE_SEARCH_QUOTA_BLOCKED";
+
+    throw error;
   }
 
   const url = new URL(`${API_BASE}/${endpoint}`);
@@ -114,9 +155,32 @@ async function youtubeRequest(endpoint, params) {
   if (!response.ok) {
     const errorData = await response.json().catch(() => ({}));
 
-    throw new Error(
-      errorData?.error?.message || "YouTube API request failed."
-    );
+    const errorMessage =
+      errorData?.error?.message ||
+      "YouTube API request failed.";
+
+    // Activate cooldown only for exhausted Search quota
+    if (
+      endpoint === "search" &&
+      isYouTubeQuotaError(errorData, errorMessage)
+    ) {
+      youtubeSearchBlockedUntil =
+        Date.now() + YOUTUBE_SEARCH_COOLDOWN_MS;
+
+      console.error(
+        "YouTube Search daily quota exhausted. Search API paused for 24 hours."
+      );
+
+      const error = new Error(
+        "YouTube daily Search quota exhausted. Official video search is temporarily paused."
+      );
+
+      error.code = "YOUTUBE_SEARCH_QUOTA_EXCEEDED";
+
+      throw error;
+    }
+
+    throw new Error(errorMessage);
   }
 
   return response.json();
@@ -284,20 +348,31 @@ async function searchOfficialLiveVideo({ homeTeam, awayTeam }) {
 
     return result;
   } catch (error) {
-    console.error("YouTube Live Search Error:", error.message);
+    if (!isYouTubeSearchBlockedError(error)) {
+      console.error("YouTube Live Search Error:", error.message);
+    }
 
-    return {
+    const result = {
       available: false,
       message: error.message || "YouTube live search failed.",
     };
+
+    // Cache quota-related failure to avoid repeated processing
+    if (isYouTubeSearchBlockedError(error)) {
+      setCached(cacheKey, result);
+    }
+
+    return result;
   }
 }
 
-// Search general cricket videos from configured official channels
+// Search general cricket videos sequentially
 async function searchGeneralOfficialVideos(officialChannelIds) {
-  const searchResults = await Promise.allSettled(
-    officialChannelIds.map((channelId) =>
-      youtubeRequest("search", {
+  const allItems = [];
+
+  for (const channelId of officialChannelIds) {
+    try {
+      const result = await youtubeRequest("search", {
         part: "snippet",
         type: "video",
         channelId,
@@ -306,20 +381,21 @@ async function searchGeneralOfficialVideos(officialChannelIds) {
         order: "date",
         maxResults: "5",
         q: "cricket",
-      })
-    )
-  );
+      });
 
-  const allItems = [];
+      allItems.push(...(result.items || []));
+    } catch (error) {
+      if (!isYouTubeSearchBlockedError(error)) {
+        console.error(
+          "Official channel search failed:",
+          error.message || "Unknown error"
+        );
+      }
 
-  for (const result of searchResults) {
-    if (result.status === "fulfilled") {
-      allItems.push(...(result.value.items || []));
-    } else {
-      console.error(
-        "Official channel search failed:",
-        result.reason?.message || "Unknown error"
-      );
+      // Stop searching more channels after quota exhaustion
+      if (isYouTubeSearchBlockedError(error)) {
+        break;
+      }
     }
   }
 
@@ -465,9 +541,11 @@ async function searchOfficialCricketVideos({
 
     return result;
   } catch (error) {
-    console.error("YouTube Cricket Videos Error:", error.message);
+    if (!isYouTubeSearchBlockedError(error)) {
+      console.error("YouTube Cricket Videos Error:", error.message);
+    }
 
-    return {
+    const result = {
       available: false,
       videos: [],
       matchSpecific: false,
@@ -475,6 +553,13 @@ async function searchOfficialCricketVideos({
       message:
         error.message || "YouTube cricket video search failed.",
     };
+
+    // Cache quota-related failure
+    if (isYouTubeSearchBlockedError(error)) {
+      setCached(cacheKey, result);
+    }
+
+    return result;
   }
 }
 
