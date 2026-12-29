@@ -1,6 +1,11 @@
 
 const Match = require("../models/Match");
 
+// Official YouTube cricket videos service
+const {
+  searchOfficialCricketVideos,
+} = require("../services/youtubeLiveService");
+
 // SportScore is now the primary provider for match data.
 const {
   getCurrentMatches,
@@ -91,12 +96,10 @@ const isVerifiedIndianVenue = (match) => {
 
   const isIndia = normalizeCountry(country) === "india";
 
-  // Local MongoDB matches require explicit verification.
   if (match?.source === "LOCAL_MONGODB") {
     return venueVerified && isIndia && Boolean(venueName);
   }
 
-  // SportScore matches require explicit venue and country information.
   return isIndia && Boolean(venueName);
 };
 
@@ -615,6 +618,59 @@ const getCricketMatchScorecard = async (req, res) => {
 };
 
 // =========================================
+// GET OFFICIAL YOUTUBE CRICKET VIDEOS
+// =========================================
+
+const getOfficialCricketVideos = async (req, res) => {
+  try {
+    const homeTeam =
+      typeof req.query.homeTeam === "string"
+        ? req.query.homeTeam.trim()
+        : "";
+
+    const awayTeam =
+      typeof req.query.awayTeam === "string"
+        ? req.query.awayTeam.trim()
+        : "";
+
+    const videos = await searchOfficialCricketVideos({
+      homeTeam,
+      awayTeam,
+      maxResults: 12,
+    });
+
+    return res.status(200).json({
+      success: true,
+      message: videos.message,
+      data: {
+        available: videos.available,
+        videos: videos.videos || [],
+        matchSpecific: videos.matchSpecific === true,
+        sourceName:
+          videos.sourceName ||
+          "Verified Official YouTube Channels",
+      },
+    });
+  } catch (error) {
+    console.error(
+      "Get Official Cricket Videos Error:",
+      error.message
+    );
+
+    return res.status(500).json({
+      success: false,
+      message:
+        error.message ||
+        "Unable to fetch official cricket videos.",
+      data: {
+        available: false,
+        videos: [],
+      },
+    });
+  }
+};
+
+// =========================================
 // EXPORT CONTROLLERS
 // =========================================
 
@@ -624,4 +680,5 @@ module.exports = {
   getIndiaVenuesMatches,
   getCricketMatchState,
   getCricketMatchScorecard,
+  getOfficialCricketVideos,
 };

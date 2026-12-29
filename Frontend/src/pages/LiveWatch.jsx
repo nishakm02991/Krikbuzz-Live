@@ -32,6 +32,7 @@ import {
 import {
   getMatchMedia,
   getAutoYouTubeLive,
+  getOfficialCricketVideos,
 } from "../services/matchMediaService";
 
 import "./LiveWatch.css";
@@ -211,7 +212,7 @@ function getYouTubeVideoId(url) {
   }
 }
 
-/* Official YouTube player with muted autoplay */
+/* Official YouTube player */
 function getYouTubeEmbedUrl(url, autoplay = false) {
   const videoId = getYouTubeVideoId(url);
 
@@ -426,6 +427,10 @@ function getHighlightList(matchMedia) {
   return possible.find(Array.isArray) || [];
 }
 
+/* -----------------------------------------
+   MAIN LIVE WATCH COMPONENT
+----------------------------------------- */
+
 function LiveWatch() {
   const playerContainerRef = useRef(null);
   const detailsRequestRef = useRef(0);
@@ -440,11 +445,18 @@ function LiveWatch() {
   const [autoLiveVideo, setAutoLiveVideo] = useState(null);
   const [autoVideoLoading, setAutoVideoLoading] = useState(false);
 
+  const [officialVideos, setOfficialVideos] = useState([]);
+  const [officialVideosLoading, setOfficialVideosLoading] = useState(false);
+
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
   const [error, setError] = useState("");
   const [detailsLoading, setDetailsLoading] = useState(false);
   const [mediaError, setMediaError] = useState("");
+
+  /* -----------------------------------------
+     LOAD MATCHES
+  ----------------------------------------- */
 
   const loadMatches = useCallback(async (manual = false) => {
     try {
@@ -551,6 +563,10 @@ function LiveWatch() {
     [matches]
   );
 
+  /* -----------------------------------------
+     LOAD SELECTED MATCH DETAILS + VIDEOS
+  ----------------------------------------- */
+
   const loadSelectedMatchDetails = useCallback(async () => {
     const requestId = ++detailsRequestRef.current;
 
@@ -559,14 +575,21 @@ function LiveWatch() {
       setScorecard(null);
       setMatchMedia(null);
       setAutoLiveVideo(null);
+      setOfficialVideos([]);
+      setOfficialVideosLoading(false);
       setAutoVideoLoading(false);
       setDetailsLoading(false);
       return;
     }
 
+    const shouldLoadOfficialVideos =
+      status === "LIVE" || status === "COMPLETED";
+
     setDetailsLoading(true);
     setMediaError("");
     setAutoLiveVideo(null);
+    setOfficialVideos([]);
+    setOfficialVideosLoading(shouldLoadOfficialVideos);
 
     const homeTeam = getTeamName(
       selectedMatch?.home ||
@@ -592,28 +615,37 @@ function LiveWatch() {
         ? Promise.resolve(null)
         : getCricketMatchScorecard(selectedMatchId);
 
-    const autoVideoPromise =
+    const shouldSearchLive =
       status === "LIVE" &&
       homeTeam !== "Team unavailable" &&
-      awayTeam !== "Team unavailable"
-        ? getAutoYouTubeLive(
-            selectedMatchId,
-            homeTeam,
-            awayTeam
-          )
-        : Promise.resolve(null);
+      awayTeam !== "Team unavailable";
 
-    setAutoVideoLoading(
-      status === "LIVE" &&
-      homeTeam !== "Team unavailable" &&
-      awayTeam !== "Team unavailable"
-    );
+    const autoVideoPromise = shouldSearchLive
+      ? getAutoYouTubeLive(
+          selectedMatchId,
+          homeTeam,
+          awayTeam
+        )
+      : Promise.resolve(null);
+
+    // Only LIVE and COMPLETED matches search for official videos.
+    // Upcoming matches do not trigger YouTube video search.
+    const officialVideosPromise = shouldLoadOfficialVideos
+      ? getOfficialCricketVideos(
+          homeTeam !== "Team unavailable" ? homeTeam : "",
+          awayTeam !== "Team unavailable" ? awayTeam : "",
+          12
+        )
+      : Promise.resolve(null);
+
+    setAutoVideoLoading(shouldSearchLive);
 
     const results = await Promise.allSettled([
       mediaPromise,
       statePromise,
       scorecardPromise,
       autoVideoPromise,
+      officialVideosPromise,
     ]);
 
     if (requestId !== detailsRequestRef.current) return;
@@ -639,7 +671,9 @@ function LiveWatch() {
     );
 
     if (results[3].status === "fulfilled") {
-      const automaticVideo = results[3].value?.data;
+      const automaticResponse = results[3].value;
+      const automaticVideo =
+        automaticResponse?.data ?? automaticResponse;
 
       setAutoLiveVideo(
         automaticVideo?.available === true &&
@@ -657,6 +691,46 @@ function LiveWatch() {
       setAutoLiveVideo(null);
     }
 
+    /*
+      IMPORTANT:
+      Only match-specific videos are stored for the Highlights section.
+      General official cricket videos are deliberately excluded.
+    */
+    if (
+      shouldLoadOfficialVideos &&
+      results[4].status === "fulfilled"
+    ) {
+      const videoResponse = results[4].value;
+      const videoData =
+        videoResponse?.data ?? videoResponse;
+
+      const videos = Array.isArray(videoData?.videos)
+        ? videoData.videos.filter(
+            (video) =>
+              video?.isOfficial === true &&
+              video?.isMatchSpecific === true &&
+              Boolean(
+                getYouTubeVideoId(getHighlightUrl(video))
+              )
+          )
+        : [];
+
+      setOfficialVideos(videos);
+    } else {
+      if (
+        shouldLoadOfficialVideos &&
+        results[4].status === "rejected"
+      ) {
+        console.error(
+          "Official Cricket Videos Error:",
+          results[4].reason
+        );
+      }
+
+      setOfficialVideos([]);
+    }
+
+    setOfficialVideosLoading(false);
     setAutoVideoLoading(false);
     setDetailsLoading(false);
   }, [selectedMatchId, status, selectedMatch]);
@@ -671,6 +745,10 @@ function LiveWatch() {
       detailsRequestRef.current += 1;
     };
   }, [loadSelectedMatchDetails]);
+
+  /* -----------------------------------------
+     MATCH INFORMATION
+  ----------------------------------------- */
 
   const homeName = getTeamName(
     selectedMatch?.home ||
@@ -704,6 +782,10 @@ function LiveWatch() {
     selectedMatch?.starting_at ||
     selectedMatch?.start_time;
 
+  /* -----------------------------------------
+     SCORECARD + COMMENTARY
+  ----------------------------------------- */
+
   const innings = useMemo(
     () => getInningsData(scorecard),
     [scorecard]
@@ -719,10 +801,12 @@ function LiveWatch() {
     [matchState]
   );
 
+  /* -----------------------------------------
+     OFFICIAL LIVE VIDEO PLAYER
+  ----------------------------------------- */
+
   const liveStream = matchMedia?.liveStream || {};
 
-  // Admin-configured official video takes priority.
-  // Automatic YouTube video is used when no manual URL exists.
   const officialVideoUrl =
     liveStream?.isOfficial === true && liveStream?.videoUrl
       ? liveStream.videoUrl
@@ -738,17 +822,57 @@ function LiveWatch() {
       ? liveStream.sourceName || "Admin configured official source"
       : autoLiveVideo?.channelTitle || "Verified official channel";
 
-  const highlights = useMemo(
-    () =>
-      getHighlightList(matchMedia).filter(
-        (highlight) =>
-          highlight?.isOfficial === true &&
-          Boolean(
-            getYouTubeEmbedUrl(getHighlightUrl(highlight))
-          )
-      ),
-    [matchMedia]
-  );
+  /* -----------------------------------------
+     MATCH-SPECIFIC OFFICIAL HIGHLIGHTS ONLY
+  ----------------------------------------- */
+
+  const highlights = useMemo(() => {
+    if (status === "UPCOMING") return [];
+
+    /*
+      Admin highlights are attached to this selected match.
+      API videos must explicitly be marked match-specific.
+      General cricket videos are never added here.
+    */
+    const adminHighlights = getHighlightList(matchMedia).filter(
+      (video) =>
+        video?.isOfficial === true &&
+        Boolean(getYouTubeVideoId(getHighlightUrl(video)))
+    );
+
+    const matchSpecificVideos = officialVideos.filter(
+      (video) =>
+        video?.isOfficial === true &&
+        video?.isMatchSpecific === true &&
+        Boolean(getYouTubeVideoId(getHighlightUrl(video)))
+    );
+
+    const combinedVideos = [
+      ...adminHighlights,
+      ...matchSpecificVideos,
+    ];
+
+    const uniqueVideos = new Map();
+
+    combinedVideos.forEach((video) => {
+      const originalUrl = getHighlightUrl(video);
+      const videoId = getYouTubeVideoId(originalUrl);
+
+      if (
+        video?.isOfficial === true &&
+        videoId &&
+        !uniqueVideos.has(videoId)
+      ) {
+        uniqueVideos.set(videoId, video);
+      }
+    });
+
+    return Array.from(uniqueVideos.values());
+  }, [matchMedia, officialVideos, status]);
+
+  /* -----------------------------------------
+     CURRENT MATCH STATE
+  ----------------------------------------- */
 
   const stateRuns = getStateValue(stateData, [
     "runs_scored",
@@ -793,6 +917,10 @@ function LiveWatch() {
     stateOvers !== null ||
     stateRunRate !== null;
 
+  /* -----------------------------------------
+     FULLSCREEN
+  ----------------------------------------- */
+
   const handleFullscreen = async () => {
     const player = playerContainerRef.current;
 
@@ -813,6 +941,10 @@ function LiveWatch() {
     setSelectedMatchId(id);
   };
 
+  /* -----------------------------------------
+     LOADING SCREEN
+  ----------------------------------------- */
+
   if (loading) {
     return (
       <div className="watch-page-message">
@@ -822,6 +954,10 @@ function LiveWatch() {
       </div>
     );
   }
+
+  /* -----------------------------------------
+     MAIN UI
+  ----------------------------------------- */
 
   return (
     <div className="live-watch-page">
@@ -852,6 +988,8 @@ function LiveWatch() {
           {refreshing ? "Refreshing..." : "Refresh"}
         </button>
       </header>
+
+      {/* MATCH STATISTICS */}
 
       <section className="watch-stats">
         <div className="watch-stat-card">
@@ -899,7 +1037,9 @@ function LiveWatch() {
 
       <div className="watch-layout">
         <main className="watch-main">
-          {/* VIDEO PLAYER */}
+
+          {/* SEPARATE OFFICIAL LIVE VIDEO PLAYER */}
+
           <section className="watch-player-card">
             <div className="watch-section-heading">
               <h2>
@@ -952,7 +1092,7 @@ function LiveWatch() {
                       ? "Searching approved official YouTube channels for this live match..."
                       : status !== "LIVE"
                         ? "Automatic live video search will run when this match is live."
-                        : "No authorized official live stream was found. The player will appear when an approved broadcaster stream is available."}
+                        : "No authorized official live stream was found for this selected match."}
                   </p>
 
                   <span>
@@ -993,6 +1133,7 @@ function LiveWatch() {
           </section>
 
           {/* SELECTED MATCH */}
+
           <section className="watch-match-card">
             <div className="watch-section-heading">
               <h2>
@@ -1050,6 +1191,7 @@ function LiveWatch() {
           </section>
 
           {/* COMMENTARY */}
+
           <section
             className="watch-information-card"
             id="watch-commentary"
@@ -1149,11 +1291,15 @@ function LiveWatch() {
                               </p>
 
                               {ball?.batsman && (
-                                <span>Batsman: {getTeamName(ball.batsman)}</span>
+                                <span>
+                                  Batsman: {getTeamName(ball.batsman)}
+                                </span>
                               )}
 
                               {ball?.bowler && (
-                                <span>Bowler: {getTeamName(ball.bowler)}</span>
+                                <span>
+                                  Bowler: {getTeamName(ball.bowler)}
+                                </span>
                               )}
                             </div>
                           </article>
@@ -1206,6 +1352,7 @@ function LiveWatch() {
           </section>
 
           {/* SCORECARD */}
+
           <section
             className="watch-information-card"
             id="watch-scorecard"
@@ -1303,7 +1450,8 @@ function LiveWatch() {
             </div>
           </section>
 
-          {/* HIGHLIGHTS */}
+          {/* SEPARATE MATCH-SPECIFIC HIGHLIGHTS SECTION */}
+
           <section
             className="watch-information-card"
             id="watch-highlights"
@@ -1311,72 +1459,121 @@ function LiveWatch() {
             <div className="watch-information-heading">
               <h2>
                 <Video size={21} />
-                Match Highlights
+                Cricket Highlights
               </h2>
-              <span>Official Videos</span>
+
+              <span>
+                {status === "UPCOMING"
+                  ? "Available after match"
+                  : status === "COMPLETED"
+                    ? "Completed match highlights"
+                    : "Selected match highlights"}
+              </span>
             </div>
 
             <div className="watch-section-content">
-              {detailsLoading ? (
+              {status === "UPCOMING" ? (
+                <div className="watch-media-info">
+                  <div className="watch-info-icon">
+                    <Video size={30} />
+                  </div>
+
+                  <h3>Highlights Not Available Yet</h3>
+
+                  <p>
+                    Official highlights will be displayed here when
+                    verified highlights for this match become available.
+                  </p>
+                </div>
+              ) : detailsLoading || officialVideosLoading ? (
                 <div className="watch-section-loading">
                   <RefreshCw className="watch-spin" size={25} />
-                  <p>Loading highlights...</p>
+                  <p>Finding official match highlights...</p>
                 </div>
               ) : highlights.length > 0 ? (
-                <div className="watch-highlights-grid">
-                  {highlights.map((highlight, index) => {
-                    const originalUrl = getHighlightUrl(highlight);
-                    const embedUrl = getYouTubeEmbedUrl(originalUrl);
+                <>
+                  <div className="watch-highlights-grid">
+                    {highlights.map((highlight, index) => {
+                      const originalUrl = getHighlightUrl(highlight);
+                      const embedUrl =
+                        getYouTubeEmbedUrl(originalUrl);
 
-                    return (
-                      <article
-                        className="watch-highlight-card"
-                        key={
-                          highlight._id ||
-                          highlight.id ||
-                          `${index}-${originalUrl}`
-                        }
-                      >
-                        <div className="watch-highlight-video">
-                          <iframe
-                            src={embedUrl}
-                            title={
-                              highlight.title ||
-                              `Match highlight ${index + 1}`
-                            }
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                            allowFullScreen
-                            loading="lazy"
-                            referrerPolicy="strict-origin-when-cross-origin"
-                          />
-                        </div>
+                      return (
+                        <article
+                          className="watch-highlight-card"
+                          key={
+                            highlight._id ||
+                            highlight.id ||
+                            getYouTubeVideoId(originalUrl) ||
+                            index
+                          }
+                        >
+                          <div className="watch-highlight-video">
+                            <iframe
+                              src={embedUrl}
+                              title={
+                                highlight.title ||
+                                `Official match highlight ${index + 1}`
+                              }
+                              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                              allowFullScreen
+                              loading="lazy"
+                              referrerPolicy="strict-origin-when-cross-origin"
+                            />
+                          </div>
 
-                        <div className="watch-highlight-info">
-                          <h3>
-                            {highlight.title ||
-                              `Match Highlight ${index + 1}`}
-                          </h3>
+                          <div className="watch-highlight-info">
+                            <h3>
+                              {highlight.title ||
+                                `Official Match Highlight ${index + 1}`}
+                            </h3>
 
-                          <p>
-                            {highlight.sourceName || "Official source"}
-                          </p>
-                        </div>
-                      </article>
-                    );
-                  })}
-                </div>
+                            <p>
+                              {highlight.channelTitle ||
+                                highlight.sourceName ||
+                                "Verified official source"}
+                            </p>
+
+                            {highlight.publishedAt && (
+                              <small>
+                                Published: {formatDate(highlight.publishedAt)}
+                              </small>
+                            )}
+
+                            <small>
+                              Verified match-specific official highlight
+                            </small>
+                          </div>
+                        </article>
+                      );
+                    })}
+                  </div>
+
+                  <div className="watch-scorecard-note">
+                    <ShieldCheck size={19} />
+                    <p>
+                      Only verified official highlights related to
+                      the selected match are displayed here.
+                    </p>
+                  </div>
+                </>
               ) : (
                 <div className="watch-media-info">
                   <div className="watch-info-icon">
                     <Video size={30} />
                   </div>
 
-                  <h3>No Official Highlights Available</h3>
+                  <h3>
+                    {status === "COMPLETED"
+                      ? "No Official Match Highlights Available"
+                      : "No Official Highlights Available"}
+                  </h3>
 
                   <p>
-                    Add official YouTube highlights through
-                    the Admin Dashboard. They will appear and
-                    play inside this Highlights box.
+                    No verified match-specific highlights were found
+                    for {homeName} vs {awayName}. General cricket
+                    videos and videos from unrelated matches are
+                    intentionally not displayed here.
                   </p>
                 </div>
               )}
@@ -1385,6 +1582,7 @@ function LiveWatch() {
         </main>
 
         {/* SIDEBAR */}
+
         <aside className="watch-sidebar">
           <section className="watch-match-list-card">
             <div className="watch-section-heading">
@@ -1470,7 +1668,7 @@ function LiveWatch() {
               <strong>Verified Coverage</strong>
 
               <p>
-                Video broadcasts and highlights are displayed only
+                Live broadcasts and highlights are displayed only
                 from authorized sources. Match data is supplied by
                 the connected cricket provider.
               </p>
