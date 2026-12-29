@@ -3,11 +3,84 @@ const CACHE_TTL = 5 * 60 * 1000;
 const API_BASE = "https://www.googleapis.com/youtube/v3";
 
 // YouTube Search quota protection
-const YOUTUBE_SEARCH_COOLDOWN_MS = 24 * 60 * 60 * 1000;
+const YOUTUBE_TIME_ZONE = "America/Los_Angeles";
 
 let youtubeSearchBlockedUntil = 0;
+let youtubeQuotaWarningLogged = false;
 
 const cache = new Map();
+
+// Calculate the next midnight in a specific timezone
+function getNextYouTubeQuotaResetTime() {
+  const now = new Date();
+
+  const formatter = new Intl.DateTimeFormat("en-US", {
+    timeZone: YOUTUBE_TIME_ZONE,
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  });
+
+  const parts = formatter.formatToParts(now);
+
+  const getPart = (name) =>
+    Number(parts.find((part) => part.type === name).value);
+
+  const year = getPart("year");
+  const month = getPart("month");
+  const day = getPart("day");
+
+  // Next calendar date in Pacific Time
+  const nextDate = new Date(
+    Date.UTC(year, month - 1, day + 1)
+  );
+
+  const targetYear = nextDate.getUTCFullYear();
+  const targetMonth = nextDate.getUTCMonth();
+  const targetDay = nextDate.getUTCDate();
+
+  // Initial UTC estimate for midnight Pacific
+  const targetGuess = Date.UTC(
+    targetYear,
+    targetMonth,
+    targetDay,
+    0,
+    0,
+    0
+  );
+
+  // Find the timezone offset at the estimated time
+  const offsetFormatter = new Intl.DateTimeFormat("en-US", {
+    timeZone: YOUTUBE_TIME_ZONE,
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit",
+    hourCycle: "h23",
+  });
+
+  const offsetParts = offsetFormatter.formatToParts(
+    new Date(targetGuess)
+  );
+
+  const getOffsetPart = (name) =>
+    Number(offsetParts.find((part) => part.type === name).value);
+
+  const pacificAsUTC = Date.UTC(
+    getOffsetPart("year"),
+    getOffsetPart("month") - 1,
+    getOffsetPart("day"),
+    getOffsetPart("hour"),
+    getOffsetPart("minute"),
+    getOffsetPart("second")
+  );
+
+  const offset = pacificAsUTC - targetGuess;
+
+  return targetGuess - offset;
+}
 
 // Get configured official YouTube channels
 function getOfficialChannelIds() {
@@ -77,7 +150,7 @@ function isYouTubeQuotaError(errorData, message = "") {
   return quotaReason || quotaMessage;
 }
 
-// Check whether Search API is temporarily blocked
+// Check whether Search API is blocked
 function isYouTubeSearchBlockedError(error) {
   return (
     error?.code === "YOUTUBE_SEARCH_QUOTA_BLOCKED" ||
@@ -85,7 +158,22 @@ function isYouTubeSearchBlockedError(error) {
   );
 }
 
-// Verify that a team name appears in the video metadata
+// Create a blocked error
+function createYouTubeBlockedError() {
+  const resetTime = new Date(
+    youtubeSearchBlockedUntil
+  ).toISOString();
+
+  const error = new Error(
+    `YouTube Search quota is exhausted. Automatic retry is scheduled after the next Pacific midnight (${resetTime}).`
+  );
+
+  error.code = "YOUTUBE_SEARCH_QUOTA_BLOCKED";
+
+  return error;
+}
+
+// Verify that a team name appears in video metadata
 function teamNameMatches(teamName, content) {
   const normalizedTeam = normalizeText(teamName);
   const normalizedContent = ` ${normalizeText(content)} `;
@@ -106,7 +194,7 @@ function teamNameMatches(teamName, content) {
   });
 }
 
-// Both team names must appear before a video is called match-specific
+// Both team names must appear before a video is match-specific
 function isVideoForSelectedMatch(video, homeTeam, awayTeam) {
   const content = [
     video?.title,
@@ -121,7 +209,7 @@ function isVideoForSelectedMatch(video, homeTeam, awayTeam) {
   );
 }
 
-// Make YouTube API request with Search quota protection
+// Make YouTube API request with automatic quota protection
 async function youtubeRequest(endpoint, params) {
   const apiKey = process.env.YOUTUBE_API_KEY;
 
@@ -129,18 +217,24 @@ async function youtubeRequest(endpoint, params) {
     throw new Error("YouTube API key is not configured.");
   }
 
-  // Block Search requests while quota cooldown is active
-  if (
-    endpoint === "search" &&
-    Date.now() < youtubeSearchBlockedUntil
-  ) {
-    const error = new Error(
-      "YouTube Search quota protection is active. Search requests are temporarily paused."
-    );
+  // Only Search requests are blocked by Search quota protection
+  if (endpoint === "search") {
+    if (Date.now() < youtubeSearchBlockedUntil) {
+      throw createYouTubeBlockedError();
+    }
 
-    error.code = "YOUTUBE_SEARCH_QUOTA_BLOCKED";
+    // Reset expired local block
+    if (
+      youtubeSearchBlockedUntil &&
+      Date.now() >= youtubeSearchBlockedUntil
+    ) {
+      youtubeSearchBlockedUntil = 0;
+      youtubeQuotaWarningLogged = false;
 
-    throw error;
+      console.log(
+        "YouTube Search quota cooldown expired. Search API retry enabled."
+      );
+    }
   }
 
   const url = new URL(`${API_BASE}/${endpoint}`);
@@ -159,25 +253,30 @@ async function youtubeRequest(endpoint, params) {
       errorData?.error?.message ||
       "YouTube API request failed.";
 
-    // Activate cooldown only for exhausted Search quota
+    // Activate protection only for exhausted daily Search quota
     if (
       endpoint === "search" &&
       isYouTubeQuotaError(errorData, errorMessage)
     ) {
-      youtubeSearchBlockedUntil =
-        Date.now() + YOUTUBE_SEARCH_COOLDOWN_MS;
+      // Avoid duplicate logs from simultaneous failed requests
+      if (
+        !youtubeSearchBlockedUntil ||
+        Date.now() >= youtubeSearchBlockedUntil
+      ) {
+        youtubeSearchBlockedUntil =
+          getNextYouTubeQuotaResetTime();
 
-      console.error(
-        "YouTube Search daily quota exhausted. Search API paused for 24 hours."
-      );
+        if (!youtubeQuotaWarningLogged) {
+          console.error(
+            "YouTube Search daily quota exhausted. Search API paused until the next Pacific midnight:",
+            new Date(youtubeSearchBlockedUntil).toISOString()
+          );
 
-      const error = new Error(
-        "YouTube daily Search quota exhausted. Official video search is temporarily paused."
-      );
+          youtubeQuotaWarningLogged = true;
+        }
+      }
 
-      error.code = "YOUTUBE_SEARCH_QUOTA_EXCEEDED";
-
-      throw error;
+      throw createYouTubeBlockedError();
     }
 
     throw new Error(errorMessage);
@@ -352,17 +451,10 @@ async function searchOfficialLiveVideo({ homeTeam, awayTeam }) {
       console.error("YouTube Live Search Error:", error.message);
     }
 
-    const result = {
+    return {
       available: false,
       message: error.message || "YouTube live search failed.",
     };
-
-    // Cache quota-related failure to avoid repeated processing
-    if (isYouTubeSearchBlockedError(error)) {
-      setCached(cacheKey, result);
-    }
-
-    return result;
   }
 }
 
@@ -385,17 +477,15 @@ async function searchGeneralOfficialVideos(officialChannelIds) {
 
       allItems.push(...(result.items || []));
     } catch (error) {
-      if (!isYouTubeSearchBlockedError(error)) {
-        console.error(
-          "Official channel search failed:",
-          error.message || "Unknown error"
-        );
+      // Stop immediately when daily quota is exhausted
+      if (isYouTubeSearchBlockedError(error)) {
+        throw error;
       }
 
-      // Stop searching more channels after quota exhaustion
-      if (isYouTubeSearchBlockedError(error)) {
-        break;
-      }
+      console.error(
+        "Official channel search failed:",
+        error.message || "Unknown error"
+      );
     }
   }
 
@@ -545,7 +635,9 @@ async function searchOfficialCricketVideos({
       console.error("YouTube Cricket Videos Error:", error.message);
     }
 
-    const result = {
+    // Do not cache quota failures.
+    // This allows automatic retry immediately after quota reset.
+    return {
       available: false,
       videos: [],
       matchSpecific: false,
@@ -553,13 +645,6 @@ async function searchOfficialCricketVideos({
       message:
         error.message || "YouTube cricket video search failed.",
     };
-
-    // Cache quota-related failure
-    if (isYouTubeSearchBlockedError(error)) {
-      setCached(cacheKey, result);
-    }
-
-    return result;
   }
 }
 
